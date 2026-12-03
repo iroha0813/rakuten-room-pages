@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-04</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-04 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="kado-select:10000195">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kado-select/cabinet/img/r121/tn_r121_retouch02.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【事前告知★28時間限定！クーポンご利用で3,222円～】お歳暮 冬ギフト プレゼント 年末配送受付中【6年連続受賞 楽天グルメ大賞】天然高級魚 銀だら入り西京漬・粕漬セット 5～8切入 お歳暮 内祝 お返し お礼 お祝 誕生日 高級感 工場直送</p>
+        <p class="meta"><span class="price">3,580円</span> ・ ★4.76 (3599件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 鳥取門永</p>
+      </div>
+    </div>
+    <div class="pitch">朝ごはんに焼くだけで、高級料亭みたいな一品が完成🍚
+
+・銀だら、鮭、さわら…上質な魚ばかり
+・西京漬と粕漬で飽きずに食べられる
+・個包装だから朝の準備がラク✨
+
+6年連続で楽天グルメ大賞を受賞してるのも納得。贈り物としても自分へのご褒美としても、ちょうどいい一品です。
+
+#銀だら #西京漬 #粕漬 #高級グルメ #お歳暮 #朝食 #おかず #冷凍食品 #贈り物 #お礼</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kado-select:10000195" target="_blank" rel="noopener" data-pitch="朝ごはんに焼くだけで、高級料亭みたいな一品が完成🍚
+
+・銀だら、鮭、さわら…上質な魚ばかり
+・西京漬と粕漬で飽きずに食べられる
+・個包装だから朝の準備がラク✨
+
+6年連続で楽天グルメ大賞を受賞してるのも納得。贈り物としても自分へのご褒美としても、ちょうどいい一品です。
+
+#銀だら #西京漬 #粕漬 #高級グルメ #お歳暮 #朝食 #おかず #冷凍食品 #贈り物 #お礼">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="朝ごはんに焼くだけで、高級料亭みたいな一品が完成🍚
+
+・銀だら、鮭、さわら…上質な魚ばかり
+・西京漬と粕漬で飽きずに食べられる
+・個包装だから朝の準備がラク✨
+
+6年連続で楽天グルメ大賞を受賞してるのも納得。贈り物としても自分へのご褒美としても、ちょうどいい一品です。
+
+#銀だら #西京漬 #粕漬 #高級グルメ #お歳暮 #朝食 #おかず #冷凍食品 #贈り物 #お礼">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kado-select/r121/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="monmarche:10000795">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/monmarche/cabinet/set-soup/thumb_02/6n_01_2610.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【先着順 税込4,000円以上の購入で400円OFF 12/11まで】 お歳暮 冬ギフト 2026 野菜をMOTTO 国産野菜スープ おまかせ 6個 ギフト セット ｜ クリスマス お年賀 内祝い お祝い 誕生日 プレゼント 包装 熨斗 リボンラッピング｜簡単 常温保存 おしゃれ 送料無料 配送日指定可</p>
+        <p class="meta"><span class="price">4,990円</span> ・ ★4.67 (2288件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 野菜をMOTTO 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">ギフトに国産野菜スープ…栄養は良さそうだけど、本当に喜ばれるのかな😕
+
+そう思ってたら、4年連続で楽天グルメ大賞を受賞してるんですよ。2000件以上のレビューも高評価で、相手の手間を減らしながら健康を気遣える気配りが評価されてるんだと思います✨
+
+カップのままレンジで1分だから、忙しい人ほど重宝するギフトになるはず。冬のお歳暮にぴったりです。
+
+気になったらチェックしてみてね💚
+
+#野菜をMOTTO #スープギフト #お歳暮 #冬ギフト #国産野菜 #常温保存 #ギフト選び #健康食</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=monmarche:10000795" target="_blank" rel="noopener" data-pitch="ギフトに国産野菜スープ…栄養は良さそうだけど、本当に喜ばれるのかな😕
+
+そう思ってたら、4年連続で楽天グルメ大賞を受賞してるんですよ。2000件以上のレビューも高評価で、相手の手間を減らしながら健康を気遣える気配りが評価されてるんだと思います✨
+
+カップのままレンジで1分だから、忙しい人ほど重宝するギフトになるはず。冬のお歳暮にぴったりです。
+
+気になったらチェックしてみてね💚
+
+#野菜をMOTTO #スープギフト #お歳暮 #冬ギフト #国産野菜 #常温保存 #ギフト選び #健康食">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ギフトに国産野菜スープ…栄養は良さそうだけど、本当に喜ばれるのかな😕
+
+そう思ってたら、4年連続で楽天グルメ大賞を受賞してるんですよ。2000件以上のレビューも高評価で、相手の手間を減らしながら健康を気遣える気配りが評価されてるんだと思います✨
+
+カップのままレンジで1分だから、忙しい人ほど重宝するギフトになるはず。冬のお歳暮にぴったりです。
+
+気になったらチェックしてみてね💚
+
+#野菜をMOTTO #スープギフト #お歳暮 #冬ギフト #国産野菜 #常温保存 #ギフト選び #健康食">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/monmarche/gyrv-6/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rebun:10010593">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rebun/cabinet/2507sele600r.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">お歳暮 ギフト 北海道 礼文島創業 海鮮6点 島の人セレクション内祝い お返し おつまみ セット 食べ物 食品 海鮮 海産 高級 男性 女性 誕生日 プレゼント お取り寄せグルメ 出産 結婚 いくら お礼 お祝い 冷凍 上品 記念日 贈答 自宅 年末年始 スーパーセール 年内</p>
+        <p class="meta"><span class="price">5,990円</span> ・ ★4.37 (928件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 島の人</p>
+      </div>
+    </div>
+    <div class="pitch">年内配送だから、ぎりぎりのお歳暮に間に合う🎁
+
+いくらから山わさびたらこ、石狩漬けまで北海道の海の幸6品がセットになってる。ごはんのお供からお酒の肴まで、いろんな食べ方で楽しめるのが良いんです✨
+
+化粧箱入りだからそのままギフトで贈れるし、熨斗・名入れもOK。928件のレビューで支持され続けてるセレクションです。
+
+気になったらチェック👇
+
+#北海道グルメ #お歳暮 #海鮮ギフト #内祝い #お取り寄せ #贈り物 #高級食材 #冷凍食品 #家族へのギフト #年末年始</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rebun:10010593" target="_blank" rel="noopener" data-pitch="年内配送だから、ぎりぎりのお歳暮に間に合う🎁
+
+いくらから山わさびたらこ、石狩漬けまで北海道の海の幸6品がセットになってる。ごはんのお供からお酒の肴まで、いろんな食べ方で楽しめるのが良いんです✨
+
+化粧箱入りだからそのままギフトで贈れるし、熨斗・名入れもOK。928件のレビューで支持され続けてるセレクションです。
+
+気になったらチェック👇
+
+#北海道グルメ #お歳暮 #海鮮ギフト #内祝い #お取り寄せ #贈り物 #高級食材 #冷凍食品 #家族へのギフト #年末年始">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="年内配送だから、ぎりぎりのお歳暮に間に合う🎁
+
+いくらから山わさびたらこ、石狩漬けまで北海道の海の幸6品がセットになってる。ごはんのお供からお酒の肴まで、いろんな食べ方で楽しめるのが良いんです✨
+
+化粧箱入りだからそのままギフトで贈れるし、熨斗・名入れもOK。928件のレビューで支持され続けてるセレクションです。
+
+気になったらチェック👇
+
+#北海道グルメ #お歳暮 #海鮮ギフト #内祝い #お取り寄せ #贈り物 #高級食材 #冷凍食品 #家族へのギフト #年末年始">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rebun/shimanohito-selection/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kenkocom:11486973">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kenkocom/cabinet/805/4514603325805.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">ウィルキンソン タンサン(500ml×24本入)【ウィルキンソン】[炭酸水 炭酸]</p>
+        <p class="meta"><span class="price">2,099円</span> ・ ★4.73 (718件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 楽天24 ヘルスケア館</p>
+      </div>
+    </div>
+    <div class="pitch">仕事の合間にシュワッと。
+夜のスキンケアのあとに。
+食事の最中に、ゴクゴク。
+朝の目覚めに。
+
+毎日どの場面にも溶け込む、100年続く本格炭酸水 💧
+強めの刺激だから、何度も飲みたくなるんですよね ✨
+
+24本入りなら、家族みんなでちょうどいい。
+気軽に試せる価格だから、ストックにぴったり 🙌
+
+#炭酸水 #ウィルキンソン #タンサン #毎日の習慣 #ドリンク #美容 #健康 #セルフケア</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kenkocom:11486973" target="_blank" rel="noopener" data-pitch="仕事の合間にシュワッと。
+夜のスキンケアのあとに。
+食事の最中に、ゴクゴク。
+朝の目覚めに。
+
+毎日どの場面にも溶け込む、100年続く本格炭酸水 💧
+強めの刺激だから、何度も飲みたくなるんですよね ✨
+
+24本入りなら、家族みんなでちょうどいい。
+気軽に試せる価格だから、ストックにぴったり 🙌
+
+#炭酸水 #ウィルキンソン #タンサン #毎日の習慣 #ドリンク #美容 #健康 #セルフケア">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="仕事の合間にシュワッと。
+夜のスキンケアのあとに。
+食事の最中に、ゴクゴク。
+朝の目覚めに。
+
+毎日どの場面にも溶け込む、100年続く本格炭酸水 💧
+強めの刺激だから、何度も飲みたくなるんですよね ✨
+
+24本入りなら、家族みんなでちょうどいい。
+気軽に試せる価格だから、ストックにぴったり 🙌
+
+#炭酸水 #ウィルキンソン #タンサン #毎日の習慣 #ドリンク #美容 #健康 #セルフケア">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kenkocom/e451995h/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="bellevie-harima:10084670">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1204/gift2/welchs1_07s.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">お歳暮 冬ギフト ジュース 【楽天1位】”たっぷり22本入りウェルチギフト ” 19%OFF ドリンク詰め合わせ ウェルチ 100％ 果汁ギフトセット Welch&#x27;s WS30T / 飲み物 子供 ファミリー フルーツジュース gws 送料無料 七五三内祝い</p>
+        <p class="meta"><span class="price">2,600円</span> ・ ★4.66 (1792件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ ソムリエ＠ギフト</p>
+      </div>
+    </div>
+    <div class="pitch">ギフト選びで「家族みんなが喜ぶ定番を選びたい」ってありませんか？
+
+ウェルチは1792件のレビューで平均4.66点、お返しや手土産として選ばれ続けてる定番です💕✨
+
+22本たっぷり入ってるから、ファミリーにも配るにしても、みんなで楽しめる。迷ったら、これを選んでおけば間違いない😊
+
+#ウェルチ #ジュース #ギフト #お返し #手土産 #ファミリー #冬ギフト #お歳暮</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=bellevie-harima:10084670" target="_blank" rel="noopener" data-pitch="ギフト選びで「家族みんなが喜ぶ定番を選びたい」ってありませんか？
+
+ウェルチは1792件のレビューで平均4.66点、お返しや手土産として選ばれ続けてる定番です💕✨
+
+22本たっぷり入ってるから、ファミリーにも配るにしても、みんなで楽しめる。迷ったら、これを選んでおけば間違いない😊
+
+#ウェルチ #ジュース #ギフト #お返し #手土産 #ファミリー #冬ギフト #お歳暮">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ギフト選びで「家族みんなが喜ぶ定番を選びたい」ってありませんか？
+
+ウェルチは1792件のレビューで平均4.66点、お返しや手土産として選ばれ続けてる定番です💕✨
+
+22本たっぷり入ってるから、ファミリーにも配るにしても、みんなで楽しめる。迷ったら、これを選んでおけば間違いない😊
+
+#ウェルチ #ジュース #ギフト #お返し #手土産 #ファミリー #冬ギフト #お歳暮">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/bellevie-harima/calpis_011/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="jblstore:10000189">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/jblstore/cabinet/event/2612ss_thumb/th_sb580_2612ss.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">★32％OFF SALE★12月中旬入荷＼楽天1位／【公式限定】 JBL サウンドバー Cinema SB580 | ジェービーエル Dolby Atmos 3.1ch 440Wサブウーファー HDMI Bluetooth 重低音 光デジタル入力 TV用 ホームシアター スピーカー テレビ 映画鑑賞</p>
+        <p class="meta"><span class="price">29,500円</span> ・ ★4.4 (221件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ JBL・AKG公式ストア</p>
+      </div>
+    </div>
+    <div class="pitch">テレビの音が物足りない、映画館みたいな音で楽しみたい—そんなモヤモヤが一気に解決します。🎬
+
+ドルビーアトモスの立体音響で、画面の中の世界に引き込まれちゃう。重低音も響き渡って、映画もゲームもスポーツ観戦も別次元です✨
+
+#サウンドバー #映画鑑賞 #テレビ #ホームシアター #音質</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=jblstore:10000189" target="_blank" rel="noopener" data-pitch="テレビの音が物足りない、映画館みたいな音で楽しみたい—そんなモヤモヤが一気に解決します。🎬
+
+ドルビーアトモスの立体音響で、画面の中の世界に引き込まれちゃう。重低音も響き渡って、映画もゲームもスポーツ観戦も別次元です✨
+
+#サウンドバー #映画鑑賞 #テレビ #ホームシアター #音質">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="テレビの音が物足りない、映画館みたいな音で楽しみたい—そんなモヤモヤが一気に解決します。🎬
+
+ドルビーアトモスの立体音響で、画面の中の世界に引き込まれちゃう。重低音も響き渡って、映画もゲームもスポーツ観戦も別次元です✨
+
+#サウンドバー #映画鑑賞 #テレビ #ホームシアター #音質">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/jblstore/sb-580/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rakutensokuhaimart:10042593">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/235/4901301466235.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">アタックZERO ドラム式専用 つめかえ用 2300g 【アタックZERO】 洗濯洗剤</p>
+        <p class="meta"><span class="price">2,238円</span> ・ ★4.82 (28件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ 楽天24エクスプレス</p>
+      </div>
+    </div>
+    <div class="pitch">ドラム式洗濯機の人への贈り物に、これほど喜ばれるものはないんです🎁
+
+・少ない使用量で長く使えるから、詰め替え頻度が減ってラク
+・洗槽のメンテナンスがいらないから手間なし
+・消臭と除菌が一度にできるから手入れが楽
+
+実用的で、もらった人の毎日を少しラクにできる。そういう贈り物って最高じゃないですか✨気になったらチェックしてみてね。
+
+#ドラム式洗濯機 #洗濯洗剤 #つめかえ用 #ギフト #消臭 #除菌 #ドラム式専用 #時短家事 #日用品 #プレゼント</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rakutensokuhaimart:10042593" target="_blank" rel="noopener" data-pitch="ドラム式洗濯機の人への贈り物に、これほど喜ばれるものはないんです🎁
+
+・少ない使用量で長く使えるから、詰め替え頻度が減ってラク
+・洗槽のメンテナンスがいらないから手間なし
+・消臭と除菌が一度にできるから手入れが楽
+
+実用的で、もらった人の毎日を少しラクにできる。そういう贈り物って最高じゃないですか✨気になったらチェックしてみてね。
+
+#ドラム式洗濯機 #洗濯洗剤 #つめかえ用 #ギフト #消臭 #除菌 #ドラム式専用 #時短家事 #日用品 #プレゼント">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ドラム式洗濯機の人への贈り物に、これほど喜ばれるものはないんです🎁
+
+・少ない使用量で長く使えるから、詰め替え頻度が減ってラク
+・洗槽のメンテナンスがいらないから手間なし
+・消臭と除菌が一度にできるから手入れが楽
+
+実用的で、もらった人の毎日を少しラクにできる。そういう贈り物って最高じゃないですか✨気になったらチェックしてみてね。
+
+#ドラム式洗濯機 #洗濯洗剤 #つめかえ用 #ギフト #消臭 #除菌 #ドラム式専用 #時短家事 #日用品 #プレゼント">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rakutensokuhaimart/4901301466235/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="inageya320:10014250">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/inageya320/cabinet/26winter_item/p5_haya/32001_p5_haya.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【4,420円→2,808円＋エントリーでP5倍】 【36%OFF SALE】 お歳暮 早割 クーポン 冬ギフト ハム ウインナー 日本ハム 本格派ギフト NH-435 離島不可 御歳暮 歳暮 2026 送料無料 冬 贈答用 詰め合わせ お取り寄せ お歳暮ギフト 人気 高級 上司</p>
+        <p class="meta"><span class="price">2,808円</span> ・ ★4.21 (745件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ いなげや楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">お歳暮選びって、上司に失礼のない品を贈りたいのに、どれがいいか迷っちゃいますよね。
+
+でもこれは日本ハムの本格派ギフト。745件のレビューで支持され続けてるから、間違いない選択肢になるんです✨
+
+ハムとウインナーの詰め合わせだから、喜ばれやすいのも嬉しい。36%オフで送料無料だから、気軽に試しやすい価格帯なのもいい。
+
+年末のギフト選びで迷ったら、これで決まり💕
+
+#お歳暮 #冬ギフト #ハム #ウインナー #贈答用 #高級ギフト #日本ハム #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=inageya320:10014250" target="_blank" rel="noopener" data-pitch="お歳暮選びって、上司に失礼のない品を贈りたいのに、どれがいいか迷っちゃいますよね。
+
+でもこれは日本ハムの本格派ギフト。745件のレビューで支持され続けてるから、間違いない選択肢になるんです✨
+
+ハムとウインナーの詰め合わせだから、喜ばれやすいのも嬉しい。36%オフで送料無料だから、気軽に試しやすい価格帯なのもいい。
+
+年末のギフト選びで迷ったら、これで決まり💕
+
+#お歳暮 #冬ギフト #ハム #ウインナー #贈答用 #高級ギフト #日本ハム #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="お歳暮選びって、上司に失礼のない品を贈りたいのに、どれがいいか迷っちゃいますよね。
+
+でもこれは日本ハムの本格派ギフト。745件のレビューで支持され続けてるから、間違いない選択肢になるんです✨
+
+ハムとウインナーの詰め合わせだから、喜ばれやすいのも嬉しい。36%オフで送料無料だから、気軽に試しやすい価格帯なのもいい。
+
+年末のギフト選びで迷ったら、これで決まり💕
+
+#お歳暮 #冬ギフト #ハム #ウインナー #贈答用 #高級ギフト #日本ハム #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/inageya320/32001/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rack-kan:10115639">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/samune01/imgrc0134662433.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【10％OFFクーポン♪~3日14時】組み立て簡単ラック【enet限定モデル登場】スチールラック 幅36 幅56 幅60 幅76 奥行34.5 奥行40 3段 5段 ラック 棚 組立簡単 可動式棚板 連結 収納ラック アイリスオーヤマ KRSR3 KRSR5[RNG]</p>
+        <p class="meta"><span class="price">6,480円</span> ・ ★4.53 (243件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ 収納・家具・寝具の収納宅配館</p>
+      </div>
+    </div>
+    <div class="pitch">工具不要で組立てが終わるまでが早い✨
+
+フレームを広げて棚板を置くだけで完成するから、組立が苦手でも大丈夫。届いたその日からすぐに使えるんです。しかも可動式だから、入れたいものに合わせて高さを自由に変えられちゃう。連結もできるから、お部屋に合わせてレイアウトも自由自在🎯
+
+気になったらチェックしてみてね！
+
+#スチールラック #組立簡単 #収納ラック #棚 #シェルフ #新生活 #一人暮らし #キッチン収納 #アイリスオーヤマ #連結ラック</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rack-kan:10115639" target="_blank" rel="noopener" data-pitch="工具不要で組立てが終わるまでが早い✨
+
+フレームを広げて棚板を置くだけで完成するから、組立が苦手でも大丈夫。届いたその日からすぐに使えるんです。しかも可動式だから、入れたいものに合わせて高さを自由に変えられちゃう。連結もできるから、お部屋に合わせてレイアウトも自由自在🎯
+
+気になったらチェックしてみてね！
+
+#スチールラック #組立簡単 #収納ラック #棚 #シェルフ #新生活 #一人暮らし #キッチン収納 #アイリスオーヤマ #連結ラック">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="工具不要で組立てが終わるまでが早い✨
+
+フレームを広げて棚板を置くだけで完成するから、組立が苦手でも大丈夫。届いたその日からすぐに使えるんです。しかも可動式だから、入れたいものに合わせて高さを自由に変えられちゃう。連結もできるから、お部屋に合わせてレイアウトも自由自在🎯
+
+気になったらチェックしてみてね！
+
+#スチールラック #組立簡単 #収納ラック #棚 #シェルフ #新生活 #一人暮らし #キッチン収納 #アイリスオーヤマ #連結ラック">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rack-kan/108232/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="scope:10002324">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/scope/cabinet/iittala2/iia17a11_a_im07.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">イッタラ ティーマ シリアルボウル 15cm [ Iittala Teema ] 【イエローは数量限定価格】 サラダボウル スープボウル 北欧食器</p>
+        <p class="meta"><span class="price">2,690円</span> ・ ★4.88 (345件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ scope version.R</p>
+      </div>
+    </div>
+    <div class="pitch">イエローはスコープだけの限定色なんです✨
+
+朝、シリアルをそそいで。
+ヨーグルトをのせて。
+パンの横に野菜を盛って。🥣
+
+夜は取り分け鉢に。
+フムスにオリーブオイル。
+色違いで並べたら、テーブルが華やぐ。💛
+
+北欧食器の定番だから、毎日使っても飽きない。
+電子レンジも食洗機もOK、朝も夜も活躍します。🍽️
+
+#北欧食器 #イッタラ #テーマ #食卓 #朝食 #シンプル #サラダボウル #おうち時間</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=scope:10002324" target="_blank" rel="noopener" data-pitch="イエローはスコープだけの限定色なんです✨
+
+朝、シリアルをそそいで。
+ヨーグルトをのせて。
+パンの横に野菜を盛って。🥣
+
+夜は取り分け鉢に。
+フムスにオリーブオイル。
+色違いで並べたら、テーブルが華やぐ。💛
+
+北欧食器の定番だから、毎日使っても飽きない。
+電子レンジも食洗機もOK、朝も夜も活躍します。🍽️
+
+#北欧食器 #イッタラ #テーマ #食卓 #朝食 #シンプル #サラダボウル #おうち時間">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="イエローはスコープだけの限定色なんです✨
+
+朝、シリアルをそそいで。
+ヨーグルトをのせて。
+パンの横に野菜を盛って。🥣
+
+夜は取り分け鉢に。
+フムスにオリーブオイル。
+色違いで並べたら、テーブルが華やぐ。💛
+
+北欧食器の定番だから、毎日使っても飽きない。
+電子レンジも食洗機もOK、朝も夜も活躍します。🍽️
+
+#北欧食器 #イッタラ #テーマ #食卓 #朝食 #シンプル #サラダボウル #おうち時間">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/scope/661114/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-04";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
