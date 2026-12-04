@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-05</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-05 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="yamatoayura:10000000">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_gold/yamatoayura/img/EX-1st2025.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【クーポン配布中】水垢が落ちなければ返金保証の強力水垢落とし洗剤 業務用強力水垢洗浄剤 テラクリーナーヤマトEX 白いウロコ状の 水垢落とし 洗剤 業務用 強力 水垢 水アカ 汚れ落とし 掃除 お風呂 キッチン トイレ ステンレス ガラス ウロコ 水垢クリーナー 水垢洗浄剤</p>
+        <p class="meta"><span class="price">7,980円</span> ・ ★4.24 (714件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ ヤマトアユーラ　プロショップ</p>
+      </div>
+    </div>
+    <div class="pitch">水垢落ちなければ返金保証だから、プレゼントしても自信を持って渡せる✨
+
+・クエン酸では落ちない頑固な汚れが3〜5分でスッキリ
+・浴室からキッチン、トイレまで家中で使える万能さ
+・714件のレビューで平均4.24点の信頼感
+
+掃除好きさんへの贈り物なら、これは喜ばれます。気になったらチェック👍
+
+#水垢落とし #掃除グッズ #洗剤 #お風呂 #キッチン #プレゼント #贈り物 #便利グッズ #業務用 #返金保証</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=yamatoayura:10000000" target="_blank" rel="noopener" data-pitch="水垢落ちなければ返金保証だから、プレゼントしても自信を持って渡せる✨
+
+・クエン酸では落ちない頑固な汚れが3〜5分でスッキリ
+・浴室からキッチン、トイレまで家中で使える万能さ
+・714件のレビューで平均4.24点の信頼感
+
+掃除好きさんへの贈り物なら、これは喜ばれます。気になったらチェック👍
+
+#水垢落とし #掃除グッズ #洗剤 #お風呂 #キッチン #プレゼント #贈り物 #便利グッズ #業務用 #返金保証">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="水垢落ちなければ返金保証だから、プレゼントしても自信を持って渡せる✨
+
+・クエン酸では落ちない頑固な汚れが3〜5分でスッキリ
+・浴室からキッチン、トイレまで家中で使える万能さ
+・714件のレビューで平均4.24点の信頼感
+
+掃除好きさんへの贈り物なら、これは喜ばれます。気になったらチェック👍
+
+#水垢落とし #掃除グッズ #洗剤 #お風呂 #キッチン #プレゼント #贈り物 #便利グッズ #業務用 #返金保証">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/yamatoayura/tcy/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="f452017-miyazaki:10000645">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/f452017-miyazaki/cabinet/img/09794991/m040-gentei/m040-011-us-2612up.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【ふるさと納税】総合1位・ジャンル1位【内容量・発送時期が選べる】九州産うなぎ蒲焼 国産 うなぎ 蒲焼き 3尾 4尾 6尾 鰻蒲焼き 蒲焼き うなぎ蒲焼き 国産うなぎ 特上うなぎ 上うなぎ 小分け パック ランキング 冬うなぎ おすすめ 人気 鰻楽 宮崎県 宮崎市 宮崎 ふるさと</p>
+        <p class="meta"><span class="price">15,000円</span> ・ ★4.8 (15059件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 宮崎県宮崎市</p>
+      </div>
+    </div>
+    <div class="pitch">解凍してかけるだけで、うな丼もひつまぶしも作れちゃう🤤
+
+タレも山椒も全部ついてくるから、後は温めるだけ✨15,000件以上の支持を集めた鰻蒲焼き、内容量も選べます💕
+
+#ふるさと納税 #うなぎ #蒲焼き #宮崎県 #ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=f452017-miyazaki:10000645" target="_blank" rel="noopener" data-pitch="解凍してかけるだけで、うな丼もひつまぶしも作れちゃう🤤
+
+タレも山椒も全部ついてくるから、後は温めるだけ✨15,000件以上の支持を集めた鰻蒲焼き、内容量も選べます💕
+
+#ふるさと納税 #うなぎ #蒲焼き #宮崎県 #ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="解凍してかけるだけで、うな丼もひつまぶしも作れちゃう🤤
+
+タレも山椒も全部ついてくるから、後は温めるだけ✨15,000件以上の支持を集めた鰻蒲焼き、内容量も選べます💕
+
+#ふるさと納税 #うなぎ #蒲焼き #宮崎県 #ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/f452017-miyazaki/m040-001/?rafcid=wsc_i_is_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="uha-mikakuto:10000808">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/uha-mikakuto/cabinet/layout_img/14292907/50151_m.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【送料無料】UHA味覚糖年末特大福袋2026</p>
+        <p class="meta"><span class="price">16,200円</span> ・ ★4.54 (718件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ UHA味覚糖 公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">年末、家族が集まってお菓子を広げる。
+
+あ、これ好き！💕と声が上がる。
+
+珍しいやつだ、食べたことない😋
+
+毎年この福袋だから、って選ぶ人がいる。
+
+80種類が詰まってるから、誰もが好きなものに出会える。だから毎年選ばれ続けてるんだ✨🎁
+
+気になったらチェックしてみてね。
+
+#年末年始 #福袋 #お菓子好きさんと繋がりたい #UHA味覚糖 #グミ #飴 #家族時間 #冬のお楽しみ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=uha-mikakuto:10000808" target="_blank" rel="noopener" data-pitch="年末、家族が集まってお菓子を広げる。
+
+あ、これ好き！💕と声が上がる。
+
+珍しいやつだ、食べたことない😋
+
+毎年この福袋だから、って選ぶ人がいる。
+
+80種類が詰まってるから、誰もが好きなものに出会える。だから毎年選ばれ続けてるんだ✨🎁
+
+気になったらチェックしてみてね。
+
+#年末年始 #福袋 #お菓子好きさんと繋がりたい #UHA味覚糖 #グミ #飴 #家族時間 #冬のお楽しみ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="年末、家族が集まってお菓子を広げる。
+
+あ、これ好き！💕と声が上がる。
+
+珍しいやつだ、食べたことない😋
+
+毎年この福袋だから、って選ぶ人がいる。
+
+80種類が詰まってるから、誰もが好きなものに出会える。だから毎年選ばれ続けてるんだ✨🎁
+
+気になったらチェックしてみてね。
+
+#年末年始 #福袋 #お菓子好きさんと繋がりたい #UHA味覚糖 #グミ #飴 #家族時間 #冬のお楽しみ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/uha-mikakuto/fukubukuro/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="gourmetcoffee:10000916">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/2600/2635r.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">送料無料　おもいっきり珈琲福袋(HONUコス・HONUニカ・HONUグァテ・スウィート)/グルメコーヒー豆専門加藤珈琲店/珈琲豆　粉</p>
+        <p class="meta"><span class="price">5,938円</span> ・ ★4.73 (7900件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ グルメコーヒー豆専門！加藤珈琲店</p>
+      </div>
+    </div>
+    <div class="pitch">朝、コーヒーが切れちゃうときに助かる福袋🤎
+
+4種類のスペシャルティ豆が全部で2kg、約200杯分も入ってるんです。毎朝違う味が飲める幸せ✨ コスタリカ、ニカラグア、グァテマラ、スウィートモカと個性豊か。7900件超のレビューで愛されてる理由も納得です。
+
+気になったらチェックしてみてね。
+
+#コーヒー豆 #珈琲 #コーヒー #飲み比べ #朝時間 #おうち時間 #グルメ #福袋 #スペシャルティコーヒー #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=gourmetcoffee:10000916" target="_blank" rel="noopener" data-pitch="朝、コーヒーが切れちゃうときに助かる福袋🤎
+
+4種類のスペシャルティ豆が全部で2kg、約200杯分も入ってるんです。毎朝違う味が飲める幸せ✨ コスタリカ、ニカラグア、グァテマラ、スウィートモカと個性豊か。7900件超のレビューで愛されてる理由も納得です。
+
+気になったらチェックしてみてね。
+
+#コーヒー豆 #珈琲 #コーヒー #飲み比べ #朝時間 #おうち時間 #グルメ #福袋 #スペシャルティコーヒー #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="朝、コーヒーが切れちゃうときに助かる福袋🤎
+
+4種類のスペシャルティ豆が全部で2kg、約200杯分も入ってるんです。毎朝違う味が飲める幸せ✨ コスタリカ、ニカラグア、グァテマラ、スウィートモカと個性豊か。7900件超のレビューで愛されてる理由も納得です。
+
+気になったらチェックしてみてね。
+
+#コーヒー豆 #珈琲 #コーヒー #飲み比べ #朝時間 #おうち時間 #グルメ #福袋 #スペシャルティコーヒー #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/gourmetcoffee/2635/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="ricetanaka:10000046">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/ricetanaka/cabinet/imgrc0122049390.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【クーポン利用で10kg 4,380円 / 2,500枚限定】令和8年産 新米 きぬむすめ・あきたこまち 無洗米 特A 10kg（5kg×2個）食べ比べセット</p>
+        <p class="meta"><span class="price">5,180円</span> ・ ★4.8 (87件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ こめた　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">毎日食べるお米だからこそ、自分好みの一杯を見つけたくありませんか？
+
+岡山県産のきぬむすめとあきたこまちが5kg×2個で食べ比べできるセット✨
+西日本と東日本を代表する二種類の味わいの違いを、このタイミングなら実際に試せちゃいます。
+新米だからこその香りと甘さも💕
+
+クーポン利用でお手頃に手に入る限定企画だから、気になったらチェック🌾
+
+#きぬむすめ #あきたこまち #新米 #無洗米 #食べ比べ #岡山県産 #お米 #限定商品</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=ricetanaka:10000046" target="_blank" rel="noopener" data-pitch="毎日食べるお米だからこそ、自分好みの一杯を見つけたくありませんか？
+
+岡山県産のきぬむすめとあきたこまちが5kg×2個で食べ比べできるセット✨
+西日本と東日本を代表する二種類の味わいの違いを、このタイミングなら実際に試せちゃいます。
+新米だからこその香りと甘さも💕
+
+クーポン利用でお手頃に手に入る限定企画だから、気になったらチェック🌾
+
+#きぬむすめ #あきたこまち #新米 #無洗米 #食べ比べ #岡山県産 #お米 #限定商品">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎日食べるお米だからこそ、自分好みの一杯を見つけたくありませんか？
+
+岡山県産のきぬむすめとあきたこまちが5kg×2個で食べ比べできるセット✨
+西日本と東日本を代表する二種類の味わいの違いを、このタイミングなら実際に試せちゃいます。
+新米だからこその香りと甘さも💕
+
+クーポン利用でお手頃に手に入る限定企画だから、気になったらチェック🌾
+
+#きぬむすめ #あきたこまち #新米 #無洗米 #食べ比べ #岡山県産 #お米 #限定商品">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/ricetanaka/r-036/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="aipitshop:10059805">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/aipitshop/cabinet/shohin/s/shk48455k.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">(各種セット有) 電池式 けむり当番薄型 / 電池・移報無 (SHK48455後継機種) SHK48455K パナソニック</p>
+        <p class="meta"><span class="price">2,178円</span> ・ ★4.88 (25件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ アイピット</p>
+      </div>
+    </div>
+    <div class="pitch">火災報知器って、どこに付けるか、どんなタイプを選ぶか迷いませんか。
+
+薄型なら、天井も壁も選べるし、圧迫感がないから居心地も変わらない 💡工事も不要で、気軽に始められるんです ✨
+
+25件のレビューで4.88点。シンプルで頼りになる選択肢として支持され続けているのは、万が一のときに、ちゃんと働く相棒だからなんです 🏠
+
+気になったら見てみてね。
+
+#火災報知器 #煙感知器 #薄型 #電池式 #新生活 #一人暮らし #防災 #キッチン</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=aipitshop:10059805" target="_blank" rel="noopener" data-pitch="火災報知器って、どこに付けるか、どんなタイプを選ぶか迷いませんか。
+
+薄型なら、天井も壁も選べるし、圧迫感がないから居心地も変わらない 💡工事も不要で、気軽に始められるんです ✨
+
+25件のレビューで4.88点。シンプルで頼りになる選択肢として支持され続けているのは、万が一のときに、ちゃんと働く相棒だからなんです 🏠
+
+気になったら見てみてね。
+
+#火災報知器 #煙感知器 #薄型 #電池式 #新生活 #一人暮らし #防災 #キッチン">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="火災報知器って、どこに付けるか、どんなタイプを選ぶか迷いませんか。
+
+薄型なら、天井も壁も選べるし、圧迫感がないから居心地も変わらない 💡工事も不要で、気軽に始められるんです ✨
+
+25件のレビューで4.88点。シンプルで頼りになる選択肢として支持され続けているのは、万が一のときに、ちゃんと働く相棒だからなんです 🏠
+
+気になったら見てみてね。
+
+#火災報知器 #煙感知器 #薄型 #電池式 #新生活 #一人暮らし #防災 #キッチン">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/aipitshop/shk48455k/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="chakasho-dina:10000822">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/chakasho-dina/cabinet/imgrc0144456478.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【今すぐ使える！店内全品45％OFFクーポン】《40％OFFクーポン》 ガラスタオル 5枚セット ガラスクロス マイクロファイバークロス 拭き跡が残りにくい ケバ残りにくい 水跡対策 吸水 窓拭き 鏡掃除 キッチンクロス 車 ガラス 食器 家電 掃除クロス 速乾 20x25cm5枚入り</p>
+        <p class="meta"><span class="price">1,480円</span> ・ ★4.59 (22件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ chakashodina</p>
+      </div>
+    </div>
+    <div class="pitch">窓ガラスに光が当たったときの細かなケバや拭き跡、実は繊維の太さが原因かもしれません。
+
+・極細繊維で水跡・拭きスジがぐんと減る✨
+・柔らかくて曲面もスルスル拭ける💪
+・ガラス以外にキッチンや鏡にも使える🪟
+
+今なら割引クーポンが使えるから、試してみる価値ありですよ😊
+
+#ガラス掃除 #窓拭き #鏡掃除 #マイクロファイバークロス #拭き跡 #水跡対策 #キッチンクロス #時短家事 #掃除グッズ #日用品</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=chakasho-dina:10000822" target="_blank" rel="noopener" data-pitch="窓ガラスに光が当たったときの細かなケバや拭き跡、実は繊維の太さが原因かもしれません。
+
+・極細繊維で水跡・拭きスジがぐんと減る✨
+・柔らかくて曲面もスルスル拭ける💪
+・ガラス以外にキッチンや鏡にも使える🪟
+
+今なら割引クーポンが使えるから、試してみる価値ありですよ😊
+
+#ガラス掃除 #窓拭き #鏡掃除 #マイクロファイバークロス #拭き跡 #水跡対策 #キッチンクロス #時短家事 #掃除グッズ #日用品">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="窓ガラスに光が当たったときの細かなケバや拭き跡、実は繊維の太さが原因かもしれません。
+
+・極細繊維で水跡・拭きスジがぐんと減る✨
+・柔らかくて曲面もスルスル拭ける💪
+・ガラス以外にキッチンや鏡にも使える🪟
+
+今なら割引クーポンが使えるから、試してみる価値ありですよ😊
+
+#ガラス掃除 #窓拭き #鏡掃除 #マイクロファイバークロス #拭き跡 #水跡対策 #キッチンクロス #時短家事 #掃除グッズ #日用品">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/chakasho-dina/579mabucashi/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="morigen:10000972">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/morigen/cabinet/rakuup/rakuup1/r2462_1127_0411.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【最大で10万ポイント当たる】トラウト いくら 醤油漬け 250g×2パック 計500g サーモン 鮭 おせち 丼 ギフト プレゼント お歳暮</p>
+        <p class="meta"><span class="price">7,380円</span> ・ ★4.34 (70件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 食の達人森源商店</p>
+      </div>
+    </div>
+    <div class="pitch">粒は小ぶりだけど、出汁にこだわった味わいが最高✨
+
+丼にのせても、おせちに添えても、ギフトとして誰もが喜ぶ一品です💕🎁
+
+#いくら醤油漬け #お歳暮 #ギフト #丼 #サーモン</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=morigen:10000972" target="_blank" rel="noopener" data-pitch="粒は小ぶりだけど、出汁にこだわった味わいが最高✨
+
+丼にのせても、おせちに添えても、ギフトとして誰もが喜ぶ一品です💕🎁
+
+#いくら醤油漬け #お歳暮 #ギフト #丼 #サーモン">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="粒は小ぶりだけど、出汁にこだわった味わいが最高✨
+
+丼にのせても、おせちに添えても、ギフトとして誰もが喜ぶ一品です💕🎁
+
+#いくら醤油漬け #お歳暮 #ギフト #丼 #サーモン">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/morigen/igran-006set2/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="roomy:10018196">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5n-8/ymz5505-tp042-0_gt01.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【特典付】［ クランプ式 伸縮スライドラック シンク下引き出し用 / シンク下引き出し幅伸縮スライドラック タワー D30 / D40 ］山崎実業 tower シンク下 収納 シンク下収納 引き出し スライド スライド式 ラック 棚 スライドレール 伸縮 キッチン収納 フライパン お鍋 公式</p>
+        <p class="meta"><span class="price">9,900円</span> ・ ★4.36 (416件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ インテリアショップ roomy</p>
+      </div>
+    </div>
+    <div class="pitch">シンク下をがっぽり活用できるスライドラック✨
+
+朝、フライパンを探してかがまない。
+夜、鍋をさっと引き出す。
+調味料もボウルも、上下に分けて片付く。
+
+引き出しの幅に合わせて伸縮できるから、ムダなくスッと収まる。
+天板は片手でスライドするだけで、下段も楽々アクセス。
+デッドスペースが使える喜びを感じてほしい🏠💚
+
+#シンク下収納 #キッチン収納 #山崎実業 #tower #スライドラック #引き出し整理 #シンク下 #キッチン雑貨</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=roomy:10018196" target="_blank" rel="noopener" data-pitch="シンク下をがっぽり活用できるスライドラック✨
+
+朝、フライパンを探してかがまない。
+夜、鍋をさっと引き出す。
+調味料もボウルも、上下に分けて片付く。
+
+引き出しの幅に合わせて伸縮できるから、ムダなくスッと収まる。
+天板は片手でスライドするだけで、下段も楽々アクセス。
+デッドスペースが使える喜びを感じてほしい🏠💚
+
+#シンク下収納 #キッチン収納 #山崎実業 #tower #スライドラック #引き出し整理 #シンク下 #キッチン雑貨">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="シンク下をがっぽり活用できるスライドラック✨
+
+朝、フライパンを探してかがまない。
+夜、鍋をさっと引き出す。
+調味料もボウルも、上下に分けて片付く。
+
+引き出しの幅に合わせて伸縮できるから、ムダなくスッと収まる。
+天板は片手でスライドするだけで、下段も楽々アクセス。
+デッドスペースが使える喜びを感じてほしい🏠💚
+
+#シンク下収納 #キッチン収納 #山崎実業 #tower #スライドラック #引き出し整理 #シンク下 #キッチン雑貨">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/roomy/ymz26feb26b02/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="aftershokz-official:10000071">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/aftershokz-official/cabinet/12479442/14171058/14295714/imgrc0164023707.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【11/27~ブラックフライデーSALE！30％OFF】Shokz OpenDots ONE ワイヤレスイヤホン 耳を塞がない オープンイヤー イヤーカフ イヤホン パワフルな低音 急速充電 Bluetooth5.4 防塵防水 送料無料 あす楽 24ヶ月保証 公式ストア ショックス おすすめ</p>
+        <p class="meta"><span class="price">19,273円</span> ・ ★4.66 (230件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ Shokz Official Store</p>
+      </div>
+    </div>
+    <div class="pitch">耳を塞がないから、一日中着けていられるんです。🎧
+
+周りの音が聞こえるオープンイヤー設計で、仕事中も運動中も安心。なのにパワフルな低音が楽しめちゃう。急速充電に防塵防水、24ヶ月保証と機能も充実だから、長く愛用できるのが選ばれ続ける理由。
+
+公式ストアでチェックしてみてね✨
+
+#オープンイヤーイヤホン #ワイヤレスイヤホン #Shokz #耳を塞がない #イヤーカフ #テレワーク #仕事 #運動 #防水イヤホン</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=aftershokz-official:10000071" target="_blank" rel="noopener" data-pitch="耳を塞がないから、一日中着けていられるんです。🎧
+
+周りの音が聞こえるオープンイヤー設計で、仕事中も運動中も安心。なのにパワフルな低音が楽しめちゃう。急速充電に防塵防水、24ヶ月保証と機能も充実だから、長く愛用できるのが選ばれ続ける理由。
+
+公式ストアでチェックしてみてね✨
+
+#オープンイヤーイヤホン #ワイヤレスイヤホン #Shokz #耳を塞がない #イヤーカフ #テレワーク #仕事 #運動 #防水イヤホン">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="耳を塞がないから、一日中着けていられるんです。🎧
+
+周りの音が聞こえるオープンイヤー設計で、仕事中も運動中も安心。なのにパワフルな低音が楽しめちゃう。急速充電に防塵防水、24ヶ月保証と機能も充実だから、長く愛用できるのが選ばれ続ける理由。
+
+公式ストアでチェックしてみてね✨
+
+#オープンイヤーイヤホン #ワイヤレスイヤホン #Shokz #耳を塞がない #イヤーカフ #テレワーク #仕事 #運動 #防水イヤホン">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/aftershokz-official/skz-sp-000173/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-05";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
