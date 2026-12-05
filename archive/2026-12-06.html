@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-06</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-06 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="cerestbread:10000186">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/cerestbread/cabinet/bread/bagel/49008-2.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">セレストブレッドオリジナル もちもちベーグル 選べる20個セット 10種類×2個 パン 低糖質 低カロリーローファット［冷凍のみ]【送料無料】［予約販売：12月5日以降3～4営業日で出荷］</p>
+        <p class="meta"><span class="price">8,560円</span> ・ ★4.75 (862件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ セレストブレッド</p>
+      </div>
+    </div>
+    <div class="pitch">送料無料で10種類が全部試せるから、好みのベーグルがきっと見つかる🥯
+
+・もちもちとパリパリの二つ食感が味わえる
+・低カロリー・低脂質で健康志向の方にも◎
+・冷凍だからいつでも好きなタイミングで食べられる
+
+862件のレビューで支持されてるのは、やっぱり味の種類が豊富だからなんでしょうね。いろいろ試してみたい方は、ぜひ覗いてみてください💕
+
+#ベーグル #低カロリー #低脂質 #冷凍パン #食べ比べ #もっちり #朝食 #パン好きさんと繋がりたい #送料無料 #国産</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=cerestbread:10000186" target="_blank" rel="noopener" data-pitch="送料無料で10種類が全部試せるから、好みのベーグルがきっと見つかる🥯
+
+・もちもちとパリパリの二つ食感が味わえる
+・低カロリー・低脂質で健康志向の方にも◎
+・冷凍だからいつでも好きなタイミングで食べられる
+
+862件のレビューで支持されてるのは、やっぱり味の種類が豊富だからなんでしょうね。いろいろ試してみたい方は、ぜひ覗いてみてください💕
+
+#ベーグル #低カロリー #低脂質 #冷凍パン #食べ比べ #もっちり #朝食 #パン好きさんと繋がりたい #送料無料 #国産">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="送料無料で10種類が全部試せるから、好みのベーグルがきっと見つかる🥯
+
+・もちもちとパリパリの二つ食感が味わえる
+・低カロリー・低脂質で健康志向の方にも◎
+・冷凍だからいつでも好きなタイミングで食べられる
+
+862件のレビューで支持されてるのは、やっぱり味の種類が豊富だからなんでしょうね。いろいろ試してみたい方は、ぜひ覗いてみてください💕
+
+#ベーグル #低カロリー #低脂質 #冷凍パン #食べ比べ #もっちり #朝食 #パン好きさんと繋がりたい #送料無料 #国産">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/cerestbread/49008-2/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="hitoma:10000271">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hitoma/cabinet/07970643/09521609/11173102/imgrc0144735571.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【スーパーSALE特別価格！】 ひとま 国産 天然 無添加 無塩 鮭 切り身 40g 20切 800g 魚 骨取り 骨なし 北海道産 秋鮭 冷凍 バラ凍結 サケ まぐろの海商</p>
+        <p class="meta"><span class="price">3,510円</span> ・ ★4.56 (5036件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 魚とギフトの店　ひとま楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">毎日の魚料理、骨があるから面倒だなって思いませんか。
+
+こちらは北海道産の天然秋鮭を骨取りで仕上げた切り身。無添加・無塩だから、焼いてそのままでも、味付けしてアレンジしても使える💕
+
+バラ凍結で一切れずつ取り出せるのが便利で、5000件超えのレビューで選ばれ続けているんです。鮭本来の味わいをシンプルに楽しめるから、毎日の準備がぐんと楽になる✨
+
+気になったらチェックしてみてね！
+
+#北海道産鮭 #骨なし魚 #冷凍鮭 #時短料理 #お弁当おかず #朝ごはん #無添加食品 #高タンパク</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=hitoma:10000271" target="_blank" rel="noopener" data-pitch="毎日の魚料理、骨があるから面倒だなって思いませんか。
+
+こちらは北海道産の天然秋鮭を骨取りで仕上げた切り身。無添加・無塩だから、焼いてそのままでも、味付けしてアレンジしても使える💕
+
+バラ凍結で一切れずつ取り出せるのが便利で、5000件超えのレビューで選ばれ続けているんです。鮭本来の味わいをシンプルに楽しめるから、毎日の準備がぐんと楽になる✨
+
+気になったらチェックしてみてね！
+
+#北海道産鮭 #骨なし魚 #冷凍鮭 #時短料理 #お弁当おかず #朝ごはん #無添加食品 #高タンパク">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎日の魚料理、骨があるから面倒だなって思いませんか。
+
+こちらは北海道産の天然秋鮭を骨取りで仕上げた切り身。無添加・無塩だから、焼いてそのままでも、味付けしてアレンジしても使える💕
+
+バラ凍結で一切れずつ取り出せるのが便利で、5000件超えのレビューで選ばれ続けているんです。鮭本来の味わいをシンプルに楽しめるから、毎日の準備がぐんと楽になる✨
+
+気になったらチェックしてみてね！
+
+#北海道産鮭 #骨なし魚 #冷凍鮭 #時短料理 #お弁当おかず #朝ごはん #無添加食品 #高タンパク">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/hitoma/kaisho-sake/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kintsu:10676437">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kintsu/cabinet/-item02/hard-quiltshl-ip_top.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【本日限25%OFFクーポン】【楽天1位】公式 Elegante キルティング iPhone18 Pro ケース iPhone17e 17 18 pro max air iPhone16e 16 plus ケース iPhone15 ケース iPhone14 13 12 11 iPhone se 第3世代 カバー スマホケース スマホショルダー カード収納 ミラー スタンド TJ</p>
+        <p class="meta"><span class="price">2,980円</span> ・ ★4.6 (3992件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ Elegante（エレガンテ）</p>
+      </div>
+    </div>
+    <div class="pitch">iPhoneケースにミラーとカード収納があったら、便利だと思いませんか？
+
+このケースなら、お財布を持たずに出かけられちゃう✨ カードと鏡がケースに入ってるから、ちょっとそこまでの移動も身軽。キルティング調の上品な見た目だから、ビジネスシーンにも使えます。ショルダーストラップは取り外し可能で、シーンに合わせて使い分けられるのも推し♡
+
+本日限25%OFFクーポン付きなので、気になったらチェック！
+
+#iPhoneケース #スマホショルダー #カード収納 #ミラー付き #プチプラ #時短グッズ #お出かけグッズ #女性へのギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kintsu:10676437" target="_blank" rel="noopener" data-pitch="iPhoneケースにミラーとカード収納があったら、便利だと思いませんか？
+
+このケースなら、お財布を持たずに出かけられちゃう✨ カードと鏡がケースに入ってるから、ちょっとそこまでの移動も身軽。キルティング調の上品な見た目だから、ビジネスシーンにも使えます。ショルダーストラップは取り外し可能で、シーンに合わせて使い分けられるのも推し♡
+
+本日限25%OFFクーポン付きなので、気になったらチェック！
+
+#iPhoneケース #スマホショルダー #カード収納 #ミラー付き #プチプラ #時短グッズ #お出かけグッズ #女性へのギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="iPhoneケースにミラーとカード収納があったら、便利だと思いませんか？
+
+このケースなら、お財布を持たずに出かけられちゃう✨ カードと鏡がケースに入ってるから、ちょっとそこまでの移動も身軽。キルティング調の上品な見た目だから、ビジネスシーンにも使えます。ショルダーストラップは取り外し可能で、シーンに合わせて使い分けられるのも推し♡
+
+本日限25%OFFクーポン付きなので、気になったらチェック！
+
+#iPhoneケース #スマホショルダー #カード収納 #ミラー付き #プチプラ #時短グッズ #お出かけグッズ #女性へのギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kintsu/hard-quiltshldr-ip/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="exception5251:10000072">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/c-00030.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【楽天ランキング1位】キッチンバサミ はさみ 食洗器対応 分解して洗える 鋭い切れ味 キッチンはさみ ステンレス製 栓抜き 蓋開け 缶開け 多機能 お手入れ簡単 握りやすい 料理ハサミ 調理用 家庭用 レストラン用 料理用 ハサミc-00030</p>
+        <p class="meta"><span class="price">4,480円</span> ・ ★4.46 (4496件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ EXCEPTION本店</p>
+      </div>
+    </div>
+    <div class="pitch">分解して丸洗いできるから、衛生的に使い続けられる✨
+
+肉や魚を切った後、バクテリアが繁殖しやすい刃と持ち手の隙間まで洗える。食洗器対応だから毎日のお手入れも簡単なんですよね。
+
+4000件超のレビューで支持されてるのも、清潔に保てるからこそ🙌
+
+気になったらチェックしてみてね！
+
+#キッチンバサミ #調理ハサミ #便利グッズ #キッチン用品 #時短調理 #お手入れ簡単 #食洗器対応 #プレゼント #新生活準備</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=exception5251:10000072" target="_blank" rel="noopener" data-pitch="分解して丸洗いできるから、衛生的に使い続けられる✨
+
+肉や魚を切った後、バクテリアが繁殖しやすい刃と持ち手の隙間まで洗える。食洗器対応だから毎日のお手入れも簡単なんですよね。
+
+4000件超のレビューで支持されてるのも、清潔に保てるからこそ🙌
+
+気になったらチェックしてみてね！
+
+#キッチンバサミ #調理ハサミ #便利グッズ #キッチン用品 #時短調理 #お手入れ簡単 #食洗器対応 #プレゼント #新生活準備">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="分解して丸洗いできるから、衛生的に使い続けられる✨
+
+肉や魚を切った後、バクテリアが繁殖しやすい刃と持ち手の隙間まで洗える。食洗器対応だから毎日のお手入れも簡単なんですよね。
+
+4000件超のレビューで支持されてるのも、清潔に保てるからこそ🙌
+
+気になったらチェックしてみてね！
+
+#キッチンバサミ #調理ハサミ #便利グッズ #キッチン用品 #時短調理 #お手入れ簡単 #食洗器対応 #プレゼント #新生活準備">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/exception5251/c-00030/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="maguronoyamashita:10000018">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/maguronoyamashita/cabinet/event/14202138/45offcp_b_thum.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【45%OFFクーポン★11日(金)01:59まで】2,480円⇒1,364円！5セット購入で700gおまけ付 100g×17Pの総量1.7kgが6,820円！ねぎとろ丼1杯あたり402円♪複数購入で最大おまけ7パック!![ねぎとろ 200g 100g×2パック] 天然まぐろ冷凍 個包装 静岡県</p>
+        <p class="meta"><span class="price">2,480円</span> ・ ★4.51 (703件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ まぐろのヤマシタ</p>
+      </div>
+    </div>
+    <div class="pitch">個包装だから、相手が食べたい時に食べたい分だけ使える🍣✨
+冷凍で日持ちするから、贈り物に最適。
+
+#ねぎとろ #贈り物 #天然まぐろ #冷凍食品 #敬老の日</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=maguronoyamashita:10000018" target="_blank" rel="noopener" data-pitch="個包装だから、相手が食べたい時に食べたい分だけ使える🍣✨
+冷凍で日持ちするから、贈り物に最適。
+
+#ねぎとろ #贈り物 #天然まぐろ #冷凍食品 #敬老の日">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="個包装だから、相手が食べたい時に食べたい分だけ使える🍣✨
+冷凍で日持ちするから、贈り物に最適。
+
+#ねぎとろ #贈り物 #天然まぐろ #冷凍食品 #敬老の日">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/maguronoyamashita/20000001/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="matsuyoshi:10002134">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/matsuyoshi/cabinet/supersale/10674838/imgrc0104949394j.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【数量限定★半額以下】ステーキ肉 松阪牛 A5 サーロイン ステーキ 150g×2枚 肉 牛肉 お歳暮 御歳暮 ギフト 2026 肉ギフト プレゼント 父 食べ物 食品 グルメ 誕生日 サーロインステーキ 内祝 内祝い 高級和牛 黒毛和牛 和牛 松坂牛 お取り寄せ 誕生日祝い 松阪肉 お祝い</p>
+        <p class="meta"><span class="price">5,980円</span> ・ ★4.48 (112件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 松阪牛　三重松良</p>
+      </div>
+    </div>
+    <div class="pitch">特別な日の食卓を、上質に変えたい。
+
+焼き上がった松阪牛から、
+じゅわっと脂が溶け出す。
+
+箸を入れると、するりと切れる。
+口の中で、とろける食感。
+
+濃厚な旨みが、ふわりと広がる。
+
+A5ランクの極上霜降りだから、
+ステーキひとつで、ごちそうになる。🥩✨
+
+#松阪牛 #サーロインステーキ #A5ランク #ステーキ肉 #黒毛和牛 #お取り寄せグルメ #ギフト #特別な日</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=matsuyoshi:10002134" target="_blank" rel="noopener" data-pitch="特別な日の食卓を、上質に変えたい。
+
+焼き上がった松阪牛から、
+じゅわっと脂が溶け出す。
+
+箸を入れると、するりと切れる。
+口の中で、とろける食感。
+
+濃厚な旨みが、ふわりと広がる。
+
+A5ランクの極上霜降りだから、
+ステーキひとつで、ごちそうになる。🥩✨
+
+#松阪牛 #サーロインステーキ #A5ランク #ステーキ肉 #黒毛和牛 #お取り寄せグルメ #ギフト #特別な日">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="特別な日の食卓を、上質に変えたい。
+
+焼き上がった松阪牛から、
+じゅわっと脂が溶け出す。
+
+箸を入れると、するりと切れる。
+口の中で、とろける食感。
+
+濃厚な旨みが、ふわりと広がる。
+
+A5ランクの極上霜降りだから、
+ステーキひとつで、ごちそうになる。🥩✨
+
+#松阪牛 #サーロインステーキ #A5ランク #ステーキ肉 #黒毛和牛 #お取り寄せグルメ #ギフト #特別な日">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/matsuyoshi/a5sirsteak400/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="suisosum-shop:10000001">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/suisosum-shop/cabinet/h_/pc_01/750g/hakusui_sa_70.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">＼赤字覚悟の50％OFF★12月4日20:00-12月11日01:59／ 入浴剤 水素入浴剤 H＆ アッシュアンド 750g 1個 30回分 炭酸 炭酸入浴剤 重炭酸 高濃度 水素 塩素除去 保湿 無香料 ナノバブル 国産 女性 ギフト プレゼント プチギフト 水素風呂 疲労 回復 睡眠</p>
+        <p class="meta"><span class="price">1,900円</span> ・ ★4.68 (7188件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ SUISOSUM公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">仕事から帰ってきたときのお風呂が変わる✨
+
+・水素がサッと巡って、疲れた体が目覚める
+・30回分で気軽に試せる価格、今なら50％OFF
+・国産で安心、肌にも優しい
+
+大学の研究データをもとに開発されたから、効果の実感が違うんです。毎晩のルーティンにしたくなりますよ💙
+
+#水素入浴剤 #入浴剤 #疲労回復 #温活 #美肌 #睡眠 #ギフト #プレゼント #日用品 #セール</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=suisosum-shop:10000001" target="_blank" rel="noopener" data-pitch="仕事から帰ってきたときのお風呂が変わる✨
+
+・水素がサッと巡って、疲れた体が目覚める
+・30回分で気軽に試せる価格、今なら50％OFF
+・国産で安心、肌にも優しい
+
+大学の研究データをもとに開発されたから、効果の実感が違うんです。毎晩のルーティンにしたくなりますよ💙
+
+#水素入浴剤 #入浴剤 #疲労回復 #温活 #美肌 #睡眠 #ギフト #プレゼント #日用品 #セール">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="仕事から帰ってきたときのお風呂が変わる✨
+
+・水素がサッと巡って、疲れた体が目覚める
+・30回分で気軽に試せる価格、今なら50％OFF
+・国産で安心、肌にも優しい
+
+大学の研究データをもとに開発されたから、効果の実感が違うんです。毎晩のルーティンにしたくなりますよ💙
+
+#水素入浴剤 #入浴剤 #疲労回復 #温活 #美肌 #睡眠 #ギフト #プレゼント #日用品 #セール">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/suisosum-shop/hakusui/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kashiwa01:10000346">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kashiwa01/cabinet/kc/ksw-kc0009-d.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【5日枚数限定全品65%OFFクーポン】オイルスプレー 逆さスプレー 100ml 1回0.2ml 定量噴霧 3Dノズル 垂直ミスト 油スプレー 霧吹き ガラス製 耐熱 減油 カロリーカット 節約 エアフライヤー ノンフライヤー 調理器具 キッチン用品 専用台座付き アイボリー</p>
+        <p class="meta"><span class="price">4,580円</span> ・ ★4.56 (32件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ 柏楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">油スプレーって、使いこなせるか心配じゃないですか？💭
+でも5日枚数限定の65%OFFクーポンがあるから、試しやすいんですよ！
+
+逆さでも使える3Dノズルで、どんな角度でも定量噴霧。ガラス製だから耐熱で長く使えます。
+専用台座付きだからキッチンに立てて置けて、スタイリッシュ✨
+
+評価も高くて、実際に愛用してる人が多いのも心強い。
+さっそくチェックしてみてね！
+
+#オイルスプレー #油スプレー #キッチン用品 #時短調理 #エアフライヤー #ガラス製 #カロリーカット #新生活</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kashiwa01:10000346" target="_blank" rel="noopener" data-pitch="油スプレーって、使いこなせるか心配じゃないですか？💭
+でも5日枚数限定の65%OFFクーポンがあるから、試しやすいんですよ！
+
+逆さでも使える3Dノズルで、どんな角度でも定量噴霧。ガラス製だから耐熱で長く使えます。
+専用台座付きだからキッチンに立てて置けて、スタイリッシュ✨
+
+評価も高くて、実際に愛用してる人が多いのも心強い。
+さっそくチェックしてみてね！
+
+#オイルスプレー #油スプレー #キッチン用品 #時短調理 #エアフライヤー #ガラス製 #カロリーカット #新生活">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="油スプレーって、使いこなせるか心配じゃないですか？💭
+でも5日枚数限定の65%OFFクーポンがあるから、試しやすいんですよ！
+
+逆さでも使える3Dノズルで、どんな角度でも定量噴霧。ガラス製だから耐熱で長く使えます。
+専用台座付きだからキッチンに立てて置けて、スタイリッシュ✨
+
+評価も高くて、実際に愛用してる人が多いのも心強い。
+さっそくチェックしてみてね！
+
+#オイルスプレー #油スプレー #キッチン用品 #時短調理 #エアフライヤー #ガラス製 #カロリーカット #新生活">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kashiwa01/ksw-kc0009/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="eunicedress:10001856">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item8/euni-75r.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">12/4 20:00～【先着クーポンで60％OFF】LEDデスクライト 目に優しい 卓上ライト 電気スタンド テーブルライト LEDライト USB充電 5段階調色 ルームライト タイマー機能 照明器具 学習机 勉強机 読書 ブルーライト対策 おしゃれ 母の日 （T）</p>
+        <p class="meta"><span class="price">3,580円</span> ・ ★4.5 (367件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ 京童工房（きょうわらべこうぼう）</p>
+      </div>
+    </div>
+    <div class="pitch">夜勤や勉強で目が疲れやすくありませんか？
+
+ブルーライト軽減で目に優しいのに、5段階調色だから朝も夜も使える☀️💡 USB充電でコード交換いらず、タイマー機能で寝落ちしても安心。367件のレビューで4.5点の信頼感、折りたたみできるコンパクト設計だからどんなデスクにも馴染みます。
+
+#デスクライト #LED照明 #目に優しい #ブルーライト対策 #USB充電 #勉強机 #卓上ライト #おしゃれ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=eunicedress:10001856" target="_blank" rel="noopener" data-pitch="夜勤や勉強で目が疲れやすくありませんか？
+
+ブルーライト軽減で目に優しいのに、5段階調色だから朝も夜も使える☀️💡 USB充電でコード交換いらず、タイマー機能で寝落ちしても安心。367件のレビューで4.5点の信頼感、折りたたみできるコンパクト設計だからどんなデスクにも馴染みます。
+
+#デスクライト #LED照明 #目に優しい #ブルーライト対策 #USB充電 #勉強机 #卓上ライト #おしゃれ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="夜勤や勉強で目が疲れやすくありませんか？
+
+ブルーライト軽減で目に優しいのに、5段階調色だから朝も夜も使える☀️💡 USB充電でコード交換いらず、タイマー機能で寝落ちしても安心。367件のレビューで4.5点の信頼感、折りたたみできるコンパクト設計だからどんなデスクにも馴染みます。
+
+#デスクライト #LED照明 #目に優しい #ブルーライト対策 #USB充電 #勉強机 #卓上ライト #おしゃれ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/eunicedress/euni-75/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="angelingg:10001004">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00154/ag-r-00154.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【最大50%オフクーポン★スーパーセール】吸盤フック 強力 おしゃれ 浴室 玄関 キッチン 洗面所 簡単 工具不要 貼り直し再利用 防錆 防水 ステンレス モノトーン 賃貸 穴あけ不要 ガラス 鏡 冷蔵庫 玄関ドア 小物掛け タオル掛け 傘フック 2個セット 4個セット</p>
+        <p class="meta"><span class="price">1,280円</span> ・ ★4.15 (1964件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ Angeling（エンジェリング）</p>
+      </div>
+    </div>
+    <div class="pitch">水洗いするだけで粘着力が復活するから、何度も貼り直して使える🪝
+
+粘着フックはすぐ剥がれて困る、そんなお悩みを解決。分厚い吸盤と水の力でタオルも傘も掛けられて、賃貸でも安心です。
+
+シックなステンレス調だから、浴室や玄関など場所を選ばず馴染むのも意外な利点✨
+
+気になったらチェックしてみてね。
+
+#吸盤フック #強力フック #タオル掛け #賃貸対応 #穴あけ不要 #浴室用品 #玄関収納 #キッチン雑貨 #便利グッズ #モノトーン</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=angelingg:10001004" target="_blank" rel="noopener" data-pitch="水洗いするだけで粘着力が復活するから、何度も貼り直して使える🪝
+
+粘着フックはすぐ剥がれて困る、そんなお悩みを解決。分厚い吸盤と水の力でタオルも傘も掛けられて、賃貸でも安心です。
+
+シックなステンレス調だから、浴室や玄関など場所を選ばず馴染むのも意外な利点✨
+
+気になったらチェックしてみてね。
+
+#吸盤フック #強力フック #タオル掛け #賃貸対応 #穴あけ不要 #浴室用品 #玄関収納 #キッチン雑貨 #便利グッズ #モノトーン">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="水洗いするだけで粘着力が復活するから、何度も貼り直して使える🪝
+
+粘着フックはすぐ剥がれて困る、そんなお悩みを解決。分厚い吸盤と水の力でタオルも傘も掛けられて、賃貸でも安心です。
+
+シックなステンレス調だから、浴室や玄関など場所を選ばず馴染むのも意外な利点✨
+
+気になったらチェックしてみてね。
+
+#吸盤フック #強力フック #タオル掛け #賃貸対応 #穴あけ不要 #浴室用品 #玄関収納 #キッチン雑貨 #便利グッズ #モノトーン">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/angelingg/ag-r-00154/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-06";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
