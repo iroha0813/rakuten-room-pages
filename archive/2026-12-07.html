@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-07</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-07 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="z-mall:10053900">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/z-mall/cabinet/happybag/261205-9019-0009/9019-0009-1.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【数量限定！】北欧の冬じたく福袋 食器 北欧 福袋 中身が見える 2027 アラビア イッタラ 選べる 食器セット ロールストランド ナハトマン iittala ARABIA プレート お皿 ボウル マグカップ キッチン おしゃれ 洋食器 パラティッシ スンヌンタイ ティーマ カステヘルミ</p>
+        <p class="meta"><span class="price">15,000円</span> ・ ★4.72 (1013件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ Z-MALL</p>
+      </div>
+    </div>
+    <div class="pitch">冬のおうちカフェ、食器選びで迷ったらこれ一択かも🤔✨
+
+・アラビア、イッタラ、ナハトマンが一度に揃う
+・色合わせまで考え抜かれたセット内容
+・選べる6パターンだから好みの世界観が見つかる
+
+1000件超の高評価も納得、バイヤーこだわりの組み合わせなら届いたその日からおうちカフェの完成です☕
+
+#北欧食器 #福袋 #アラビア #イッタラ #食器セット #冬ごもり #おうちカフェ #おしゃれな食器 #プレート #キッチン雑貨</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=z-mall:10053900" target="_blank" rel="noopener" data-pitch="冬のおうちカフェ、食器選びで迷ったらこれ一択かも🤔✨
+
+・アラビア、イッタラ、ナハトマンが一度に揃う
+・色合わせまで考え抜かれたセット内容
+・選べる6パターンだから好みの世界観が見つかる
+
+1000件超の高評価も納得、バイヤーこだわりの組み合わせなら届いたその日からおうちカフェの完成です☕
+
+#北欧食器 #福袋 #アラビア #イッタラ #食器セット #冬ごもり #おうちカフェ #おしゃれな食器 #プレート #キッチン雑貨">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="冬のおうちカフェ、食器選びで迷ったらこれ一択かも🤔✨
+
+・アラビア、イッタラ、ナハトマンが一度に揃う
+・色合わせまで考え抜かれたセット内容
+・選べる6パターンだから好みの世界観が見つかる
+
+1000件超の高評価も納得、バイヤーこだわりの組み合わせなら届いたその日からおうちカフェの完成です☕
+
+#北欧食器 #福袋 #アラビア #イッタラ #食器セット #冬ごもり #おうちカフェ #おしゃれな食器 #プレート #キッチン雑貨">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/z-mall/9019-0009/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="bellemaison-interior:10169456">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/bellemaison-interior/cabinet/tokko_images_01/28_43/1268428_h1_b1.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【20%OFF!～12/11 09:59】[楽天1位] 浮かせて干す 壁付け物干し ピン設置 | ホワイト 耐荷重量10kg | [物干し竿付き] エア干し 取り付け 簡単 浮かせる 賃貸 コンパクト リビング 省スペース 石膏ボード 部屋干し 雨 物干し ものほし 物干 物干し 室内物干し</p>
+        <p class="meta"><span class="price">7,192円</span> ・ ★4.55 (452件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ 家具・インテリアのベルメゾン</p>
+      </div>
+    </div>
+    <div class="pitch">壁に付けるから、部屋が広く使える。🏠
+
+賃貸でも簡単に取り付けられて、もらった人がすぐに活躍させられるのが喜ばれる理由です✨💕
+
+#壁付け物干し #部屋干し #省スペース #賃貸 #梅雨対策</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=bellemaison-interior:10169456" target="_blank" rel="noopener" data-pitch="壁に付けるから、部屋が広く使える。🏠
+
+賃貸でも簡単に取り付けられて、もらった人がすぐに活躍させられるのが喜ばれる理由です✨💕
+
+#壁付け物干し #部屋干し #省スペース #賃貸 #梅雨対策">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="壁に付けるから、部屋が広く使える。🏠
+
+賃貸でも簡単に取り付けられて、もらった人がすぐに活躍させられるのが喜ばれる理由です✨💕
+
+#壁付け物干し #部屋干し #省スペース #賃貸 #梅雨対策">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/bellemaison-interior/1044025-001/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="darkangel:10037662">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/11/5116-main-261105.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【先着50点限定80%OFF：1点1,990円〜！先着クーポンで】毛布 もこもち毛布 シングル セミダブル ダブル ハーフ ブランケット ひざ掛け もこもこ 掛け毛布 ラグジュアリー ウォーム おしゃれ マイクロファイバー あったかい 大判 sサイズが最安[a_5980bag] [福袋zbag]</p>
+        <p class="meta"><span class="price">9,950円</span> ・ ★4.08 (120件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ Dark Angel （ダークエンジェル）</p>
+      </div>
+    </div>
+    <div class="pitch">ソファでゴロゴロ。
+
+毛布をかける。
+
+あ、静電気がない。💡
+
+髪が立たない。
+
+肌に優しい素材だから、
+
+顔に当てても気持ちいい 😊
+
+吸湿発熱だから蒸れないし、
+
+抗菌防臭だから毎日かけても安心 ✨
+
+極上のとろとろ感に包まれながら、
+
+ストレスなく過ごせる毛布です 🛋️
+
+#毛布 #ブランケット #冬支度 #おうち時間 #あったかい #マイクロファイバー #ひざ掛け #プレゼント</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=darkangel:10037662" target="_blank" rel="noopener" data-pitch="ソファでゴロゴロ。
+
+毛布をかける。
+
+あ、静電気がない。💡
+
+髪が立たない。
+
+肌に優しい素材だから、
+
+顔に当てても気持ちいい 😊
+
+吸湿発熱だから蒸れないし、
+
+抗菌防臭だから毎日かけても安心 ✨
+
+極上のとろとろ感に包まれながら、
+
+ストレスなく過ごせる毛布です 🛋️
+
+#毛布 #ブランケット #冬支度 #おうち時間 #あったかい #マイクロファイバー #ひざ掛け #プレゼント">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ソファでゴロゴロ。
+
+毛布をかける。
+
+あ、静電気がない。💡
+
+髪が立たない。
+
+肌に優しい素材だから、
+
+顔に当てても気持ちいい 😊
+
+吸湿発熱だから蒸れないし、
+
+抗菌防臭だから毎日かけても安心 ✨
+
+極上のとろとろ感に包まれながら、
+
+ストレスなく過ごせる毛布です 🛋️
+
+#毛布 #ブランケット #冬支度 #おうち時間 #あったかい #マイクロファイバー #ひざ掛け #プレゼント">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/darkangel/ac2510-5116/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="vanilla:10003812">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/vanilla/cabinet/03608264/set/bestset/500dai_tp10.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【43％OFF】ショーコラ大感謝セット（送料無料）[12/8-12/22着迄] チョコレート 横浜 バニラビーンズ | チョコサンド チョコ クッキー 洋菓子 お菓子 高級 おしゃれ 福袋 個包装 詰め合わせ お取り寄せ スイーツ 誕生日 祝い お礼 プレゼント 手土産 パーティー</p>
+        <p class="meta"><span class="price">4,490円</span> ・ ★4.71 (1633件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 横浜チョコレートのバニラビーンズ</p>
+      </div>
+    </div>
+    <div class="pitch">年末年始、センスのいい手土産で褒められたくありませんか？
+
+バニラビーズのショコラなら、横浜の有名店らしい上質さが詰まってます💎チョコサンドから生チョコまで、個包装だから配りやすいのも嬉しい😊1600件以上のレビューで支持されてるのも、信頼の証です✨
+
+今なら感謝セット。気になったらチェックしてみて💕
+
+#チョコレート #手土産 #お取り寄せ #横浜スイーツ #クッキーサンド #高級菓子 #詰め合わせ #冬のおもたせ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=vanilla:10003812" target="_blank" rel="noopener" data-pitch="年末年始、センスのいい手土産で褒められたくありませんか？
+
+バニラビーズのショコラなら、横浜の有名店らしい上質さが詰まってます💎チョコサンドから生チョコまで、個包装だから配りやすいのも嬉しい😊1600件以上のレビューで支持されてるのも、信頼の証です✨
+
+今なら感謝セット。気になったらチェックしてみて💕
+
+#チョコレート #手土産 #お取り寄せ #横浜スイーツ #クッキーサンド #高級菓子 #詰め合わせ #冬のおもたせ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="年末年始、センスのいい手土産で褒められたくありませんか？
+
+バニラビーズのショコラなら、横浜の有名店らしい上質さが詰まってます💎チョコサンドから生チョコまで、個包装だから配りやすいのも嬉しい😊1600件以上のレビューで支持されてるのも、信頼の証です✨
+
+今なら感謝セット。気になったらチェックしてみて💕
+
+#チョコレート #手土産 #お取り寄せ #横浜スイーツ #クッキーサンド #高級菓子 #詰め合わせ #冬のおもたせ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/vanilla/chptc-best-rg/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="starfilter:10000089">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015727.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【お得なクーポン配布中】スターフィルター 換気扇 フィルター 交換用 3枚 キッチン 期間限定 新生活 シロッコファンまできれい長持ち レンジフードフィルター レンジフィルター レンジフードカバー 新居 新築 一人暮らし 節約 便利グッズ 新生活 引っ越し 大掃除</p>
+        <p class="meta"><span class="price">1,830円</span> ・ ★4.77 (487件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ スターフィルター 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">レンジフードフィルターって、どのサイズを選べばいいのか迷いませんか？
+
+このフィルターは主要な機種に対応したサイズ展開があるから、ご自宅のレンジフード名をチェックすれば一目瞭然 ✨
+
+シロッコファンまで汚れない驚異の除去率で、487件のレビューから支持され続けているんです 💕
+
+ガラス繊維だから燃えない安全性も嬉しい。お得情報が配布中だから、気軽に試してみてね 🙌
+
+#レンジフードフィルター #キッチン雑貨 #換気扇フィルター #時短家事 #新生活 #一人暮らし #節約 #大掃除</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=starfilter:10000089" target="_blank" rel="noopener" data-pitch="レンジフードフィルターって、どのサイズを選べばいいのか迷いませんか？
+
+このフィルターは主要な機種に対応したサイズ展開があるから、ご自宅のレンジフード名をチェックすれば一目瞭然 ✨
+
+シロッコファンまで汚れない驚異の除去率で、487件のレビューから支持され続けているんです 💕
+
+ガラス繊維だから燃えない安全性も嬉しい。お得情報が配布中だから、気軽に試してみてね 🙌
+
+#レンジフードフィルター #キッチン雑貨 #換気扇フィルター #時短家事 #新生活 #一人暮らし #節約 #大掃除">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="レンジフードフィルターって、どのサイズを選べばいいのか迷いませんか？
+
+このフィルターは主要な機種に対応したサイズ展開があるから、ご自宅のレンジフード名をチェックすれば一目瞭然 ✨
+
+シロッコファンまで汚れない驚異の除去率で、487件のレビューから支持され続けているんです 💕
+
+ガラス繊維だから燃えない安全性も嬉しい。お得情報が配布中だから、気軽に試してみてね 🙌
+
+#レンジフードフィルター #キッチン雑貨 #換気扇フィルター #時短家事 #新生活 #一人暮らし #節約 #大掃除">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/starfilter/sfdm3/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="tarunoaji:10000604">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/tarunoaji/cabinet/konbu-a.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">塩昆布 無添加 化学調味料不使用『3袋セット塩昆布』 塩こんぶ 樽の味 しおこんぶ 食べ物 ギフト お取り寄せ 食品 グルメ お弁当 人気 おすすめ　時短【メール便1通2セットまで】メール便専用</p>
+        <p class="meta"><span class="price">2,280円</span> ・ ★4.6 (269件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 自然の食材と発酵で健幸に 樽の味</p>
+      </div>
+    </div>
+    <div class="pitch">ふりかけるだけで白米が進む、塩昆布は化学調味料不使用だから毎日安心♡
+
+播州赤穂の塩で仕上げた無添加だから、昆布の旨味と塩の上品な辛さが引き立つんです。保存料も使用していないので、家族みんなで食べられる◎
+
+20g×3袋だから、朝ごはんのお弁当詰めもラク。北海道産昆布使用で、ご飯のお供にぴったりです✨
+
+#塩昆布 #無添加食品 #お弁当 #時短ごはん #北海道産昆布 #播州赤穂の塩 #ご飯のお供 #化学調味料不使用 #グルメ #食べ物ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=tarunoaji:10000604" target="_blank" rel="noopener" data-pitch="ふりかけるだけで白米が進む、塩昆布は化学調味料不使用だから毎日安心♡
+
+播州赤穂の塩で仕上げた無添加だから、昆布の旨味と塩の上品な辛さが引き立つんです。保存料も使用していないので、家族みんなで食べられる◎
+
+20g×3袋だから、朝ごはんのお弁当詰めもラク。北海道産昆布使用で、ご飯のお供にぴったりです✨
+
+#塩昆布 #無添加食品 #お弁当 #時短ごはん #北海道産昆布 #播州赤穂の塩 #ご飯のお供 #化学調味料不使用 #グルメ #食べ物ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ふりかけるだけで白米が進む、塩昆布は化学調味料不使用だから毎日安心♡
+
+播州赤穂の塩で仕上げた無添加だから、昆布の旨味と塩の上品な辛さが引き立つんです。保存料も使用していないので、家族みんなで食べられる◎
+
+20g×3袋だから、朝ごはんのお弁当詰めもラク。北海道産昆布使用で、ご飯のお供にぴったりです✨
+
+#塩昆布 #無添加食品 #お弁当 #時短ごはん #北海道産昆布 #播州赤穂の塩 #ご飯のお供 #化学調味料不使用 #グルメ #食べ物ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/tarunoaji/shio-konbu_03b/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="exception5251:10000636">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/imgrc0115798300.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">【楽天ランキング1位】極厚10cm マットレス 高反発 三つ折り 選べる3タイプ 折りたたみ 190N 25D シングル セミダブル ダブル ベッドマットレス 抗菌 防臭 洗える 敷布団 硬め しっかり ex-t01004</p>
+        <p class="meta"><span class="price">17,650円</span> ・ ★4.45 (1130件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ EXCEPTION本店</p>
+      </div>
+    </div>
+    <div class="pitch">腰が痛くなりやすい人こそ、硬めのマットレスが必要なんです 🛏️
+
+・極厚10cmで寝心地がぜんぜん違う
+・三つ折りだから押し入れもすっきり
+・硬めの高反発で腰もサポート ✨
+
+1130件のレビューに支えられて選ばれ続けているのも納得。毎日使う寝具だからこそ、試された実績が心強いですよね 💕
+
+#マットレス #高反発マットレス #折りたたみマットレス #敷布団 #腰痛対策 #新生活 #寝具 #シングル #セミダブル #ダブル</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=exception5251:10000636" target="_blank" rel="noopener" data-pitch="腰が痛くなりやすい人こそ、硬めのマットレスが必要なんです 🛏️
+
+・極厚10cmで寝心地がぜんぜん違う
+・三つ折りだから押し入れもすっきり
+・硬めの高反発で腰もサポート ✨
+
+1130件のレビューに支えられて選ばれ続けているのも納得。毎日使う寝具だからこそ、試された実績が心強いですよね 💕
+
+#マットレス #高反発マットレス #折りたたみマットレス #敷布団 #腰痛対策 #新生活 #寝具 #シングル #セミダブル #ダブル">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="腰が痛くなりやすい人こそ、硬めのマットレスが必要なんです 🛏️
+
+・極厚10cmで寝心地がぜんぜん違う
+・三つ折りだから押し入れもすっきり
+・硬めの高反発で腰もサポート ✨
+
+1130件のレビューに支えられて選ばれ続けているのも納得。毎日使う寝具だからこそ、試された実績が心強いですよね 💕
+
+#マットレス #高反発マットレス #折りたたみマットレス #敷布団 #腰痛対策 #新生活 #寝具 #シングル #セミダブル #ダブル">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/exception5251/ex-t01004/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="lindt-chocolate:10002074">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9702572-4_2.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【公式】リンツ ホリデーラッキーバッグ 2026 5,480円【送料込】</p>
+        <p class="meta"><span class="price">5,480円</span> ・ ★4.56 (82件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ リンツ チョコレート 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">保冷バッグがかわいくて、推しチョコが詰まってて、送料込み。🎁✨
+
+リンドール好きさんには、もう最高です。
+
+#リンツ #リンドール #ホリデーギフト #チョコレート #冬のギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=lindt-chocolate:10002074" target="_blank" rel="noopener" data-pitch="保冷バッグがかわいくて、推しチョコが詰まってて、送料込み。🎁✨
+
+リンドール好きさんには、もう最高です。
+
+#リンツ #リンドール #ホリデーギフト #チョコレート #冬のギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="保冷バッグがかわいくて、推しチョコが詰まってて、送料込み。🎁✨
+
+リンドール好きさんには、もう最高です。
+
+#リンツ #リンドール #ホリデーギフト #チョコレート #冬のギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/lindt-chocolate/9701507/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="anker:10002313">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202612ss/a1695_12ss.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【期間限定セール実施中 12/11まで】Anker Power Bank (25000mAh, Built-In &amp; 巻取り式USB-Cケーブル) 【PD対応/PSE技術基準適合/USB-C入力対応 / 165W出力 MacBook PD対応Windows PC iPad Pro iPhone Galaxy Android スマートフォン ノートPC 各種】</p>
+        <p class="meta"><span class="price">10,790円</span> ・ ★4.53 (103件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ アンカー・ダイレクト楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">旅行の朝、MacBookとスマホと友達のタブレット。
+ケーブルはこれ1つ ✨
+全部同時に充電できる。
+フライト中も安心。
+帰りの駅でも余裕 🔋
+
+ケーブル2本内蔵だからバッグがスッキリ。
+4台同時充電できるから、一緒にいる人も助かる。
+贈り物にするなら、相手のライフスタイルを本当に楽にするやつ 💡
+
+#モバイルバッテリー #大容量 #急速充電 #MacBook #ギフト #テレワーク #旅行 #推し活</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=anker:10002313" target="_blank" rel="noopener" data-pitch="旅行の朝、MacBookとスマホと友達のタブレット。
+ケーブルはこれ1つ ✨
+全部同時に充電できる。
+フライト中も安心。
+帰りの駅でも余裕 🔋
+
+ケーブル2本内蔵だからバッグがスッキリ。
+4台同時充電できるから、一緒にいる人も助かる。
+贈り物にするなら、相手のライフスタイルを本当に楽にするやつ 💡
+
+#モバイルバッテリー #大容量 #急速充電 #MacBook #ギフト #テレワーク #旅行 #推し活">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="旅行の朝、MacBookとスマホと友達のタブレット。
+ケーブルはこれ1つ ✨
+全部同時に充電できる。
+フライト中も安心。
+帰りの駅でも余裕 🔋
+
+ケーブル2本内蔵だからバッグがスッキリ。
+4台同時充電できるから、一緒にいる人も助かる。
+贈り物にするなら、相手のライフスタイルを本当に楽にするやつ 💡
+
+#モバイルバッテリー #大容量 #急速充電 #MacBook #ギフト #テレワーク #旅行 #推し活">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/anker/a1695/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rakuten24:11223013">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/528/568528.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">さらさ 柔軟剤 詰め替え 超特大(1350ml*6袋セット)【さらさ】</p>
+        <p class="meta"><span class="price">8,890円</span> ・ ★4.81 (223件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ 楽天24</p>
+      </div>
+    </div>
+    <div class="pitch">柔軟剤って、香りだけで選んでませんか？
+
+さらさは無添加で肌思いなのに、防臭もしっかり💙敏感肌さんや赤ちゃんのいる家庭でも使いやすいんです。
+
+この超特大セットなら、ストック切れの心配もなし🛁毎日のお洗濯をもっとラクにしませんか？✨
+
+#柔軟剤 #さらさ #無添加 #敏感肌 #赤ちゃんグッズ #家事効率化 #洗濯用品 #詰め替え</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rakuten24:11223013" target="_blank" rel="noopener" data-pitch="柔軟剤って、香りだけで選んでませんか？
+
+さらさは無添加で肌思いなのに、防臭もしっかり💙敏感肌さんや赤ちゃんのいる家庭でも使いやすいんです。
+
+この超特大セットなら、ストック切れの心配もなし🛁毎日のお洗濯をもっとラクにしませんか？✨
+
+#柔軟剤 #さらさ #無添加 #敏感肌 #赤ちゃんグッズ #家事効率化 #洗濯用品 #詰め替え">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="柔軟剤って、香りだけで選んでませんか？
+
+さらさは無添加で肌思いなのに、防臭もしっかり💙敏感肌さんや赤ちゃんのいる家庭でも使いやすいんです。
+
+この超特大セットなら、ストック切れの心配もなし🛁毎日のお洗濯をもっとラクにしませんか？✨
+
+#柔軟剤 #さらさ #無添加 #敏感肌 #赤ちゃんグッズ #家事効率化 #洗濯用品 #詰め替え">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rakuten24/568528/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-07";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
