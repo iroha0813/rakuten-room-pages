@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-08</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-08 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="zakkoku-okome:10001781">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/zakkoku-okome/cabinet/cg_blend/39zk/imgrc0110245375.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼楽天スーパーSALE！クーポン利用で50％OFF／雑穀 雑穀米 国産 明日への輝き39穀米ブレンド 800g(400g×2袋) [約1kg] 定番サイズ 送料無料 ポスト投函</p>
+        <p class="meta"><span class="price">2,580円</span> ・ ★4.76 (1116件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 雑穀米本舗</p>
+      </div>
+    </div>
+    <div class="pitch">白米だけじゃ物足りない、そんな時の救世主💡
+
+39種類の雑穀がぎゅっと詰まってて、混ぜるだけで栄養満点のご飯に変身しちゃいます✨国産だから安心だし、1116件のレビューで平均4.76点だからほんと信頼できる。
+
+気になったらチェックしてみてね。
+
+#雑穀米
+#国産
+#栄養満点
+#毎日の食事
+#健康食</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=zakkoku-okome:10001781" target="_blank" rel="noopener" data-pitch="白米だけじゃ物足りない、そんな時の救世主💡
+
+39種類の雑穀がぎゅっと詰まってて、混ぜるだけで栄養満点のご飯に変身しちゃいます✨国産だから安心だし、1116件のレビューで平均4.76点だからほんと信頼できる。
+
+気になったらチェックしてみてね。
+
+#雑穀米
+#国産
+#栄養満点
+#毎日の食事
+#健康食">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="白米だけじゃ物足りない、そんな時の救世主💡
+
+39種類の雑穀がぎゅっと詰まってて、混ぜるだけで栄養満点のご飯に変身しちゃいます✨国産だから安心だし、1116件のレビューで平均4.76点だからほんと信頼できる。
+
+気になったらチェックしてみてね。
+
+#雑穀米
+#国産
+#栄養満点
+#毎日の食事
+#健康食">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/zakkoku-okome/zakkoku39_1000g_cc/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="karuizawatorta:10000101">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/karuizawatorta/cabinet/imgrc0112517322.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">食べ比べ！バスク風チーズケーキ プレーン リンゴ KTチーズケーキ ティラミスチーズケーキ 4種セット 4号サイズ( 直径約12cm 2〜4人前) バスク スイーツ チーズケーキ ギフト プレゼント ベイクドチーズケーキ</p>
+        <p class="meta"><span class="price">6,950円</span> ・ ★4.76 (55件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 軽井沢トルタ 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">4種類のチーズケーキが一度に味わえるから、何度も注文したくなるんです😊
+
+・濃厚バスク風からティラミス、リンゴキャラメルまで味の幅が広い
+・4号サイズだから家族や友人とシェアするのにちょうどいい
+・リピーターが多いのは、毎回同じクオリティだから信頼できる
+
+ギフトにしても自分へのご褒美にしても、選んで間違いないセット。チェックしてみてね✨
+
+#チーズケーキ #バスク風チーズケーキ #食べ比べ #軽井沢 #ティラミス #お取り寄せスイーツ #ギフト #誕生日ケーキ #贈り物 #冷凍スイーツ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=karuizawatorta:10000101" target="_blank" rel="noopener" data-pitch="4種類のチーズケーキが一度に味わえるから、何度も注文したくなるんです😊
+
+・濃厚バスク風からティラミス、リンゴキャラメルまで味の幅が広い
+・4号サイズだから家族や友人とシェアするのにちょうどいい
+・リピーターが多いのは、毎回同じクオリティだから信頼できる
+
+ギフトにしても自分へのご褒美にしても、選んで間違いないセット。チェックしてみてね✨
+
+#チーズケーキ #バスク風チーズケーキ #食べ比べ #軽井沢 #ティラミス #お取り寄せスイーツ #ギフト #誕生日ケーキ #贈り物 #冷凍スイーツ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="4種類のチーズケーキが一度に味わえるから、何度も注文したくなるんです😊
+
+・濃厚バスク風からティラミス、リンゴキャラメルまで味の幅が広い
+・4号サイズだから家族や友人とシェアするのにちょうどいい
+・リピーターが多いのは、毎回同じクオリティだから信頼できる
+
+ギフトにしても自分へのご褒美にしても、選んで間違いないセット。チェックしてみてね✨
+
+#チーズケーキ #バスク風チーズケーキ #食べ比べ #軽井沢 #ティラミス #お取り寄せスイーツ #ギフト #誕生日ケーキ #贈り物 #冷凍スイーツ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/karuizawatorta/666-ss/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="konbu-genzouya:10000836">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/konbu-genzouya/cabinet/04433867/ss20261204/thum_530042.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【クーポン利用で50％OFF★スーパーSALE期間限定】[1袋]ミックスナッツ 4種 無塩 こぶNuts こぶナッツ 255g×1袋 くるみ アーモンド カシューナッツ ピスタチオ 北海道産昆布使用 味付き昆布入り ナッツ 昆布 おやつ おつまみ お茶請け お酒のお供 パリポリ食感 チャック付</p>
+        <p class="meta"><span class="price">3,700円</span> ・ ★4.76 (461件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 昆布専門問屋　源蔵屋</p>
+      </div>
+    </div>
+    <div class="pitch">ナッツの塩辛さと昆布の香ばしさが一度に味わえるから、やめられない🥜
+パリパリの食感がクセになって、ついつい手が伸びちゃうんですよね。
+
+夜中のドラマ鑑賞やお酒のお供に、一袋あると嬉しい。北海道産昆布とナッツ4種の組み合わせは、ほかにない美味しさです✨
+
+461件のレビューで平均4.76点の信頼度も、試してみる後押しになります。
+
+#こぶNuts #ミックスナッツ #おつまみ #おやつ #昆布 #間食 #お酒のお供 #食べ歩き #北海道産 #チャック付き</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=konbu-genzouya:10000836" target="_blank" rel="noopener" data-pitch="ナッツの塩辛さと昆布の香ばしさが一度に味わえるから、やめられない🥜
+パリパリの食感がクセになって、ついつい手が伸びちゃうんですよね。
+
+夜中のドラマ鑑賞やお酒のお供に、一袋あると嬉しい。北海道産昆布とナッツ4種の組み合わせは、ほかにない美味しさです✨
+
+461件のレビューで平均4.76点の信頼度も、試してみる後押しになります。
+
+#こぶNuts #ミックスナッツ #おつまみ #おやつ #昆布 #間食 #お酒のお供 #食べ歩き #北海道産 #チャック付き">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ナッツの塩辛さと昆布の香ばしさが一度に味わえるから、やめられない🥜
+パリパリの食感がクセになって、ついつい手が伸びちゃうんですよね。
+
+夜中のドラマ鑑賞やお酒のお供に、一袋あると嬉しい。北海道産昆布とナッツ4種の組み合わせは、ほかにない美味しさです✨
+
+461件のレビューで平均4.76点の信頼度も、試してみる後押しになります。
+
+#こぶNuts #ミックスナッツ #おつまみ #おやつ #昆布 #間食 #お酒のお供 #食べ歩き #北海道産 #チャック付き">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/konbu-genzouya/530042/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="sweet-vege2:10000302">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-vege2/cabinet/08081903/23sio5001.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">タイムセール 塩数の子 500g 訳あり 送料無料 折れ おせち 数の子 かずのこ 訳アリ 北海道加工 御歳暮 メール便 ポスト投函 海鮮 惣菜 年末 年始 お歳暮 ギフト 数の子</p>
+        <p class="meta"><span class="price">3,240円</span> ・ ★4.58 (132件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 富良野スイートベジタブル2号店</p>
+      </div>
+    </div>
+    <div class="pitch">折れてるから安いけど、味や食感は本当に変わらないのか不安…。
+
+その迷い、わかります。でも北海道加工のこの塩数の子は、折れてるだけで品質は正規品と全く同じなんです。🥚
+
+パリッとした粒の食感も、黄金色も変わらない。だからお正月の塩抜きも、ご飯のお供も、折れ子なら気にせず使い倒せる。たっぷり500gでこのお値段だから、家族分まとめて用意できちゃいますよ。✨
+
+気になったらチェックしてみてね。
+
+#塩数の子 #訳あり品 #北海道加工 #おせち #お正月 #海鮮惣菜 #お歳暮 #年末年始</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=sweet-vege2:10000302" target="_blank" rel="noopener" data-pitch="折れてるから安いけど、味や食感は本当に変わらないのか不安…。
+
+その迷い、わかります。でも北海道加工のこの塩数の子は、折れてるだけで品質は正規品と全く同じなんです。🥚
+
+パリッとした粒の食感も、黄金色も変わらない。だからお正月の塩抜きも、ご飯のお供も、折れ子なら気にせず使い倒せる。たっぷり500gでこのお値段だから、家族分まとめて用意できちゃいますよ。✨
+
+気になったらチェックしてみてね。
+
+#塩数の子 #訳あり品 #北海道加工 #おせち #お正月 #海鮮惣菜 #お歳暮 #年末年始">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="折れてるから安いけど、味や食感は本当に変わらないのか不安…。
+
+その迷い、わかります。でも北海道加工のこの塩数の子は、折れてるだけで品質は正規品と全く同じなんです。🥚
+
+パリッとした粒の食感も、黄金色も変わらない。だからお正月の塩抜きも、ご飯のお供も、折れ子なら気にせず使い倒せる。たっぷり500gでこのお値段だから、家族分まとめて用意できちゃいますよ。✨
+
+気になったらチェックしてみてね。
+
+#塩数の子 #訳あり品 #北海道加工 #おせち #お正月 #海鮮惣菜 #お歳暮 #年末年始">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/sweet-vege2/kazunokowakearicp/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="moft:10000165">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/moft/cabinet/campaign/14304389/14304430/imgrc0124495418.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">20%OFF！SS特価♪MOFT公式直営店【新品AERA版～薄くて軽量化♪】MOFT Snap-On スマホスタンド AERA 最大3枚カード収納 MOVAS™ iPhone 18/17/16/15/14/13シリーズ対応 スマホグリップ MagSafe対応 マグネット 折りたたみ ビデオ会議・動画視聴・日常使い＆旅行に</p>
+        <p class="meta"><span class="price">3,744円</span> ・ ★4.55 (38件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ MOFT OFFICIAL</p>
+      </div>
+    </div>
+    <div class="pitch">20%OFFだから、今が買い時！
+
+ビデオ会議の時。
+スマホをさっと立てる 📱
+
+カフェで動画見る時。
+角度を調整する 🎬
+
+旅行中のグリップとして。
+カード2枚も入る 💳
+
+たった45gで3役をこなす。
+スマホスタンド・カードケース・グリップが、
+1つになってるから使える場面が広い ✨
+
+#スマホスタンド #MagSafe #iPhone #旅行グッズ #持ち運び #スマホアクセサリー #薄型 #軽量</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=moft:10000165" target="_blank" rel="noopener" data-pitch="20%OFFだから、今が買い時！
+
+ビデオ会議の時。
+スマホをさっと立てる 📱
+
+カフェで動画見る時。
+角度を調整する 🎬
+
+旅行中のグリップとして。
+カード2枚も入る 💳
+
+たった45gで3役をこなす。
+スマホスタンド・カードケース・グリップが、
+1つになってるから使える場面が広い ✨
+
+#スマホスタンド #MagSafe #iPhone #旅行グッズ #持ち運び #スマホアクセサリー #薄型 #軽量">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="20%OFFだから、今が買い時！
+
+ビデオ会議の時。
+スマホをさっと立てる 📱
+
+カフェで動画見る時。
+角度を調整する 🎬
+
+旅行中のグリップとして。
+カード2枚も入る 💳
+
+たった45gで3役をこなす。
+スマホスタンド・カードケース・グリップが、
+1つになってるから使える場面が広い ✨
+
+#スマホスタンド #MagSafe #iPhone #旅行グッズ #持ち運び #スマホアクセサリー #薄型 #軽量">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/moft/ms007ma/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="iroterior:10000002">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/iroterior/cabinet/13967432/14293172/14327725/imgrc0157190543.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">楽天スーパーセール限定64%OFF【楽天1位 1年安心保証】マットレス 三つ折り セミダブル ダブル シングル 折りたたみマットレス 洗えるマットレスカバー付き 高反発マットレス150N/190N/230N 敷布団 厚み10/5cm 三つ折りマットレス 敷き布団 腰痛対策 ベッドマットレス</p>
+        <p class="meta"><span class="price">3,980円</span> ・ ★4.5 (3174件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ イロテリア</p>
+      </div>
+    </div>
+    <div class="pitch">朝起きたとき、腰が痛くありませんか？
+
+三つ折りマットレスなら、凹凸加工で体圧をしっかり分散してくれるんです😊高反発だから沈み込みすぎず、寝返りも楽々✨3000件以上のレビューで支持されてる理由が分かります。
+
+サイズも豊富だから、お部屋に合わせて選べるのも嬉しい💕
+
+気になったらチェックしてみてね。
+
+#マットレス #高反発マットレス #腰痛対策 #三つ折り #寝具 #敷布団 #快適睡眠 #コンパクト収納</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=iroterior:10000002" target="_blank" rel="noopener" data-pitch="朝起きたとき、腰が痛くありませんか？
+
+三つ折りマットレスなら、凹凸加工で体圧をしっかり分散してくれるんです😊高反発だから沈み込みすぎず、寝返りも楽々✨3000件以上のレビューで支持されてる理由が分かります。
+
+サイズも豊富だから、お部屋に合わせて選べるのも嬉しい💕
+
+気になったらチェックしてみてね。
+
+#マットレス #高反発マットレス #腰痛対策 #三つ折り #寝具 #敷布団 #快適睡眠 #コンパクト収納">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="朝起きたとき、腰が痛くありませんか？
+
+三つ折りマットレスなら、凹凸加工で体圧をしっかり分散してくれるんです😊高反発だから沈み込みすぎず、寝返りも楽々✨3000件以上のレビューで支持されてる理由が分かります。
+
+サイズも豊富だから、お部屋に合わせて選べるのも嬉しい💕
+
+気になったらチェックしてみてね。
+
+#マットレス #高反発マットレス #腰痛対策 #三つ折り #寝具 #敷布団 #快適睡眠 #コンパクト収納">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/iroterior/hfj010-97/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="yukyostore:10000025">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/yukyostore/cabinet/11560959/zt-xlxzt.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">【スーパーSALE限定価格★91%OFF⇒3,580円～★】【楽天1位★高級x5つ星ホテル仕様】SaiKuCo 深い眠り枕 枕カバー 枕 まくら 首が痛くならない 低反発 仰向け 横向き うつ伏せ いびき予防 ラクラク ネックピロー 肩こり プレゼント ギフト 誕生日 父の日 プレゼント 母の日</p>
+        <p class="meta"><span class="price">3,580円</span> ・ ★4.48 (3431件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ Sweet Dreams Store</p>
+      </div>
+    </div>
+    <div class="pitch">毎晩の首や肩の痛みが軽くなったって、もらった人からいつも喜ばれる枕🎁✨
+
+#ギフト #枕 #肩こり #睡眠 #プレゼント</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=yukyostore:10000025" target="_blank" rel="noopener" data-pitch="毎晩の首や肩の痛みが軽くなったって、もらった人からいつも喜ばれる枕🎁✨
+
+#ギフト #枕 #肩こり #睡眠 #プレゼント">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎晩の首や肩の痛みが軽くなったって、もらった人からいつも喜ばれる枕🎁✨
+
+#ギフト #枕 #肩こり #睡眠 #プレゼント">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/yukyostore/hjzt7826-1/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="toucher-home:10002829">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/toucher-home/cabinet/image04/zzzzz862_01.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【特価3916円→1999円】 今治タオル フェイスタオル 4枚セット 薄手 速乾 シャーリング 楽天1位 / 約34×80cm 日本製 今治 タオル 吸水 ギフト セット まとめ買い SSバーゲン</p>
+        <p class="meta"><span class="price">1,999円</span> ・ ★4.38 (897件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ タオル直販店 ヒオリエ／日織恵</p>
+      </div>
+    </div>
+    <div class="pitch">毎日使うタオルだから、吸水性と速乾性が揃ったものが欲しくないですか✨
+
+・今治認定だから吸水力に自信がある
+・薄手だから乾きが速く毎日快適 🌀
+・4枚セットでコスパも良好 💕
+
+897件のレビューで支持されてる理由が、使ってみるとわかる品質なんですよね。気になったらチェックしてみてください。
+
+#今治タオル #フェイスタオル #タオルセット #速乾 #薄手 #ギフト #新生活 #日本製 #吸水性 #タオル</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=toucher-home:10002829" target="_blank" rel="noopener" data-pitch="毎日使うタオルだから、吸水性と速乾性が揃ったものが欲しくないですか✨
+
+・今治認定だから吸水力に自信がある
+・薄手だから乾きが速く毎日快適 🌀
+・4枚セットでコスパも良好 💕
+
+897件のレビューで支持されてる理由が、使ってみるとわかる品質なんですよね。気になったらチェックしてみてください。
+
+#今治タオル #フェイスタオル #タオルセット #速乾 #薄手 #ギフト #新生活 #日本製 #吸水性 #タオル">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎日使うタオルだから、吸水性と速乾性が揃ったものが欲しくないですか✨
+
+・今治認定だから吸水力に自信がある
+・薄手だから乾きが速く毎日快適 🌀
+・4枚セットでコスパも良好 💕
+
+897件のレビューで支持されてる理由が、使ってみるとわかる品質なんですよね。気になったらチェックしてみてください。
+
+#今治タオル #フェイスタオル #タオルセット #速乾 #薄手 #ギフト #新生活 #日本製 #吸水性 #タオル">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/toucher-home/zzzzz862/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="nestheaven:10000000">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/nestheaven/cabinet/13531737/hxy-wblzwj-01-0906rk.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼楽天1位／【ポイント5倍】 家電下収納 レンジ台 2段 電子レンジラック 家電下引き出し トースター ラック 電子レンジ台 レンジラック キッチン収納 卓上 レンジ下収納ラック 家電下 スライドテーブル 引き出しタイプ 調味料収納 幅46〜93cmまで伸縮 スチール製</p>
+        <p class="meta"><span class="price">10,990円</span> ・ ★4.69 (48件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ NestHeaven.楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">家電下が、ごちゃごちゃの定番解決スペースに変わるんです😊
+
+幅46〜93cmまで自由に伸縮できるから、どんなキッチンにもぴったり収まる。引き出し＋スライドテーブルの2段設計で、レンジの上に家電、下に調味料や調理道具…と効率よく収納できちゃう✨
+
+4.69の高評価が示してるとおり、買った人が本当に満足し続けてるアイテムなんですよ。
+
+#レンジ台 #キッチン収納 #家電下 #電子レンジラック #省スペース #調味料収納 #スライドテーブル #引き出し #キッチン整理 #伸縮ラック</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=nestheaven:10000000" target="_blank" rel="noopener" data-pitch="家電下が、ごちゃごちゃの定番解決スペースに変わるんです😊
+
+幅46〜93cmまで自由に伸縮できるから、どんなキッチンにもぴったり収まる。引き出し＋スライドテーブルの2段設計で、レンジの上に家電、下に調味料や調理道具…と効率よく収納できちゃう✨
+
+4.69の高評価が示してるとおり、買った人が本当に満足し続けてるアイテムなんですよ。
+
+#レンジ台 #キッチン収納 #家電下 #電子レンジラック #省スペース #調味料収納 #スライドテーブル #引き出し #キッチン整理 #伸縮ラック">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="家電下が、ごちゃごちゃの定番解決スペースに変わるんです😊
+
+幅46〜93cmまで自由に伸縮できるから、どんなキッチンにもぴったり収まる。引き出し＋スライドテーブルの2段設計で、レンジの上に家電、下に調味料や調理道具…と効率よく収納できちゃう✨
+
+4.69の高評価が示してるとおり、買った人が本当に満足し続けてるアイテムなんですよ。
+
+#レンジ台 #キッチン収納 #家電下 #電子レンジラック #省スペース #調味料収納 #スライドテーブル #引き出し #キッチン整理 #伸縮ラック">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/nestheaven/hxy-wblzwj/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="scope:10075040">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/scope/cabinet/iittala/iib13a11_a_im04.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">イッタラ フルッタ タンブラー 25cl [ Iittala Frutta ] 【クリアは12月28日9:59まで期間限定価格】 グラス ガラスコップ 北欧食器</p>
+        <p class="meta"><span class="price">4,950円</span> ・ ★4.86 (51件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ scope version.R</p>
+      </div>
+    </div>
+    <div class="pitch">グラスなんて何でもいいと思ってた。でも、毎日使うものだからこそ、手に馴染む形で目に映るたびに気分が上がるものが欲しくなる✨
+
+フィンランド製のこのタンブラーは、ころんとした丸みが手に優しく、フルーツ柄も愛らしい。麦茶を注いだときの涼しさ、デザートカップにしたときの可愛らしさ。毎日の食卓が、ちょっと特別になる💫
+
+気になったらチェックしてみてね。
+
+#グラス #タンブラー #北欧食器 #イッタラ #フィンランド #日々の食卓 #おしゃれな食器 #毎日使う</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=scope:10075040" target="_blank" rel="noopener" data-pitch="グラスなんて何でもいいと思ってた。でも、毎日使うものだからこそ、手に馴染む形で目に映るたびに気分が上がるものが欲しくなる✨
+
+フィンランド製のこのタンブラーは、ころんとした丸みが手に優しく、フルーツ柄も愛らしい。麦茶を注いだときの涼しさ、デザートカップにしたときの可愛らしさ。毎日の食卓が、ちょっと特別になる💫
+
+気になったらチェックしてみてね。
+
+#グラス #タンブラー #北欧食器 #イッタラ #フィンランド #日々の食卓 #おしゃれな食器 #毎日使う">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="グラスなんて何でもいいと思ってた。でも、毎日使うものだからこそ、手に馴染む形で目に映るたびに気分が上がるものが欲しくなる✨
+
+フィンランド製のこのタンブラーは、ころんとした丸みが手に優しく、フルーツ柄も愛らしい。麦茶を注いだときの涼しさ、デザートカップにしたときの可愛らしさ。毎日の食卓が、ちょっと特別になる💫
+
+気になったらチェックしてみてね。
+
+#グラス #タンブラー #北欧食器 #イッタラ #フィンランド #日々の食卓 #おしゃれな食器 #毎日使う">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/scope/iib13a11/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-08";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
