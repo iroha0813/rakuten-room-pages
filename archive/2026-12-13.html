@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-13</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-13 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="shopishizuka:10001737">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/shopishizuka/cabinet/k/k9583.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【お一人様1個まで】安心のメーカ直販 パウンドケーキ型 ガラス グラタン皿 セラベイク Cera Bake【パウンドケーキM】 食洗機対応 パウンド型 長方形 耐熱 焦げ付かない オーブン皿 耐熱 皿 オーブン アデリア 耐熱ガラス バレンタイン お菓子作り 焼き菓子 ケーキ型</p>
+        <p class="meta"><span class="price">2,640円</span> ・ ★4.84 (1824件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ ガラスShopADERIA</p>
+      </div>
+    </div>
+    <div class="pitch">パウンドケーキがキレイに焼き上がる悩み、これで解決します ✨
+
+・焦げ付かないコーティング加工で、スルンと取り出せる
+・食洗機対応だから、後片付けもラク 🙌
+・電子レンジ・オーブン両対応で、グラタンにも使える
+
+1824件のレビューで平均4.84点の実績があるのも、頼りになる理由。気軽に試せる価格だから、お菓子作りをもっと気楽に楽しめますよ 🎂💕
+
+#パウンドケーキ型 #耐熱ガラス #セラベイク #お菓子作り #焼き菓子 #バレンタイン #グラタン皿 #食洗機対応 #キッチン雑貨 #アデリア</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=shopishizuka:10001737" target="_blank" rel="noopener" data-pitch="パウンドケーキがキレイに焼き上がる悩み、これで解決します ✨
+
+・焦げ付かないコーティング加工で、スルンと取り出せる
+・食洗機対応だから、後片付けもラク 🙌
+・電子レンジ・オーブン両対応で、グラタンにも使える
+
+1824件のレビューで平均4.84点の実績があるのも、頼りになる理由。気軽に試せる価格だから、お菓子作りをもっと気楽に楽しめますよ 🎂💕
+
+#パウンドケーキ型 #耐熱ガラス #セラベイク #お菓子作り #焼き菓子 #バレンタイン #グラタン皿 #食洗機対応 #キッチン雑貨 #アデリア">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="パウンドケーキがキレイに焼き上がる悩み、これで解決します ✨
+
+・焦げ付かないコーティング加工で、スルンと取り出せる
+・食洗機対応だから、後片付けもラク 🙌
+・電子レンジ・オーブン両対応で、グラタンにも使える
+
+1824件のレビューで平均4.84点の実績があるのも、頼りになる理由。気軽に試せる価格だから、お菓子作りをもっと気楽に楽しめますよ 🎂💕
+
+#パウンドケーキ型 #耐熱ガラス #セラベイク #お菓子作り #焼き菓子 #バレンタイン #グラタン皿 #食洗機対応 #キッチン雑貨 #アデリア">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/shopishizuka/09430/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="scopetech:10000003">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/scopetech/cabinet/str5005.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">スコープテック ラプトル50天体望遠鏡セット【組立・使い方の丁寧な解説動画あり】【お急ぎの方は必ず着日指定を／楽天倉庫から自動出荷／ギフト包装不可】子供から大人まで 初心者用 日本製 入門 土星の環 木星の縞 クレーター キャンプ 天体観測</p>
+        <p class="meta"><span class="price">14,990円</span> ・ ★4.56 (95件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ スコープテック楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">子どもに天体望遠鏡を買いたいけど、難しくないか不安ですか？
+
+このセットなら組立から使い方まで解説動画がついてるから、親子で一緒に楽しめるんです✨日本製で、累計10,000台以上売れてる超ロングセラー。土星の環も木星の縞もしっかり見えるのに、操作は簡単だから、大人がハマることもあります😄
+
+気になったらチェック！
+
+#天体望遠鏡 #子ども向け #初心者向け #理科教育 #天体観測 #親子で楽しむ #日本製 #キャンプ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=scopetech:10000003" target="_blank" rel="noopener" data-pitch="子どもに天体望遠鏡を買いたいけど、難しくないか不安ですか？
+
+このセットなら組立から使い方まで解説動画がついてるから、親子で一緒に楽しめるんです✨日本製で、累計10,000台以上売れてる超ロングセラー。土星の環も木星の縞もしっかり見えるのに、操作は簡単だから、大人がハマることもあります😄
+
+気になったらチェック！
+
+#天体望遠鏡 #子ども向け #初心者向け #理科教育 #天体観測 #親子で楽しむ #日本製 #キャンプ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="子どもに天体望遠鏡を買いたいけど、難しくないか不安ですか？
+
+このセットなら組立から使い方まで解説動画がついてるから、親子で一緒に楽しめるんです✨日本製で、累計10,000台以上売れてる超ロングセラー。土星の環も木星の縞もしっかり見えるのに、操作は簡単だから、大人がハマることもあります😄
+
+気になったらチェック！
+
+#天体望遠鏡 #子ども向け #初心者向け #理科教育 #天体観測 #親子で楽しむ #日本製 #キャンプ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/scopetech/20000000/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="happymag:10000208">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/happymag/cabinet/sku/1-2610.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">バスソルト 1袋 45回分 600g 入浴剤 追い焚きできる 1個 2個 3個 5個 セット マグネシウム 塩化マグネシウム 天然 塩 浄化 子供 風呂 送料無料 EPSOPIA エプソピア RSL出荷</p>
+        <p class="meta"><span class="price">1,980円</span> ・ ★4.67 (3432件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ EPSOPIA（エプソピア）</p>
+      </div>
+    </div>
+    <div class="pitch">追い焚きできる入浴剤、このシンプルさが最高です✨
+
+毎日のお風呂を家族みんなで順番に入るから、後から入る人のために何度も沸かし直してる…という家庭ならぜひ。ナトリウムをほぼ完全に除去してるから、お湯が傷まず追い焚きしても大丈夫。完全無添加で子どもにも安心して使えますよ💕
+
+あるとほんとに便利！気になったらチェック。
+
+#入浴剤 #バスソルト #マグネシウム #追い焚きOK #子どもと一緒 #家族風呂 #無添加 #日用品 #毎日のお風呂 #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=happymag:10000208" target="_blank" rel="noopener" data-pitch="追い焚きできる入浴剤、このシンプルさが最高です✨
+
+毎日のお風呂を家族みんなで順番に入るから、後から入る人のために何度も沸かし直してる…という家庭ならぜひ。ナトリウムをほぼ完全に除去してるから、お湯が傷まず追い焚きしても大丈夫。完全無添加で子どもにも安心して使えますよ💕
+
+あるとほんとに便利！気になったらチェック。
+
+#入浴剤 #バスソルト #マグネシウム #追い焚きOK #子どもと一緒 #家族風呂 #無添加 #日用品 #毎日のお風呂 #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="追い焚きできる入浴剤、このシンプルさが最高です✨
+
+毎日のお風呂を家族みんなで順番に入るから、後から入る人のために何度も沸かし直してる…という家庭ならぜひ。ナトリウムをほぼ完全に除去してるから、お湯が傷まず追い焚きしても大丈夫。完全無添加で子どもにも安心して使えますよ💕
+
+あるとほんとに便利！気になったらチェック。
+
+#入浴剤 #バスソルト #マグネシウム #追い焚きOK #子どもと一緒 #家族風呂 #無添加 #日用品 #毎日のお風呂 #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/happymag/2set-epsopia-600/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="asktrading:10062410">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/asktrading/cabinet/lp/kitchen/kt953_thum.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">セラベイク 各種 CeraBake 耐熱ガラス 食洗機対応 オーブン 電子レンジ オーブントースター 耐熱皿 耐熱容器 お皿 グラタン皿 パウンドケーキ ネコベイク タルト パイ スクエアロースター 焦げない こびりつかない アデリア 石塚硝子 おしゃれ ギフト プレゼント KT953</p>
+        <p class="meta"><span class="price">2,860円</span> ・ ★4.84 (94件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ MONTAGNE. 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">耐熱容器ってたくさん種類あるし、どれを選べばいいのか迷いますよね。セラベイクなら、バターなしでもこびりつきにくいから料理がストレスフリー🍰毎回の洗い物もらくだし、食卓にそのまま出しても素敵。
+
+94件のレビューで平均4.84点と支持されてるのも納得です。ギフトラッピングも選べるから、お料理好きな方へのプレゼントにぴったり✨形も豊富だから、相手の好みに合わせて選べちゃいます。
+
+#セラベイク #耐熱容器 #グラタン皿 #パウンドケーキ型 #ギフト #プレゼント #キッチン雑貨 #おしゃれ食器</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=asktrading:10062410" target="_blank" rel="noopener" data-pitch="耐熱容器ってたくさん種類あるし、どれを選べばいいのか迷いますよね。セラベイクなら、バターなしでもこびりつきにくいから料理がストレスフリー🍰毎回の洗い物もらくだし、食卓にそのまま出しても素敵。
+
+94件のレビューで平均4.84点と支持されてるのも納得です。ギフトラッピングも選べるから、お料理好きな方へのプレゼントにぴったり✨形も豊富だから、相手の好みに合わせて選べちゃいます。
+
+#セラベイク #耐熱容器 #グラタン皿 #パウンドケーキ型 #ギフト #プレゼント #キッチン雑貨 #おしゃれ食器">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="耐熱容器ってたくさん種類あるし、どれを選べばいいのか迷いますよね。セラベイクなら、バターなしでもこびりつきにくいから料理がストレスフリー🍰毎回の洗い物もらくだし、食卓にそのまま出しても素敵。
+
+94件のレビューで平均4.84点と支持されてるのも納得です。ギフトラッピングも選べるから、お料理好きな方へのプレゼントにぴったり✨形も豊富だから、相手の好みに合わせて選べちゃいます。
+
+#セラベイク #耐熱容器 #グラタン皿 #パウンドケーキ型 #ギフト #プレゼント #キッチン雑貨 #おしゃれ食器">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/asktrading/kt953/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="letao:10001103">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/letao/cabinet/item/13802218/13802219/m437_261126_p3.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【ポイント3倍】クリスマスケーキ 2026 予約 ルタオ LeTAO ドゥーブルフロマージュ と 選べる クリスマス ケーキ ショートケーキ チョコケーキ 2個 セット 誕生日ケーキ 4号 2名用 ～ 4名用 チーズケーキ スイーツ お取り寄せ 北海道 プレゼント ギフト 定番 王道</p>
+        <p class="meta"><span class="price">6,380円</span> ・ ★4.71 (697件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ LeTAO（小樽洋菓子舗ルタオ）</p>
+      </div>
+    </div>
+    <div class="pitch">ポイント3倍でルタオの定番チーズケーキとクリスマスケーキが2個届く✨
+
+濃厚なチーズとふんわりケーキのバランスが、697件のレビューで愛され続けてるんです💕
+
+特別な日に、ちょっと贅沢なケーキセット🎄
+
+#クリスマスケーキ #ルタオ #チーズケーキ #北海道スイーツ #ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=letao:10001103" target="_blank" rel="noopener" data-pitch="ポイント3倍でルタオの定番チーズケーキとクリスマスケーキが2個届く✨
+
+濃厚なチーズとふんわりケーキのバランスが、697件のレビューで愛され続けてるんです💕
+
+特別な日に、ちょっと贅沢なケーキセット🎄
+
+#クリスマスケーキ #ルタオ #チーズケーキ #北海道スイーツ #ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ポイント3倍でルタオの定番チーズケーキとクリスマスケーキが2個届く✨
+
+濃厚なチーズとふんわりケーキのバランスが、697件のレビューで愛され続けてるんです💕
+
+特別な日に、ちょっと贅沢なケーキセット🎄
+
+#クリスマスケーキ #ルタオ #チーズケーキ #北海道スイーツ #ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/letao/m437/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="goodgoodsshop:10000359">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07493463/08669315/kc32-3.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼SS限定500円OFF！年間ランキング受賞★日本正規☆4800万画質 カバー付き／ 子供用 カメラ デジタルカメラ 1080p録画 スマホ転送OTG&amp;32GB付 キッズカメラ トイカメラ おもちゃ 男の子 女の子 プレゼント 2歳 3歳 4歳 5歳 キッズ 知育玩具 子供 誕生日 クリスマス プレゼント</p>
+        <p class="meta"><span class="price">4,980円</span> ・ ★4.46 (2840件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ Good goods Shop</p>
+      </div>
+    </div>
+    <div class="pitch">公園で、動画撮影を始める子ども。
+蝶々をズームで追いかけて。
+画面に映る映像はくっきり鮮明💕
+
+スマホに転送して、家族で再生。
+4800万画素だから、小さな被写体もしっかり捉える。
+8倍ズームなら、離れた場所からもバッチリ✨
+
+だからプレゼントって、こんなに喜ばれるんですよね🎁
+
+#キッズカメラ #子供用デジタルカメラ #トイカメラ #4800万画素 #プレゼント #男の子 #女の子 #誕生日プレゼント</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=goodgoodsshop:10000359" target="_blank" rel="noopener" data-pitch="公園で、動画撮影を始める子ども。
+蝶々をズームで追いかけて。
+画面に映る映像はくっきり鮮明💕
+
+スマホに転送して、家族で再生。
+4800万画素だから、小さな被写体もしっかり捉える。
+8倍ズームなら、離れた場所からもバッチリ✨
+
+だからプレゼントって、こんなに喜ばれるんですよね🎁
+
+#キッズカメラ #子供用デジタルカメラ #トイカメラ #4800万画素 #プレゼント #男の子 #女の子 #誕生日プレゼント">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="公園で、動画撮影を始める子ども。
+蝶々をズームで追いかけて。
+画面に映る映像はくっきり鮮明💕
+
+スマホに転送して、家族で再生。
+4800万画素だから、小さな被写体もしっかり捉える。
+8倍ズームなら、離れた場所からもバッチリ✨
+
+だからプレゼントって、こんなに喜ばれるんですよね🎁
+
+#キッズカメラ #子供用デジタルカメラ #トイカメラ #4800万画素 #プレゼント #男の子 #女の子 #誕生日プレゼント">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/goodgoodsshop/kc32/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="chihuahua:10000004">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/chihuahua/cabinet/compass1750409613.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">最新作 シーリングライト LED 和風 照明器具 おしゃれ リモコン インテリア モダン 天井照明 電気 寝室 照明 ダイニング リビング照明 居間ライト 調光調色 LED対応 6畳 8畳 12畳 14畳 18畳 LED照明 常夜灯 日本語説明書 PSE認証済み 工事不要 薄型</p>
+        <p class="meta"><span class="price">7,280円</span> ・ ★4.2 (20件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ イタチ照明</p>
+      </div>
+    </div>
+    <div class="pitch">薄くて軽いから、どんなお部屋にも自然に馴染むんですよね✨
+
+・18段階調光で朝も夜も自分好みに🌙
+・工事なしで今の照明から簡単取り替え
+・電気代が約半分、10年交換不要💡
+
+こういう便利な機能が揃ってるから、みんなに選ばれ続けてるんだと思います。気になったらチェックしてみてね！
+
+#シーリングライト #LED照明 #和風照明 #リモコン照明 #調光調色 #寝室照明 #リビング照明 #省エネ照明 #新生活 #引越し</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=chihuahua:10000004" target="_blank" rel="noopener" data-pitch="薄くて軽いから、どんなお部屋にも自然に馴染むんですよね✨
+
+・18段階調光で朝も夜も自分好みに🌙
+・工事なしで今の照明から簡単取り替え
+・電気代が約半分、10年交換不要💡
+
+こういう便利な機能が揃ってるから、みんなに選ばれ続けてるんだと思います。気になったらチェックしてみてね！
+
+#シーリングライト #LED照明 #和風照明 #リモコン照明 #調光調色 #寝室照明 #リビング照明 #省エネ照明 #新生活 #引越し">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="薄くて軽いから、どんなお部屋にも自然に馴染むんですよね✨
+
+・18段階調光で朝も夜も自分好みに🌙
+・工事なしで今の照明から簡単取り替え
+・電気代が約半分、10年交換不要💡
+
+こういう便利な機能が揃ってるから、みんなに選ばれ続けてるんだと思います。気になったらチェックしてみてね！
+
+#シーリングライト #LED照明 #和風照明 #リモコン照明 #調光調色 #寝室照明 #リビング照明 #省エネ照明 #新生活 #引越し">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/chihuahua/lyc-6423/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="bellevie-harima:10064839">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1211/gift2/stb30_s1a.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">お歳暮 冬ギフト コーヒー スタバ ギフトセット コーヒーギフト スタバギフト 内祝い お返し スターバックス オリガミ パーソナルドリップコーヒーギフト（SBX-30B）結婚 出産内祝い 3000円台 送料無料 お年賀 クリスマス</p>
+        <p class="meta"><span class="price">3,240円</span> ・ ★4.64 (915件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ ソムリエ＠ギフト</p>
+      </div>
+    </div>
+    <div class="pitch">毎日のコーヒータイムを、もっと特別にしたくありませんか？
+
+スターバックスの挽きたての香りが、自宅で手軽に味わえるオリガミ ✨ 専用の道具は不要で、お湯を注ぐだけで本格的なおいしさが広がります ☕💕
+
+ギフトセットなので、大切な人へのお返しにもぴったり。900件以上のレビューで支持されてる理由、ぜひ感じてみてください 🎁
+
+#スターバックス #コーヒーギフト #内祝い #ドリップコーヒー #お歳暮 #プレゼント #ギフト #手土産</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=bellevie-harima:10064839" target="_blank" rel="noopener" data-pitch="毎日のコーヒータイムを、もっと特別にしたくありませんか？
+
+スターバックスの挽きたての香りが、自宅で手軽に味わえるオリガミ ✨ 専用の道具は不要で、お湯を注ぐだけで本格的なおいしさが広がります ☕💕
+
+ギフトセットなので、大切な人へのお返しにもぴったり。900件以上のレビューで支持されてる理由、ぜひ感じてみてください 🎁
+
+#スターバックス #コーヒーギフト #内祝い #ドリップコーヒー #お歳暮 #プレゼント #ギフト #手土産">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎日のコーヒータイムを、もっと特別にしたくありませんか？
+
+スターバックスの挽きたての香りが、自宅で手軽に味わえるオリガミ ✨ 専用の道具は不要で、お湯を注ぐだけで本格的なおいしさが広がります ☕💕
+
+ギフトセットなので、大切な人へのお返しにもぴったり。900件以上のレビューで支持されてる理由、ぜひ感じてみてください 🎁
+
+#スターバックス #コーヒーギフト #内祝い #ドリップコーヒー #お歳暮 #プレゼント #ギフト #手土産">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/bellevie-harima/star_b_003/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="auc-kaei-trading:10000766">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/auc-kaei-trading/cabinet/zk-snb02/box-8c-1.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">収納ボックス 収納ケース 折りたたみ 収納 ふた付き キャスター付き 5面開き 前開き 27L 40L 53L 82L 屋外 おしゃれ プラスチック 衣装ケース コンテナ ボックス 衣類 布団</p>
+        <p class="meta"><span class="price">4,400円</span> ・ ★4.58 (43件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ フリーライフ</p>
+      </div>
+    </div>
+    <div class="pitch">5面開きって、取り出しやすさだけじゃなく掃除も楽なんですよ。✨
+
+ボックスの側面や底面が開くから、ホコリが溜まりやすいクローゼットの奥でも、わざわざ引き出さなくても中身のお手入れができちゃう。💪キャスター付きだから動かすのも簡単だし、オフシーズンの衣類や布団の収納も快適です。半透明だから何が入ってるかも一目瞭然。🙌
+
+気になったらチェックしてみてね。
+
+#折りたたみ収納 #キャスター付き #クローゼット整理 #衣類収納 #シーズンオフ #収納ボックス #整理整頓 #ふた付き #プラスチックボックス #衣装ケース</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=auc-kaei-trading:10000766" target="_blank" rel="noopener" data-pitch="5面開きって、取り出しやすさだけじゃなく掃除も楽なんですよ。✨
+
+ボックスの側面や底面が開くから、ホコリが溜まりやすいクローゼットの奥でも、わざわざ引き出さなくても中身のお手入れができちゃう。💪キャスター付きだから動かすのも簡単だし、オフシーズンの衣類や布団の収納も快適です。半透明だから何が入ってるかも一目瞭然。🙌
+
+気になったらチェックしてみてね。
+
+#折りたたみ収納 #キャスター付き #クローゼット整理 #衣類収納 #シーズンオフ #収納ボックス #整理整頓 #ふた付き #プラスチックボックス #衣装ケース">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="5面開きって、取り出しやすさだけじゃなく掃除も楽なんですよ。✨
+
+ボックスの側面や底面が開くから、ホコリが溜まりやすいクローゼットの奥でも、わざわざ引き出さなくても中身のお手入れができちゃう。💪キャスター付きだから動かすのも簡単だし、オフシーズンの衣類や布団の収納も快適です。半透明だから何が入ってるかも一目瞭然。🙌
+
+気になったらチェックしてみてね。
+
+#折りたたみ収納 #キャスター付き #クローゼット整理 #衣類収納 #シーズンオフ #収納ボックス #整理整頓 #ふた付き #プラスチックボックス #衣装ケース">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/auc-kaei-trading/zk-snb02-all-8c/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="scope:10052258">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/scope/cabinet/arabia2/ara23b11111_a_im04.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">アラビア ルノ プレート 11.5cm フロストベリー [ Arabia Runo Frostberry ] 豆皿 醤油皿 北欧食器</p>
+        <p class="meta"><span class="price">3,520円</span> ・ ★4.95 (614件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ scope version.R</p>
+      </div>
+    </div>
+    <div class="pitch">小さくて、どう使うの？って思いませんか。でもこれ、フロストベリーの色合いとサイズだからこそ、テーブルに並べたときの空気が変わるんです🍽️
+
+バターをつけて食べるパンにぴったりのサイズ。クッキーやチョコレートをのせるのも素敵。食洗機・電子レンジ対応だから日常使いしやすくて、614件のレビューで4.95という高評価も納得です✨
+
+北欧の冬をぎゅっと詰めた一枚。毎日の食卓が丁寧に見えちゃいます。
+
+#北欧食器 #アラビア #豆皿 #パン皿 #食卓 #おうち時間 #クリスマス #プレゼント</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=scope:10052258" target="_blank" rel="noopener" data-pitch="小さくて、どう使うの？って思いませんか。でもこれ、フロストベリーの色合いとサイズだからこそ、テーブルに並べたときの空気が変わるんです🍽️
+
+バターをつけて食べるパンにぴったりのサイズ。クッキーやチョコレートをのせるのも素敵。食洗機・電子レンジ対応だから日常使いしやすくて、614件のレビューで4.95という高評価も納得です✨
+
+北欧の冬をぎゅっと詰めた一枚。毎日の食卓が丁寧に見えちゃいます。
+
+#北欧食器 #アラビア #豆皿 #パン皿 #食卓 #おうち時間 #クリスマス #プレゼント">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="小さくて、どう使うの？って思いませんか。でもこれ、フロストベリーの色合いとサイズだからこそ、テーブルに並べたときの空気が変わるんです🍽️
+
+バターをつけて食べるパンにぴったりのサイズ。クッキーやチョコレートをのせるのも素敵。食洗機・電子レンジ対応だから日常使いしやすくて、614件のレビューで4.95という高評価も納得です✨
+
+北欧の冬をぎゅっと詰めた一枚。毎日の食卓が丁寧に見えちゃいます。
+
+#北欧食器 #アラビア #豆皿 #パン皿 #食卓 #おうち時間 #クリスマス #プレゼント">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/scope/ara23b11111/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-13";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
