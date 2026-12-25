@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-26</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-26 ・ 6件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="ropping:10011591">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/ropping/cabinet/images531/999-112189_1.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">西川(nishikawa) 速暖寝具ホッとねるプレミアム 3点セット シングル じゅん散歩 テレビ朝日 テレ朝通販 ロッピング 毛布 敷きパッド 枕パッド 冬用 節電</p>
+        <p class="meta"><span class="price">9,980円</span> ・ ★4.44 (32件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ テレ朝通販ロッピング　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">布団に入ってからなかなか温まらず、暖房に頼るしかないと思ってませんか？
+
+西川の速暖寝具なら、かけた瞬間から朝までぽかぽか。5層構造の生地が速暖・蓄熱・保温をしてくれるので、暖房いらずで冬を過ごせるんです 🌙
+
+毛布・敷きパッド・枕パッドの3点セットだから、全身がしっとりなめらかに包まれます✨
+
+創業450年以上の西川だからこその安心感。レビュー32件・平均4.44点の実績も。
+
+気になったらチェック。
+
+#速暖寝具 #西川 #冬用寝具 #節電 #あったか寝具 #毛布 #敷きパッド #寝具セット</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=ropping:10011591" target="_blank" rel="noopener" data-pitch="布団に入ってからなかなか温まらず、暖房に頼るしかないと思ってませんか？
+
+西川の速暖寝具なら、かけた瞬間から朝までぽかぽか。5層構造の生地が速暖・蓄熱・保温をしてくれるので、暖房いらずで冬を過ごせるんです 🌙
+
+毛布・敷きパッド・枕パッドの3点セットだから、全身がしっとりなめらかに包まれます✨
+
+創業450年以上の西川だからこその安心感。レビュー32件・平均4.44点の実績も。
+
+気になったらチェック。
+
+#速暖寝具 #西川 #冬用寝具 #節電 #あったか寝具 #毛布 #敷きパッド #寝具セット">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="布団に入ってからなかなか温まらず、暖房に頼るしかないと思ってませんか？
+
+西川の速暖寝具なら、かけた瞬間から朝までぽかぽか。5層構造の生地が速暖・蓄熱・保温をしてくれるので、暖房いらずで冬を過ごせるんです 🌙
+
+毛布・敷きパッド・枕パッドの3点セットだから、全身がしっとりなめらかに包まれます✨
+
+創業450年以上の西川だからこその安心感。レビュー32件・平均4.44点の実績も。
+
+気になったらチェック。
+
+#速暖寝具 #西川 #冬用寝具 #節電 #あったか寝具 #毛布 #敷きパッド #寝具セット">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/ropping/999-112189/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kogetsu:10000478">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kogetsu/cabinet/teiban1/tsumeawase/14418869/13076_seibo.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">お歳暮 和菓子 冬ギフト【楽天1位】 鼓月 京都 本格 和菓子 京銘菓 詰め合わせ 送料無料 ギフト / 公式 御歳暮 迎春 お菓子 詰合せ 内祝い お返し 入学祝い 老舗 プレゼント お礼 お祝い お取り寄せ 退職 引越し 異動 お配り 出産祝 結婚祝 お供え 仏事 贈り物 個包装 手土産</p>
+        <p class="meta"><span class="price">3,980円</span> ・ ★4.79 (328件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 京菓子處 鼓月　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">京都の老舗ならではの本格和菓子だから、どんなギフトシーンにも選んで間違いありません✨
+
+プレミアム千寿せんべいから季節の生菓子まで、異なる特徴を持つ5種類がセットになっているので、相手の好みを知らなくても喜ばれやすいんです。個包装だから手土産や配り物にも配慮が行き届いています💕
+
+レビュー328件・平均4.79点の実績も、信頼できるギフト選びの参考になりますよ。
+
+#和菓子 #京菓子 #ギフト #お歳暮 #詰め合わせ #贈り物 #鼓月 #本格 #手土産 #老舗</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kogetsu:10000478" target="_blank" rel="noopener" data-pitch="京都の老舗ならではの本格和菓子だから、どんなギフトシーンにも選んで間違いありません✨
+
+プレミアム千寿せんべいから季節の生菓子まで、異なる特徴を持つ5種類がセットになっているので、相手の好みを知らなくても喜ばれやすいんです。個包装だから手土産や配り物にも配慮が行き届いています💕
+
+レビュー328件・平均4.79点の実績も、信頼できるギフト選びの参考になりますよ。
+
+#和菓子 #京菓子 #ギフト #お歳暮 #詰め合わせ #贈り物 #鼓月 #本格 #手土産 #老舗">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="京都の老舗ならではの本格和菓子だから、どんなギフトシーンにも選んで間違いありません✨
+
+プレミアム千寿せんべいから季節の生菓子まで、異なる特徴を持つ5種類がセットになっているので、相手の好みを知らなくても喜ばれやすいんです。個包装だから手土産や配り物にも配慮が行き届いています💕
+
+レビュー328件・平均4.79点の実績も、信頼できるギフト選びの参考になりますよ。
+
+#和菓子 #京菓子 #ギフト #お歳暮 #詰め合わせ #贈り物 #鼓月 #本格 #手土産 #老舗">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kogetsu/13076/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="oga25l:10000002">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/oga25l/cabinet/kikaku/202612/261224_h00110901.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <span class="mark">要確認</span>
+        <p class="name">【再入荷記念で延長！10％OFF&amp;2個で1000円OFFクーポン】干し芋 スティック 国産 無添加 400g 紅はるか 鹿児島県産 さつまいも 焼き干し芋 ベタベタしない ねりねりほしいも 完全無添加 砂糖 保存料不使用 送料無料 スティックタイプ 健康 子供 おやつ さつまいも 無添加</p>
+        <p class="meta"><span class="price">2,680円</span> ・ ★4.67 (732件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ さつま天然堂 故郷の味 鹿児島から</p>
+      </div>
+    </div>
+    <div class="pitch">甘いのに罪悪感がない、そんなおやつありませんか？🥔
+
+砂糖・保存料不使用だから、子どもにも安心して食べさせられるんです。
+
+鹿児島産の紅はるかとシルクスイートを使った干し芋。スジ無しだから食べやすくて、ベタベタしない食感も選べます✨
+
+気軽に試せる価格帯だし、732件のレビューで平均4.67点。リピーターも多いみたい。
+
+気になったらチェックしてみてね。
+
+#干し芋 #無添加 #さつまいも #おやつ #健康食 #子どもおやつ #鹿児島県産 #国産</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=oga25l:10000002" target="_blank" rel="noopener" data-pitch="甘いのに罪悪感がない、そんなおやつありませんか？🥔
+
+砂糖・保存料不使用だから、子どもにも安心して食べさせられるんです。
+
+鹿児島産の紅はるかとシルクスイートを使った干し芋。スジ無しだから食べやすくて、ベタベタしない食感も選べます✨
+
+気軽に試せる価格帯だし、732件のレビューで平均4.67点。リピーターも多いみたい。
+
+気になったらチェックしてみてね。
+
+#干し芋 #無添加 #さつまいも #おやつ #健康食 #子どもおやつ #鹿児島県産 #国産">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="甘いのに罪悪感がない、そんなおやつありませんか？🥔
+
+砂糖・保存料不使用だから、子どもにも安心して食べさせられるんです。
+
+鹿児島産の紅はるかとシルクスイートを使った干し芋。スジ無しだから食べやすくて、ベタベタしない食感も選べます✨
+
+気軽に試せる価格帯だし、732件のレビューで平均4.67点。リピーターも多いみたい。
+
+気になったらチェックしてみてね。
+
+#干し芋 #無添加 #さつまいも #おやつ #健康食 #子どもおやつ #鹿児島県産 #国産">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/oga25l/h00110901/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="auc-babyjacksons:10005148">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/auc-babyjacksons/cabinet/item/kodak/charmera_main3.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">人気の小型デジタルカメラ コダック チャーメラ 正規品 kodak charmeraトイカメラ 思い出写真 ミレニアムエディション ブラインドボックスコレクション ランダム 単品1個（6種+シークレット1種）キーチェーン付 ミニカメラ 手のひらサイズ コレクション 紅葉 旅行　思い出</p>
+        <p class="meta"><span class="price">6,400円</span> ・ ★4.84 (49件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ ベビージャクソンズストア</p>
+      </div>
+    </div>
+    <div class="pitch">懐かしくて新しい、2000年代のデジカメが手のひらサイズで。✨
+
+ポケットに入る小ささ。
+キーチェーン付きだから、
+バッグにつけてどこへでも 🎒
+
+写真も動画も撮れて、
+ヴィンテージな雰囲気が出る 📸
+
+開けるまでどれが当たるか
+わからないブラインドボックス、
+その楽しみ自体が思い出になる 💭
+
+レビュー49件、平均4.84点の実績も◎
+
+気になったらのぞいてみてね。
+
+#KODAK #チャーメラ #トイカメラ #レトログッズ #Y2K #懐かしい #ブラインドボックス #旅行</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=auc-babyjacksons:10005148" target="_blank" rel="noopener" data-pitch="懐かしくて新しい、2000年代のデジカメが手のひらサイズで。✨
+
+ポケットに入る小ささ。
+キーチェーン付きだから、
+バッグにつけてどこへでも 🎒
+
+写真も動画も撮れて、
+ヴィンテージな雰囲気が出る 📸
+
+開けるまでどれが当たるか
+わからないブラインドボックス、
+その楽しみ自体が思い出になる 💭
+
+レビュー49件、平均4.84点の実績も◎
+
+気になったらのぞいてみてね。
+
+#KODAK #チャーメラ #トイカメラ #レトログッズ #Y2K #懐かしい #ブラインドボックス #旅行">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="懐かしくて新しい、2000年代のデジカメが手のひらサイズで。✨
+
+ポケットに入る小ささ。
+キーチェーン付きだから、
+バッグにつけてどこへでも 🎒
+
+写真も動画も撮れて、
+ヴィンテージな雰囲気が出る 📸
+
+開けるまでどれが当たるか
+わからないブラインドボックス、
+その楽しみ自体が思い出になる 💭
+
+レビュー49件、平均4.84点の実績も◎
+
+気になったらのぞいてみてね。
+
+#KODAK #チャーメラ #トイカメラ #レトログッズ #Y2K #懐かしい #ブラインドボックス #旅行">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/auc-babyjacksons/kodak-charmera/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="akebono:10000468">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/akebono/cabinet/saizi/onenga/bei/2000bei12k_800x800.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【お年賀】2027餅12袋入.＜銀座あけぼの 和菓子 お菓子 おかき せんべい 詰合せ 手土産 ギフト 贈り物 小袋 個包装 午 人形 お正月 お祝い ご挨拶 新年 のし＞</p>
+        <p class="meta"><span class="price">2,376円</span> ・ ★4.69 (74件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 銀座あけぼの</p>
+      </div>
+    </div>
+    <div class="pitch">干支の人形が一つ付いてくるの、知ってましたか？✨
+
+・新年らしい松や梅の形のおかき
+・2027年号を形どったサクサク食感 🍘
+・紅白6袋ずつで、ご挨拶にぴったり
+
+お年賀に選ぶなら、こういう細かい心配りが喜ばれるんですよね💕
+
+#お年賀 #お正月 #干支 #2027年 #おかき #和菓子 #銀座あけぼの #手土産 #ギフト #新年</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=akebono:10000468" target="_blank" rel="noopener" data-pitch="干支の人形が一つ付いてくるの、知ってましたか？✨
+
+・新年らしい松や梅の形のおかき
+・2027年号を形どったサクサク食感 🍘
+・紅白6袋ずつで、ご挨拶にぴったり
+
+お年賀に選ぶなら、こういう細かい心配りが喜ばれるんですよね💕
+
+#お年賀 #お正月 #干支 #2027年 #おかき #和菓子 #銀座あけぼの #手土産 #ギフト #新年">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="干支の人形が一つ付いてくるの、知ってましたか？✨
+
+・新年らしい松や梅の形のおかき
+・2027年号を形どったサクサク食感 🍘
+・紅白6袋ずつで、ご挨拶にぴったり
+
+お年賀に選ぶなら、こういう細かい心配りが喜ばれるんですよね💕
+
+#お年賀 #お正月 #干支 #2027年 #おかき #和菓子 #銀座あけぼの #手土産 #ギフト #新年">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/akebono/10000468/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="anker:10002310">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202612m2/a1688_12m2.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【期間限定セール実施中 12/25まで】Anker Zolo Power Bank (10000mAh, 30W, Built-In USB-Cケーブル) (モバイルバッテリー 10000mAh 最大30W出力 USB-C ケーブル一体型 ディスプレイ搭載) 【PD/PowerIQ搭載/PSE技術基準適合】iPhone 16 / 15 Android iPad</p>
+        <p class="meta"><span class="price">3,190円</span> ・ ★4.51 (494件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ アンカー・ダイレクト楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">ケーブル一体型だから、持ち運びのカバンもスッキリ✨
+
+USB-Cケーブルが最初からついてるモバイルバッテリーなんです😊
+約2回フル充電できる大容量で、外出先での充電も手軽に💪
+
+#モバイルバッテリー #USB-C #急速充電 #持ち運び #出張旅行</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=anker:10002310" target="_blank" rel="noopener" data-pitch="ケーブル一体型だから、持ち運びのカバンもスッキリ✨
+
+USB-Cケーブルが最初からついてるモバイルバッテリーなんです😊
+約2回フル充電できる大容量で、外出先での充電も手軽に💪
+
+#モバイルバッテリー #USB-C #急速充電 #持ち運び #出張旅行">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ケーブル一体型だから、持ち運びのカバンもスッキリ✨
+
+USB-Cケーブルが最初からついてるモバイルバッテリーなんです😊
+約2回フル充電できる大容量で、外出先での充電も手軽に💪
+
+#モバイルバッテリー #USB-C #急速充電 #持ち運び #出張旅行">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/anker/a1688/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-26";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
