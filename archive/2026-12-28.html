@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-28</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-28 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="likewize-japan:10000073">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/likewize-japan/cabinet/11098407/11126455/imgrc0098615011.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【中古】 iPhone SE 3 第3世代 【レビューで1年保証】 スマホ 本体 SIMフリー 64GB / 128GB / 256GB スターライト / ミッドナイト / レッド A2782</p>
+        <p class="meta"><span class="price">19,800円</span> ・ ★4.61 (1926件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ Likewize Japan 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">新しいスマホに買い替えたいけど、できるだけ出費を抑えたい人向けです🔄
+
+中古だけどレビュー1926件・平均4.61点と信頼できる品質。SIMフリーだからどのキャリアでも使えますし、64GB・128GB・256GBから容量を選べるから、自分のペースで無理なく始められるんです✨
+
+レビューで1年保証が付いてくるのも心強い。
+
+気になったらチェックしてみてね。
+
+#iPhone #中古スマートフォン #SIMフリー #iPhone13 #スマホ本体 #格安スマホ #新生活 #買い替え #Likewize #中古携帯</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=likewize-japan:10000073" target="_blank" rel="noopener" data-pitch="新しいスマホに買い替えたいけど、できるだけ出費を抑えたい人向けです🔄
+
+中古だけどレビュー1926件・平均4.61点と信頼できる品質。SIMフリーだからどのキャリアでも使えますし、64GB・128GB・256GBから容量を選べるから、自分のペースで無理なく始められるんです✨
+
+レビューで1年保証が付いてくるのも心強い。
+
+気になったらチェックしてみてね。
+
+#iPhone #中古スマートフォン #SIMフリー #iPhone13 #スマホ本体 #格安スマホ #新生活 #買い替え #Likewize #中古携帯">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="新しいスマホに買い替えたいけど、できるだけ出費を抑えたい人向けです🔄
+
+中古だけどレビュー1926件・平均4.61点と信頼できる品質。SIMフリーだからどのキャリアでも使えますし、64GB・128GB・256GBから容量を選べるから、自分のペースで無理なく始められるんです✨
+
+レビューで1年保証が付いてくるのも心強い。
+
+気になったらチェックしてみてね。
+
+#iPhone #中古スマートフォン #SIMフリー #iPhone13 #スマホ本体 #格安スマホ #新生活 #買い替え #Likewize #中古携帯">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/likewize-japan/iphonese3/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="homfine:10000119">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/homfine/cabinet/10953108/hfjrg04-main.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【在庫処分69％OFF】 ラグマット 厚手 超極厚60mm/50mm/30mm ふわふわ 2畳 3畳 洗える フランネル キルトラグ 床暖房 ホットカーペット対応 こたつ 対応 防音 極厚 ラグマット カーペット 厚手 高反発 北欧 絨毯 送料無料</p>
+        <p class="meta"><span class="price">4,480円</span> ・ ★4.64 (1050件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ HOMFINE</p>
+      </div>
+    </div>
+    <div class="pitch">厚くてふわふわなラグって、洗えないんじゃないかって思いますよね。
+
+でもこれは高反発ウレタン入りなのに洗濯機で洗えるんです 🧺 フランネル生地だからやみつきになるほど肌触りも最高 ✨ 極厚30mm・50mm・60mmから選べて、床暖房やこたつにも対応。送料無料だからお手入れしやすいラグで長く使えますよ 💕
+
+レビュー1,050件・平均4.64点で、みんなのリアルな声も参考になります。
+
+気になったらチェックしてみてね。
+
+#ラグマット #厚手ラグ #洗えるラグ #フランネル #床暖房対応 #高反発 #北欧インテリア #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=homfine:10000119" target="_blank" rel="noopener" data-pitch="厚くてふわふわなラグって、洗えないんじゃないかって思いますよね。
+
+でもこれは高反発ウレタン入りなのに洗濯機で洗えるんです 🧺 フランネル生地だからやみつきになるほど肌触りも最高 ✨ 極厚30mm・50mm・60mmから選べて、床暖房やこたつにも対応。送料無料だからお手入れしやすいラグで長く使えますよ 💕
+
+レビュー1,050件・平均4.64点で、みんなのリアルな声も参考になります。
+
+気になったらチェックしてみてね。
+
+#ラグマット #厚手ラグ #洗えるラグ #フランネル #床暖房対応 #高反発 #北欧インテリア #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="厚くてふわふわなラグって、洗えないんじゃないかって思いますよね。
+
+でもこれは高反発ウレタン入りなのに洗濯機で洗えるんです 🧺 フランネル生地だからやみつきになるほど肌触りも最高 ✨ 極厚30mm・50mm・60mmから選べて、床暖房やこたつにも対応。送料無料だからお手入れしやすいラグで長く使えますよ 💕
+
+レビュー1,050件・平均4.64点で、みんなのリアルな声も参考になります。
+
+気になったらチェックしてみてね。
+
+#ラグマット #厚手ラグ #洗えるラグ #フランネル #床暖房対応 #高反発 #北欧インテリア #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/homfine/hfjrg04/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="hisamatsu:10000368">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hisamatsu/cabinet/osechi2027/hatsuaka/hatsuaka_00_nenai.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【年内配送】おせち 博多久松 2027 2〜3人前 おせち料理 おせちランキング 累計313週以上1位達成定番和洋中 三段重おせち『初赤重』≪3段重・おせち全34品・2〜3人前≫【送料無料】特典 2人前 3人前 年内到着</p>
+        <p class="meta"><span class="price">15,450円</span> ・ ★4.04 (168件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 博多久松</p>
+      </div>
+    </div>
+    <div class="pitch">新年の家族団らんが華やぐおせち、見つけました✨
+
+・和洋中34品の彩りで食卓が豪華に
+・2〜3人前だから家族でシェアしやすい
+・3段重だからお正月らしい演出ができる
+
+おせちランキング累計313週以上1位だから、味わいも期待できますよ🎍チェックしてみてね。
+
+#おせち #2027 #おせち料理 #お正月 #家族団らん #和洋中 #三段重 #博多久松 #お年始 #グルメ大賞</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=hisamatsu:10000368" target="_blank" rel="noopener" data-pitch="新年の家族団らんが華やぐおせち、見つけました✨
+
+・和洋中34品の彩りで食卓が豪華に
+・2〜3人前だから家族でシェアしやすい
+・3段重だからお正月らしい演出ができる
+
+おせちランキング累計313週以上1位だから、味わいも期待できますよ🎍チェックしてみてね。
+
+#おせち #2027 #おせち料理 #お正月 #家族団らん #和洋中 #三段重 #博多久松 #お年始 #グルメ大賞">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="新年の家族団らんが華やぐおせち、見つけました✨
+
+・和洋中34品の彩りで食卓が豪華に
+・2〜3人前だから家族でシェアしやすい
+・3段重だからお正月らしい演出ができる
+
+おせちランキング累計313週以上1位だから、味わいも期待できますよ🎍チェックしてみてね。
+
+#おせち #2027 #おせち料理 #お正月 #家族団らん #和洋中 #三段重 #博多久松 #お年始 #グルメ大賞">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/hisamatsu/hatsuaka/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="xgimi-store:10000101">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/xgimi-store/cabinet/13536606/imgrc0102281681.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【★エントリーP10倍&amp;19日20:00から1,000円COUPON】XGIMI Nova ボータブルプロジェクター 家庭用 /250 ISOルーメン /1080P /Netflix対応/JBLスピーカー /最大150インチ投影 /300°回転ジンバル/バッテリー内蔵/天井投影/小型/ホームシアター (ソーダブルー)</p>
+        <p class="meta"><span class="price">29,900円</span> ・ ★4.5 (20件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ XGIMI-STORE</p>
+      </div>
+    </div>
+    <div class="pitch">天井に映す。
+片手で回す。
+
+300°回転ジンバルで、
+寝転がったまま映像が楽しめるんです✨
+
+バッテリー内蔵だから
+コードは要らない。
+
+Netflixも見られるし、
+JBLスピーカーで音も迫力。
+
+外に持ち出してもいいし、
+家中どこでも大画面が実現できちゃいます🎬
+
+気になったらチェックしてみてね。
+
+#ポータブルプロジェクター #プロジェクター #ホームシアター #Netflix対応 #バッテリー内蔵 #小型 #ガジェット #家庭用</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=xgimi-store:10000101" target="_blank" rel="noopener" data-pitch="天井に映す。
+片手で回す。
+
+300°回転ジンバルで、
+寝転がったまま映像が楽しめるんです✨
+
+バッテリー内蔵だから
+コードは要らない。
+
+Netflixも見られるし、
+JBLスピーカーで音も迫力。
+
+外に持ち出してもいいし、
+家中どこでも大画面が実現できちゃいます🎬
+
+気になったらチェックしてみてね。
+
+#ポータブルプロジェクター #プロジェクター #ホームシアター #Netflix対応 #バッテリー内蔵 #小型 #ガジェット #家庭用">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="天井に映す。
+片手で回す。
+
+300°回転ジンバルで、
+寝転がったまま映像が楽しめるんです✨
+
+バッテリー内蔵だから
+コードは要らない。
+
+Netflixも見られるし、
+JBLスピーカーで音も迫力。
+
+外に持ち出してもいいし、
+家中どこでも大画面が実現できちゃいます🎬
+
+気になったらチェックしてみてね。
+
+#ポータブルプロジェクター #プロジェクター #ホームシアター #Netflix対応 #バッテリー内蔵 #小型 #ガジェット #家庭用">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/xgimi-store/nova-sodablue/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kanidokoro:10000204">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/538/538_r-16thum250922.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">年末年始お届けOK★【お刺身用】最大10L生ずわい脚肉むき身(最大約4kg)［ 生食用 生ズワイガニ 生ずわいがに 生ズワイ蟹 生ずわい蟹 ポーション 殻むき 脚のみ ］</p>
+        <p class="meta"><span class="price">12,900円</span> ・ ★4.52 (215件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 海鮮かに処</p>
+      </div>
+    </div>
+    <div class="pitch">お刺身でずわいがに食べたいのに、殻剥くのめんどくさいと思ってませんか？
+
+これ、脚肉だけを1本1本丁寧にむき身にしてあるんです✨
+流水で解凍するだけで、そのままお刺身で食べられちゃいます。
+
+贅沢なずわいをシンプルに味わえるのが最高🦀
+気になったらチェックしてみてね。
+
+#生ずわいがに #お刺身 #ポーション #むき身 #贅沢グルメ #年末年始 #海鮮 #お取り寄せ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kanidokoro:10000204" target="_blank" rel="noopener" data-pitch="お刺身でずわいがに食べたいのに、殻剥くのめんどくさいと思ってませんか？
+
+これ、脚肉だけを1本1本丁寧にむき身にしてあるんです✨
+流水で解凍するだけで、そのままお刺身で食べられちゃいます。
+
+贅沢なずわいをシンプルに味わえるのが最高🦀
+気になったらチェックしてみてね。
+
+#生ずわいがに #お刺身 #ポーション #むき身 #贅沢グルメ #年末年始 #海鮮 #お取り寄せ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="お刺身でずわいがに食べたいのに、殻剥くのめんどくさいと思ってませんか？
+
+これ、脚肉だけを1本1本丁寧にむき身にしてあるんです✨
+流水で解凍するだけで、そのままお刺身で食べられちゃいます。
+
+贅沢なずわいをシンプルに味わえるのが最高🦀
+気になったらチェックしてみてね。
+
+#生ずわいがに #お刺身 #ポーション #むき身 #贅沢グルメ #年末年始 #海鮮 #お取り寄せ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kanidokoro/188/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rakutenmobile-store:10001995">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenmobile-store/cabinet/item/apple-rm2609008/main.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">Apple AirPods 5</p>
+        <p class="meta"><span class="price">23,800円</span> ・ ★4.9 (21件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ 楽天モバイル公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">アクティブノイズキャンセリングで、周りの音をシャットアウト。🎧
+
+集中したい時間が変わるんです。✨
+
+#AirPods #ワイヤレスイヤホン #ノイズキャンセリング #ガジェット #Bluetooth</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rakutenmobile-store:10001995" target="_blank" rel="noopener" data-pitch="アクティブノイズキャンセリングで、周りの音をシャットアウト。🎧
+
+集中したい時間が変わるんです。✨
+
+#AirPods #ワイヤレスイヤホン #ノイズキャンセリング #ガジェット #Bluetooth">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="アクティブノイズキャンセリングで、周りの音をシャットアウト。🎧
+
+集中したい時間が変わるんです。✨
+
+#AirPods #ワイヤレスイヤホン #ノイズキャンセリング #ガジェット #Bluetooth">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rakutenmobile-store/apple-rm2609008/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="ricetanaka:10000009">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/ricetanaka/cabinet/imgrc0123725809.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【先着限定クーポン利用で5kg換算1,750円！10kg 3,500円 】令和8年産 新米 岡山県産 あきたこまち 5kg / 10kg (5kg×2個) / 20kg(5kg×4個) お米 こめた監修</p>
+        <p class="meta"><span class="price">2,680円</span> ・ ★4.79 (62件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ こめた　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">毎日食べるお米だからこそ、美味しさにこだわりたいですよね✨
+
+岡山県産あきたこまちは、旨味の強さと粘り気、柔らかい食感が特徴。冷めても美味しく食べられるから、お弁当にも活躍します💕 炊き上がりの香りの良さも人気で、和食との相性も抜群🍚
+
+レビュー62件・平均4.79点で選ばれ続けているのも納得です。
+
+気になったらチェックしてみてね😊
+
+#岡山県産 #あきたこまち #新米 #令和8年産 #お米 #精米 #和食 #食卓 #うまい米 #単一原料米</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=ricetanaka:10000009" target="_blank" rel="noopener" data-pitch="毎日食べるお米だからこそ、美味しさにこだわりたいですよね✨
+
+岡山県産あきたこまちは、旨味の強さと粘り気、柔らかい食感が特徴。冷めても美味しく食べられるから、お弁当にも活躍します💕 炊き上がりの香りの良さも人気で、和食との相性も抜群🍚
+
+レビュー62件・平均4.79点で選ばれ続けているのも納得です。
+
+気になったらチェックしてみてね😊
+
+#岡山県産 #あきたこまち #新米 #令和8年産 #お米 #精米 #和食 #食卓 #うまい米 #単一原料米">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎日食べるお米だからこそ、美味しさにこだわりたいですよね✨
+
+岡山県産あきたこまちは、旨味の強さと粘り気、柔らかい食感が特徴。冷めても美味しく食べられるから、お弁当にも活躍します💕 炊き上がりの香りの良さも人気で、和食との相性も抜群🍚
+
+レビュー62件・平均4.79点で選ばれ続けているのも納得です。
+
+気になったらチェックしてみてね😊
+
+#岡山県産 #あきたこまち #新米 #令和8年産 #お米 #精米 #和食 #食卓 #うまい米 #単一原料米">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/ricetanaka/r-009/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="henri-charpentier:10001602">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/autumwinter/hyb2026/hcu-23nyn3_i.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">お年賀 干支 2027 新年 ご挨拶 大納言 スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 手土産 お祝い お返し 内祝い 退職 高級 プレゼント 手土産【季節限定】HCU-23NYN3 えびす ガトー・キュイ・アソートM 12種17個入＜お年賀限定＞〈お届けは12/16〜2027/1/11まで〉</p>
+        <p class="meta"><span class="price">2,484円</span> ・ ★4.82 (85件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ アンリ・シャルパンティエ</p>
+      </div>
+    </div>
+    <div class="pitch">お年賀に何を贈ろうか、迷ってしまいませんか。✨
+
+えびす様から福を頂いた12種17個の焼き菓子詰め合わせなら、ビジネス相手の繁栄を願う気持ちがしっかり伝わります。
+
+フィナンシェ、マドレーヌ、ラング・ド・シャなど、個包装だから配りやすく 🎁、気軽に試せる価格帯も手土産にぴったり。85件のレビュー、平均4.82点の実績も心強いですね 💕
+
+アンリ・シャルパンティエで、縁起の良い新年のご挨拶はいかがでしょう。
+
+#お年賀 #干支 #焼き菓子 #手土産 #ギフト #個包装 #アンリ・シャルパンティエ #ご挨拶</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=henri-charpentier:10001602" target="_blank" rel="noopener" data-pitch="お年賀に何を贈ろうか、迷ってしまいませんか。✨
+
+えびす様から福を頂いた12種17個の焼き菓子詰め合わせなら、ビジネス相手の繁栄を願う気持ちがしっかり伝わります。
+
+フィナンシェ、マドレーヌ、ラング・ド・シャなど、個包装だから配りやすく 🎁、気軽に試せる価格帯も手土産にぴったり。85件のレビュー、平均4.82点の実績も心強いですね 💕
+
+アンリ・シャルパンティエで、縁起の良い新年のご挨拶はいかがでしょう。
+
+#お年賀 #干支 #焼き菓子 #手土産 #ギフト #個包装 #アンリ・シャルパンティエ #ご挨拶">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="お年賀に何を贈ろうか、迷ってしまいませんか。✨
+
+えびす様から福を頂いた12種17個の焼き菓子詰め合わせなら、ビジネス相手の繁栄を願う気持ちがしっかり伝わります。
+
+フィナンシェ、マドレーヌ、ラング・ド・シャなど、個包装だから配りやすく 🎁、気軽に試せる価格帯も手土産にぴったり。85件のレビュー、平均4.82点の実績も心強いですね 💕
+
+アンリ・シャルパンティエで、縁起の良い新年のご挨拶はいかがでしょう。
+
+#お年賀 #干支 #焼き菓子 #手土産 #ギフト #個包装 #アンリ・シャルパンティエ #ご挨拶">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/henri-charpentier/772242/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="yokumoku:10000910">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/yokumoku/cabinet/yokumoku_thumbnail/seasonal/10346626/lhiver26_36_a.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【送料無料】【公式】ヨックモック カドー ドゥ リベール 4種36個入 お歳暮 クリスマス 冬ギフト お年賀 詰め合わせ プレゼント スイーツ ギフト プチギフト クッキー 退職 洋菓子 お菓子 焼き菓子 手土産 個包装 お取り寄せ お礼 お祝い</p>
+        <p class="meta"><span class="price">4,320円</span> ・ ★4.71 (105件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ ヨックモック　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">送料無料で、ヨックモックの詰め合わせが届きます✨
+
+・4種類36個入りで、いろんな味が楽しめる🍪
+・個包装だから、手土産やお返しに使いやすい💝
+・レビュー105件、平均4.71点の信頼感
+
+冬の贈り物にぴったりな一品。
+
+#ヨックモック #クッキー #詰め合わせ #ギフト #冬ギフト #お歳暮 #手土産 #お菓子 #焼き菓子 #プチギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=yokumoku:10000910" target="_blank" rel="noopener" data-pitch="送料無料で、ヨックモックの詰め合わせが届きます✨
+
+・4種類36個入りで、いろんな味が楽しめる🍪
+・個包装だから、手土産やお返しに使いやすい💝
+・レビュー105件、平均4.71点の信頼感
+
+冬の贈り物にぴったりな一品。
+
+#ヨックモック #クッキー #詰め合わせ #ギフト #冬ギフト #お歳暮 #手土産 #お菓子 #焼き菓子 #プチギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="送料無料で、ヨックモックの詰め合わせが届きます✨
+
+・4種類36個入りで、いろんな味が楽しめる🍪
+・個包装だから、手土産やお返しに使いやすい💝
+・レビュー105件、平均4.71点の信頼感
+
+冬の贈り物にぴったりな一品。
+
+#ヨックモック #クッキー #詰め合わせ #ギフト #冬ギフト #お歳暮 #手土産 #お菓子 #焼き菓子 #プチギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/yokumoku/1010011310210/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kouragumi:10001570">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kouragumi/cabinet/10531638/imgrc0111466645.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">年内間に合う！12/27/23:59までP3倍！生ずわいがにプレミアム太脚ポーション1kg（16〜40本）※4サイズから選択できます。 ギフト プレゼント お歳暮 【P】※【大型サイズ】30本のみ</p>
+        <p class="meta"><span class="price">6,999円</span> ・ ★4.37 (1562件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 越前かに職人甲羅組（DENSHOKU）</p>
+      </div>
+    </div>
+    <div class="pitch">流水で解凍して。
+そのままお鍋へ。
+包丁も調理バサミも不要 🦀
+手軽に本格かに料理が叶う ✨
+
+鍋だけじゃなく、
+しゃぶしゃぶ、お刺身、焼き、てんぷら…
+いろんなお料理で活躍します 🍽️
+
+レビュー1562件、平均4.37点。
+気になったらチェックしてみてね 💕
+
+#生ずわいがに #かに料理 #ポーション #お鍋 #解凍調理 #時短料理 #お歳暮 #ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kouragumi:10001570" target="_blank" rel="noopener" data-pitch="流水で解凍して。
+そのままお鍋へ。
+包丁も調理バサミも不要 🦀
+手軽に本格かに料理が叶う ✨
+
+鍋だけじゃなく、
+しゃぶしゃぶ、お刺身、焼き、てんぷら…
+いろんなお料理で活躍します 🍽️
+
+レビュー1562件、平均4.37点。
+気になったらチェックしてみてね 💕
+
+#生ずわいがに #かに料理 #ポーション #お鍋 #解凍調理 #時短料理 #お歳暮 #ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="流水で解凍して。
+そのままお鍋へ。
+包丁も調理バサミも不要 🦀
+手軽に本格かに料理が叶う ✨
+
+鍋だけじゃなく、
+しゃぶしゃぶ、お刺身、焼き、てんぷら…
+いろんなお料理で活躍します 🍽️
+
+レビュー1562件、平均4.37点。
+気になったらチェックしてみてね 💕
+
+#生ずわいがに #かに料理 #ポーション #お鍋 #解凍調理 #時短料理 #お歳暮 #ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kouragumi/111205/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-28";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
