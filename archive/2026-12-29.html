@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2026-12-29</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2026-12-29 ・ 9件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="yamayuu:10019814">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/yamayuu/cabinet/01023319/02707641/11653063/ri-solow_sam01y.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー</p>
+        <p class="meta"><span class="price">3,850円</span> ・ ★4.52 (5605件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ くらしのもり</p>
+      </div>
+    </div>
+    <div class="pitch">キッチンの狭いスペースに、ゴミ箱を置けずに困っていませんか？
+
+左右に開くツイン蓋なら、カウンター下や棚下にもぴったり収まるんです😊
+抗菌・防汚加工だからキッチンでも安心。
+5605件のレビューで平均4.52点と選ばれている実績も信頼できます✨
+
+気になったらチェック。
+
+#分別ゴミ箱 #ゴミ箱 #キッチン #カウンター下 #シンプル #新生活 #ペダル式 #おしゃれ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=yamayuu:10019814" target="_blank" rel="noopener" data-pitch="キッチンの狭いスペースに、ゴミ箱を置けずに困っていませんか？
+
+左右に開くツイン蓋なら、カウンター下や棚下にもぴったり収まるんです😊
+抗菌・防汚加工だからキッチンでも安心。
+5605件のレビューで平均4.52点と選ばれている実績も信頼できます✨
+
+気になったらチェック。
+
+#分別ゴミ箱 #ゴミ箱 #キッチン #カウンター下 #シンプル #新生活 #ペダル式 #おしゃれ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="キッチンの狭いスペースに、ゴミ箱を置けずに困っていませんか？
+
+左右に開くツイン蓋なら、カウンター下や棚下にもぴったり収まるんです😊
+抗菌・防汚加工だからキッチンでも安心。
+5605件のレビューで平均4.52点と選ばれている実績も信頼できます✨
+
+気になったらチェック。
+
+#分別ゴミ箱 #ゴミ箱 #キッチン #カウンター下 #シンプル #新生活 #ペダル式 #おしゃれ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/yamayuu/ri-gslw0005/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="alamode:10024002">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/yjth3/3605-8910.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【365日出荷&amp;豪華特典2個付き】山崎実業 折り畳み室内物干し 1連 2連 スリム 2段 tower 公式 タワー 折りたたみ 室内干し 洗濯干し 物干し 部屋干し 一時干し 洗濯物干し ランドリー 布団干し ハンガー掛け 花粉 黄砂対策 PM2.5</p>
+        <p class="meta"><span class="price">12,100円</span> ・ ★4.67 (5440件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ ヤマソロ 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">花粉の季節も、部屋干しで快適に過ごせます✨
+
+・広げてすぐ使える、折り畳み式
+・使わないときはコンパクトに収納 🙌
+・洗濯物をたっぷり干せる
+
+シンプルなデザインだから、どんなお部屋にも合わせやすいんです 🏠
+
+#物干し #室内物干し #折り畳み #部屋干し #花粉対策 #黄砂対策 #洗濯 #布団干し #タワー #山崎実業</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=alamode:10024002" target="_blank" rel="noopener" data-pitch="花粉の季節も、部屋干しで快適に過ごせます✨
+
+・広げてすぐ使える、折り畳み式
+・使わないときはコンパクトに収納 🙌
+・洗濯物をたっぷり干せる
+
+シンプルなデザインだから、どんなお部屋にも合わせやすいんです 🏠
+
+#物干し #室内物干し #折り畳み #部屋干し #花粉対策 #黄砂対策 #洗濯 #布団干し #タワー #山崎実業">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="花粉の季節も、部屋干しで快適に過ごせます✨
+
+・広げてすぐ使える、折り畳み式
+・使わないときはコンパクトに収納 🙌
+・洗濯物をたっぷり干せる
+
+シンプルなデザインだから、どんなお部屋にも合わせやすいんです 🏠
+
+#物干し #室内物干し #折り畳み #部屋干し #花粉対策 #黄砂対策 #洗濯 #布団干し #タワー #山崎実業">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/alamode/3605-8910/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kamaya-awards:10140718">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kamaya-awards/cabinet/np_ipse3.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【中古】iPhoneSE3 新品バッテリー 64GB 128GB 256GB Newsed Phone バッテリー100% 本体 全面コーティング SIMフリー 1年保証 長持ち 再生スマホ 電池 最大容量 アイフォンSE 第3世代 apple 保証付 送料無料</p>
+        <p class="meta"><span class="price">28,000円</span> ・ ★4.63 (932件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ ニューズドテック1号店楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">中古スマホって、バッテリーの劣化が心配ですよね😌
+
+でもこの商品は新品バッテリーに交換済みで、最大容量100%なんです✨ショップの累計販売250万台という実績と、932件のレビュー平均4.63点が信頼の証💪SIMフリーで全キャリア対応、1年保証も付いてるので、安心して選べますよ😊
+
+気になったらチェックしてみてください。
+
+#iPhoneSE3 #中古スマホ #SIMフリー #バッテリー交換済み #iPhone #スマートフォン #再生スマホ #お手頃価格</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kamaya-awards:10140718" target="_blank" rel="noopener" data-pitch="中古スマホって、バッテリーの劣化が心配ですよね😌
+
+でもこの商品は新品バッテリーに交換済みで、最大容量100%なんです✨ショップの累計販売250万台という実績と、932件のレビュー平均4.63点が信頼の証💪SIMフリーで全キャリア対応、1年保証も付いてるので、安心して選べますよ😊
+
+気になったらチェックしてみてください。
+
+#iPhoneSE3 #中古スマホ #SIMフリー #バッテリー交換済み #iPhone #スマートフォン #再生スマホ #お手頃価格">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="中古スマホって、バッテリーの劣化が心配ですよね😌
+
+でもこの商品は新品バッテリーに交換済みで、最大容量100%なんです✨ショップの累計販売250万台という実績と、932件のレビュー平均4.63点が信頼の証💪SIMフリーで全キャリア対応、1年保証も付いてるので、安心して選べますよ😊
+
+気になったらチェックしてみてください。
+
+#iPhoneSE3 #中古スマホ #SIMフリー #バッテリー交換済み #iPhone #スマートフォン #再生スマホ #お手頃価格">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kamaya-awards/ipse3mtm-100/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="sfd-ymt:10003823">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/sfd-ymt/cabinet/00603090/zu-00060/zu-00090_1sta_lg.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼年内配送まだ間に合う／【クーポンご利用で9,999円→8,999円!】生本ズワイ蟹特大フルポーション 山盛り1kg 30-40本入り 年末配送の追加料金なし お刺身OK高鮮度 海鮮 蟹しゃぶ 鍋 お歳暮 お年賀 高級海鮮 かに カニ お中元</p>
+        <p class="meta"><span class="price">9,999円</span> ・ ★4.43 (204件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 海の幸なのにYAMATO</p>
+      </div>
+    </div>
+    <div class="pitch">生本ズワイ蟹、フルポーション。
+
+蟹しゃぶ 🍲
+鍋 🦪
+お刺身でそのまま 🍣
+
+極太棒肉100％の生ズワイ蟹だから、
+どの食べ方でもおいしいんです ✨
+
+30-40本入りの山盛り1kg、
+年末配送も追加料金なし。
+クーポンでさらにお得に 💕
+
+気になったらのぞいてみてね。
+
+#ズワイガニ #蟹しゃぶ #海鮮鍋 #生ガニ #お歳暮 #年末配送 #高級海鮮 #お年賀</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=sfd-ymt:10003823" target="_blank" rel="noopener" data-pitch="生本ズワイ蟹、フルポーション。
+
+蟹しゃぶ 🍲
+鍋 🦪
+お刺身でそのまま 🍣
+
+極太棒肉100％の生ズワイ蟹だから、
+どの食べ方でもおいしいんです ✨
+
+30-40本入りの山盛り1kg、
+年末配送も追加料金なし。
+クーポンでさらにお得に 💕
+
+気になったらのぞいてみてね。
+
+#ズワイガニ #蟹しゃぶ #海鮮鍋 #生ガニ #お歳暮 #年末配送 #高級海鮮 #お年賀">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="生本ズワイ蟹、フルポーション。
+
+蟹しゃぶ 🍲
+鍋 🦪
+お刺身でそのまま 🍣
+
+極太棒肉100％の生ズワイ蟹だから、
+どの食べ方でもおいしいんです ✨
+
+30-40本入りの山盛り1kg、
+年末配送も追加料金なし。
+クーポンでさらにお得に 💕
+
+気になったらのぞいてみてね。
+
+#ズワイガニ #蟹しゃぶ #海鮮鍋 #生ガニ #お歳暮 #年末配送 #高級海鮮 #お年賀">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/sfd-ymt/zu-00090/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kuniyasu:10000022">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kuniyasu/cabinet/ehimemikan2s/g-kodama_3k.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼ まだ間に合う！年内お届け 受付は 28日 8:00 まで！／★糖度11.0以上 酸1.0以下 味センサー合格品★【お歳暮】【送料無料】【ギフト】【産地直送】愛媛西宇和産 小玉 みかん 3kg 2S-S玉「小玉みかん3」 愛媛みかん 小粒みかん 日の丸みかん 真穴みかん と同一産地</p>
+        <p class="meta"><span class="price">3,380円</span> ・ ★4.26 (7334件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 愛媛フルーツビレッジくにやす</p>
+      </div>
+    </div>
+    <div class="pitch">甘いだけじゃなく、酸味とのバランスも考えられてるんです。🍊
+
+味センサーで選別されたみかんだから、本当の美味しさが詰まってますよ✨💕
+
+#愛媛みかん #小玉みかん #みかん #お歳暮 #産地直送</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kuniyasu:10000022" target="_blank" rel="noopener" data-pitch="甘いだけじゃなく、酸味とのバランスも考えられてるんです。🍊
+
+味センサーで選別されたみかんだから、本当の美味しさが詰まってますよ✨💕
+
+#愛媛みかん #小玉みかん #みかん #お歳暮 #産地直送">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="甘いだけじゃなく、酸味とのバランスも考えられてるんです。🍊
+
+味センサーで選別されたみかんだから、本当の美味しさが詰まってますよ✨💕
+
+#愛媛みかん #小玉みかん #みかん #お歳暮 #産地直送">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kuniyasu/wasemikan-kodama3/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="e-kurashi:10001202">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/018/main-s5t10-04.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">収納ワゴン キャスター付き ラック 奥行75.5 高さ64.5 幅26/38/44cm 押入れ収納 押入れ 収納 クローゼット クローゼット収納 パントリー 収納ボックス 階段下 バッグ ランドセル ペットボトル 前後 引き出し 山善 YAMAZEN 【送料無料】</p>
+        <p class="meta"><span class="price">5,499円</span> ・ ★4.43 (6135件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ くらしのeショップ</p>
+      </div>
+    </div>
+    <div class="pitch">奥深い収納スペース、取り出しやすくしたくありませんか。
+
+キャスター付きだから、押入れの奥や階段下も引き出してアクセスしやすいんです✨段差も超えられる頑丈なキャスターで、スムーズに出し入れできちゃいます。
+
+幅26・38・44cmから選べるから、空間に合わせてぴったり収まります💡6000件超のレビューで平均4.43点。
+
+気になったらチェックしてみてね🛒
+
+#収納ワゴン #キャスター付き #押入れ収納 #階段下収納 #クローゼット収納 #収納ラック #山善 #奥行き75.5 #整理整頓 #パントリー</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=e-kurashi:10001202" target="_blank" rel="noopener" data-pitch="奥深い収納スペース、取り出しやすくしたくありませんか。
+
+キャスター付きだから、押入れの奥や階段下も引き出してアクセスしやすいんです✨段差も超えられる頑丈なキャスターで、スムーズに出し入れできちゃいます。
+
+幅26・38・44cmから選べるから、空間に合わせてぴったり収まります💡6000件超のレビューで平均4.43点。
+
+気になったらチェックしてみてね🛒
+
+#収納ワゴン #キャスター付き #押入れ収納 #階段下収納 #クローゼット収納 #収納ラック #山善 #奥行き75.5 #整理整頓 #パントリー">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="奥深い収納スペース、取り出しやすくしたくありませんか。
+
+キャスター付きだから、押入れの奥や階段下も引き出してアクセスしやすいんです✨段差も超えられる頑丈なキャスターで、スムーズに出し入れできちゃいます。
+
+幅26・38・44cmから選べるから、空間に合わせてぴったり収まります💡6000件超のレビューで平均4.43点。
+
+気になったらチェックしてみてね🛒
+
+#収納ワゴン #キャスター付き #押入れ収納 #階段下収納 #クローゼット収納 #収納ラック #山善 #奥行き75.5 #整理整頓 #パントリー">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/e-kurashi/1417397/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="masuyone:10000358">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/masuyone/cabinet/goods/120000/0.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">年内配送まだ間に合う＼最安挑戦10,500円～★最大P10倍／2個で500円OFFクーポン有！極上特大タラバ蟹/足900g(総重量1kg前後) or 1.8kg (ボイル) 送料無料 オホーツク海産厳選 かに カニ 蟹 たらば蟹 たらばがに タラバガニ お歳暮 御歳暮 御年賀 ギフト プレゼント 年内発送</p>
+        <p class="meta"><span class="price">10,500円</span> ・ ★4.31 (2566件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 越前かに問屋「ますよね」</p>
+      </div>
+    </div>
+    <div class="pitch">タラバガニって高いから躊躇しちゃいませんか？💰
+
+送料無料だし、2個買うとクーポンで割引になるんです！✨
+オホーツク海産の極上タラバ蟹、足900g（総重量1kg前後）がボイル済みだから解凍してすぐ食べられちゃいます。
+
+あす楽対応だから年内配送もまだ間に合う。
+レビューも2500件以上で平均4.31点の信頼度です。
+
+気になったらチェックしてみてね！
+
+#タラバガニ #蟹 #お取り寄せ #グルメ #お歳暮 #ギフト #年内配送 #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=masuyone:10000358" target="_blank" rel="noopener" data-pitch="タラバガニって高いから躊躇しちゃいませんか？💰
+
+送料無料だし、2個買うとクーポンで割引になるんです！✨
+オホーツク海産の極上タラバ蟹、足900g（総重量1kg前後）がボイル済みだから解凍してすぐ食べられちゃいます。
+
+あす楽対応だから年内配送もまだ間に合う。
+レビューも2500件以上で平均4.31点の信頼度です。
+
+気になったらチェックしてみてね！
+
+#タラバガニ #蟹 #お取り寄せ #グルメ #お歳暮 #ギフト #年内配送 #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="タラバガニって高いから躊躇しちゃいませんか？💰
+
+送料無料だし、2個買うとクーポンで割引になるんです！✨
+オホーツク海産の極上タラバ蟹、足900g（総重量1kg前後）がボイル済みだから解凍してすぐ食べられちゃいます。
+
+あす楽対応だから年内配送もまだ間に合う。
+レビューも2500件以上で平均4.31点の信頼度です。
+
+気になったらチェックしてみてね！
+
+#タラバガニ #蟹 #お取り寄せ #グルメ #お歳暮 #ギフト #年内配送 #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/masuyone/120000/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="starfilter:10000019">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015745.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【年末特別5％OFFクーポン】スターフィルター 換気扇フィルター レンジフードフィルター スターターセット 専用枠2枚+フィルター4枚 レンジフィルター ガラス繊維 不燃性 ガラスフィルター シロッコファン 換気扇カバー レンジフードカバー キッチン 新居 引っ越し 大掃除</p>
+        <p class="meta"><span class="price">5,940円</span> ・ ★4.61 (1694件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ スターフィルター公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">レンジフードの油汚れ、毎回ため息が出ちゃいます😩
+
+・シロッコファンを汚さない設計だから手入れが楽✨
+・ガラス繊維で通気性と除去率のバランスが良い
+・専用枠2枚とフィルター4枚のスターターセット💡
+
+レビュー1694件・平均4.61点で選ばれてるのも納得。チェックしてみてね🌟
+
+#換気扇フィルター #レンジフードフィルター #キッチン雑貨 #大掃除 #新居 #引っ越し #シロッコファン #ガラス繊維フィルター #換気扇カバー #時短家事</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=starfilter:10000019" target="_blank" rel="noopener" data-pitch="レンジフードの油汚れ、毎回ため息が出ちゃいます😩
+
+・シロッコファンを汚さない設計だから手入れが楽✨
+・ガラス繊維で通気性と除去率のバランスが良い
+・専用枠2枚とフィルター4枚のスターターセット💡
+
+レビュー1694件・平均4.61点で選ばれてるのも納得。チェックしてみてね🌟
+
+#換気扇フィルター #レンジフードフィルター #キッチン雑貨 #大掃除 #新居 #引っ越し #シロッコファン #ガラス繊維フィルター #換気扇カバー #時短家事">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="レンジフードの油汚れ、毎回ため息が出ちゃいます😩
+
+・シロッコファンを汚さない設計だから手入れが楽✨
+・ガラス繊維で通気性と除去率のバランスが良い
+・専用枠2枚とフィルター4枚のスターターセット💡
+
+レビュー1694件・平均4.61点で選ばれてるのも納得。チェックしてみてね🌟
+
+#換気扇フィルター #レンジフードフィルター #キッチン雑貨 #大掃除 #新居 #引っ越し #シロッコファン #ガラス繊維フィルター #換気扇カバー #時短家事">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/starfilter/sfset2/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="anker:10001977">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a3/a3968_normal.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">Anker Soundcore Sport X20（Bluetooth 5.3）【完全ワイヤレスイヤホン/耳掛け/フック型/アクティブノイズキャンセリング/外音取り込み/音声通話 / IP68防塵防水規格 / 完全防塵・防水/最大48時間音楽再生/PSE技術基準】</p>
+        <p class="meta"><span class="price">9,990円</span> ・ ★4.56 (278件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ アンカー・ダイレクト楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">スポーツ用のイヤホンって、すぐ外れそうで不安ですよね。
+
+でもこれは伸縮可能なイヤーフックで耳にぴったり調整できるから、激しい運動中も安心なんです😊 IP68の完全防塵防水だから雨や汗も気にしない。
+
+ノイズキャンセリングも外音取り込みも両対応で、ジムでもランニングでも使える◎ 最大48時間再生できるから、充電の手間も少なくて済みますよ。
+
+気になったらチェックしてみてね💪
+
+#ワイヤレスイヤホン #防水イヤホン #スポーツイヤホン #Bluetooth5.3 #ノイズキャンセリング #アクティブノイズキャンセリング #ジム #ランニング</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=anker:10001977" target="_blank" rel="noopener" data-pitch="スポーツ用のイヤホンって、すぐ外れそうで不安ですよね。
+
+でもこれは伸縮可能なイヤーフックで耳にぴったり調整できるから、激しい運動中も安心なんです😊 IP68の完全防塵防水だから雨や汗も気にしない。
+
+ノイズキャンセリングも外音取り込みも両対応で、ジムでもランニングでも使える◎ 最大48時間再生できるから、充電の手間も少なくて済みますよ。
+
+気になったらチェックしてみてね💪
+
+#ワイヤレスイヤホン #防水イヤホン #スポーツイヤホン #Bluetooth5.3 #ノイズキャンセリング #アクティブノイズキャンセリング #ジム #ランニング">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="スポーツ用のイヤホンって、すぐ外れそうで不安ですよね。
+
+でもこれは伸縮可能なイヤーフックで耳にぴったり調整できるから、激しい運動中も安心なんです😊 IP68の完全防塵防水だから雨や汗も気にしない。
+
+ノイズキャンセリングも外音取り込みも両対応で、ジムでもランニングでも使える◎ 最大48時間再生できるから、充電の手間も少なくて済みますよ。
+
+気になったらチェックしてみてね💪
+
+#ワイヤレスイヤホン #防水イヤホン #スポーツイヤホン #Bluetooth5.3 #ノイズキャンセリング #アクティブノイズキャンセリング #ジム #ランニング">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/anker/a3968/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2026-12-29";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
