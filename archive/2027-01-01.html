@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2027-01-01</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2027-01-01 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="f173860-hodatsushimizu:10000450">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/f173860-hodatsushimizu/cabinet/2026/imgrc0139121649.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【ふるさと納税】 楽天セレクション 総合1位 米 定期便 能登米 石川米 こしひかり 白米 無洗米 300g〜30kg 1回 3回 6回 12回 [中橋商事 石川県 宝達志水町 38601351] コシヒカリ お米 精米 令和8年産 ふるさと納税 5kg 10kg 5キロ ◎</p>
+        <p class="meta"><span class="price">6,000円</span> ・ ★4.83 (7344件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 石川県宝達志水町</p>
+      </div>
+    </div>
+    <div class="pitch">毎月自動で米が届く定期便、便利だと思いませんか？🍚
+
+買い足しに行く手間が省けるから、忙しい日常の中で地味に助かるんです。しかも7000件超のレビューで平均★4.8という信頼感。無洗米も選べるから、朝の準備もラクになっちゃいます✨
+
+#ふるさと納税 #お米 #コシヒカリ #石川県 #無洗米 #定期便 #毎日のご飯 #能登米 #時短家事 #高評価</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=f173860-hodatsushimizu:10000450" target="_blank" rel="noopener" data-pitch="毎月自動で米が届く定期便、便利だと思いませんか？🍚
+
+買い足しに行く手間が省けるから、忙しい日常の中で地味に助かるんです。しかも7000件超のレビューで平均★4.8という信頼感。無洗米も選べるから、朝の準備もラクになっちゃいます✨
+
+#ふるさと納税 #お米 #コシヒカリ #石川県 #無洗米 #定期便 #毎日のご飯 #能登米 #時短家事 #高評価">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="毎月自動で米が届く定期便、便利だと思いませんか？🍚
+
+買い足しに行く手間が省けるから、忙しい日常の中で地味に助かるんです。しかも7000件超のレビューで平均★4.8という信頼感。無洗米も選べるから、朝の準備もラクになっちゃいます✨
+
+#ふるさと納税 #お米 #コシヒカリ #石川県 #無洗米 #定期便 #毎日のご飯 #能登米 #時短家事 #高評価">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/f173860-hodatsushimizu/38600101/?rafcid=wsc_i_is_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="buono-buono:10001877">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/buono-buono/cabinet/samune/2027huku_thum4-6.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼10万ポイントが抽選で当たる！／ 北海道グルメ福袋2027.お手軽コース 福袋 2027.豪華景品 お楽しみ お正月 食品 選べる3コース 訳あり 食品福袋 グルメ福袋 お菓子 おつまみ 珍味 海鮮 蟹 惣菜 スイーツ 詰め合わせ お取り寄せ 雑穀米 冷凍 食品 新春 懸賞福袋 ぼーの【M】</p>
+        <p class="meta"><span class="price">2,027円</span> ・ ★4.38 (21065件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 北海道産直グルメ　ぼーの</p>
+      </div>
+    </div>
+    <div class="pitch">北海道グルメを、お手軽な価格でいろいろ試せるんです✨
+
+・蟹や海鮮、珍味まで
+詰め合わせで堪能できる🦀
+
+・選べる3コースから
+好みに合わせて選べる💕
+
+・訳あり食品だから
+気軽にチャレンジしやすい😊
+
+21,000件超のレビューで、みんなの評判も確認できますよ。
+
+#北海道グルメ #福袋 #食品福袋 #グルメ福袋 #蟹 #海鮮 #お取り寄せ #お菓子 #訳あり #新春</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=buono-buono:10001877" target="_blank" rel="noopener" data-pitch="北海道グルメを、お手軽な価格でいろいろ試せるんです✨
+
+・蟹や海鮮、珍味まで
+詰め合わせで堪能できる🦀
+
+・選べる3コースから
+好みに合わせて選べる💕
+
+・訳あり食品だから
+気軽にチャレンジしやすい😊
+
+21,000件超のレビューで、みんなの評判も確認できますよ。
+
+#北海道グルメ #福袋 #食品福袋 #グルメ福袋 #蟹 #海鮮 #お取り寄せ #お菓子 #訳あり #新春">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="北海道グルメを、お手軽な価格でいろいろ試せるんです✨
+
+・蟹や海鮮、珍味まで
+詰め合わせで堪能できる🦀
+
+・選べる3コースから
+好みに合わせて選べる💕
+
+・訳あり食品だから
+気軽にチャレンジしやすい😊
+
+21,000件超のレビューで、みんなの評判も確認できますよ。
+
+#北海道グルメ #福袋 #食品福袋 #グルメ福袋 #蟹 #海鮮 #お取り寄せ #お菓子 #訳あり #新春">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/buono-buono/buono-huku/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="matsuya:10000460">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/matsuya/cabinet/ef/13943330/2709_thm-fuku.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【驚愕の1食246円！単品合計価格16,110円→6,390円！】 渾身の懸賞付き新春グルメ福袋14種26食 福袋 2027 新春福袋 セット 松屋 公式 非常食冷凍 食品 食べ物 2027年 新春</p>
+        <p class="meta"><span class="price">6,390円</span> ・ ★4.65 (1247件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 松屋フーズ</p>
+      </div>
+    </div>
+    <div class="pitch">冷凍庫がいっぱいになってもいい、くらいの量ほしくないですか？✨
+
+松屋の新春福袋なら14種類26食が入ってるんです。
+牛丼、カレー、丼もの、揚げ物、鍋まで、バリエーション豊かなラインアップ😊
+
+時短ご飯から非常食まで、いろんな場面で活躍しますよ。
+
+気になったらチェックしてみてね💕
+
+#松屋 #福袋 #冷凍食品 #時短ご飯 #お取り寄せグルメ #新春福袋 #セール #送料無料</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=matsuya:10000460" target="_blank" rel="noopener" data-pitch="冷凍庫がいっぱいになってもいい、くらいの量ほしくないですか？✨
+
+松屋の新春福袋なら14種類26食が入ってるんです。
+牛丼、カレー、丼もの、揚げ物、鍋まで、バリエーション豊かなラインアップ😊
+
+時短ご飯から非常食まで、いろんな場面で活躍しますよ。
+
+気になったらチェックしてみてね💕
+
+#松屋 #福袋 #冷凍食品 #時短ご飯 #お取り寄せグルメ #新春福袋 #セール #送料無料">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="冷凍庫がいっぱいになってもいい、くらいの量ほしくないですか？✨
+
+松屋の新春福袋なら14種類26食が入ってるんです。
+牛丼、カレー、丼もの、揚げ物、鍋まで、バリエーション豊かなラインアップ😊
+
+時短ご飯から非常食まで、いろんな場面で活躍しますよ。
+
+気になったらチェックしてみてね💕
+
+#松屋 #福袋 #冷凍食品 #時短ご飯 #お取り寄せグルメ #新春福袋 #セール #送料無料">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/matsuya/fuku-k/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="zenbofficial:10000184">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/zenbofficial/cabinet/thumb/30offcp/ndlrk193_261215.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【ZENB 福袋 2027★30%OFF】【新商品入り★ZENB 福袋】16,163円相当がたっぷり！ZENB ゼンブ メガ盛り 福袋 楽天限定 送料無料｜食品 糖質オフ 糖質制限 糖質コントロール グルテンフリー 小麦粉不使用 タンパク質 詰め合わせ セット ダイエット 中の栄養補給に 食物繊維</p>
+        <p class="meta"><span class="price">14,000円</span> ・ ★4.63 (214件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 【公式】ZENB 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">グルテンフリーの栄養がある食事を、毎日用意するのって大変ですよね 😩
+新商品も入ったZENBの福袋なら、パスタもヌードルもチップスも、一度にいろいろ試せちゃいます ✨💕
+お得に楽しみたいならチェックしてみてね 🎁
+
+#グルテンフリー #糖質制限 #福袋 #栄養補給 #詰め合わせ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=zenbofficial:10000184" target="_blank" rel="noopener" data-pitch="グルテンフリーの栄養がある食事を、毎日用意するのって大変ですよね 😩
+新商品も入ったZENBの福袋なら、パスタもヌードルもチップスも、一度にいろいろ試せちゃいます ✨💕
+お得に楽しみたいならチェックしてみてね 🎁
+
+#グルテンフリー #糖質制限 #福袋 #栄養補給 #詰め合わせ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="グルテンフリーの栄養がある食事を、毎日用意するのって大変ですよね 😩
+新商品も入ったZENBの福袋なら、パスタもヌードルもチップスも、一度にいろいろ試せちゃいます ✨💕
+お得に楽しみたいならチェックしてみてね 🎁
+
+#グルテンフリー #糖質制限 #福袋 #栄養補給 #詰め合わせ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/zenbofficial/ndlrk193-l032mx0s/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="smilezakka:10001833">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/smilezakka/cabinet/event/2026/14333005/nl26_kiwami_tnv.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【2027年福袋】燕三条「極み」セット 燕三条製包丁 アーネスト 日本製 送料無料 選べる福袋 [定価31,680円→14,499円] 一生モノの道具 プロ仕様 キッチンツール 豪華 料理 セット 新生活2026 食洗機対応 お買い得セット</p>
+        <p class="meta"><span class="price">13,499円</span> ・ ★4.66 (139件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ アーネスト公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">福袋だと本当に使いやすいのか不安ですよね。
+
+でもこれは燕三条の職人が作った包丁と、毎日の料理で活躍する鍋・ボウル・ザル・トング 🍳 など、選べるセット内容なんです。139件のレビューで平均4.66点なのは、実際に使ってみて満足してる人が多いから ✨ 日本製だからこそ、長く愛用できる道具がそろってます 💕
+
+迷ったらチェックしてみてください。
+
+#福袋 #燕三条 #包丁 #日本製 #キッチンツール #新生活 #料理 #セット</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=smilezakka:10001833" target="_blank" rel="noopener" data-pitch="福袋だと本当に使いやすいのか不安ですよね。
+
+でもこれは燕三条の職人が作った包丁と、毎日の料理で活躍する鍋・ボウル・ザル・トング 🍳 など、選べるセット内容なんです。139件のレビューで平均4.66点なのは、実際に使ってみて満足してる人が多いから ✨ 日本製だからこそ、長く愛用できる道具がそろってます 💕
+
+迷ったらチェックしてみてください。
+
+#福袋 #燕三条 #包丁 #日本製 #キッチンツール #新生活 #料理 #セット">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="福袋だと本当に使いやすいのか不安ですよね。
+
+でもこれは燕三条の職人が作った包丁と、毎日の料理で活躍する鍋・ボウル・ザル・トング 🍳 など、選べるセット内容なんです。139件のレビューで平均4.66点なのは、実際に使ってみて満足してる人が多いから ✨ 日本製だからこそ、長く愛用できる道具がそろってます 💕
+
+迷ったらチェックしてみてください。
+
+#福袋 #燕三条 #包丁 #日本製 #キッチンツール #新生活 #料理 #セット">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/smilezakka/10008-24/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="keegoblind:10000166">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/keegoblind/cabinet/10456964/11188961/imgrc0108315001.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼楽天1位★22%OFFクーポン／＼SNSで話題！リピート続出！／レビューで3大特典★KEEGO つっぱり ロールスクリーン ロールカーテン 突っ張り式 コードレス 穴あけ不要 賃貸OK 簡単設置 オーダー サイズ 防炎 遮光 採光 無地 UVカット 防水 断熱遮熱 幅50~200cm丈~240cm</p>
+        <p class="meta"><span class="price">5,300円</span> ・ ★4.59 (877件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ KeeGo</p>
+      </div>
+    </div>
+    <div class="pitch">穴あけ不要で、つっぱり式だから賃貸でも大丈夫。
+
+1mm単位でオーダーできるから、
+窓のサイズがぴったり合う 🎯
+
+遮光タイプで光を遮って、
+採光タイプで光を取り入れて、
+防炎・防水・断熱まで ✨
+
+お部屋に合わせて選べるんです 💕
+
+気になったらチェックしてみてね。
+
+#ロールスクリーン #ロールカーテン #つっぱり式 #賃貸OK #穴あけ不要 #窓周り #簡単設置 #オーダーサイズ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=keegoblind:10000166" target="_blank" rel="noopener" data-pitch="穴あけ不要で、つっぱり式だから賃貸でも大丈夫。
+
+1mm単位でオーダーできるから、
+窓のサイズがぴったり合う 🎯
+
+遮光タイプで光を遮って、
+採光タイプで光を取り入れて、
+防炎・防水・断熱まで ✨
+
+お部屋に合わせて選べるんです 💕
+
+気になったらチェックしてみてね。
+
+#ロールスクリーン #ロールカーテン #つっぱり式 #賃貸OK #穴あけ不要 #窓周り #簡単設置 #オーダーサイズ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="穴あけ不要で、つっぱり式だから賃貸でも大丈夫。
+
+1mm単位でオーダーできるから、
+窓のサイズがぴったり合う 🎯
+
+遮光タイプで光を遮って、
+採光タイプで光を取り入れて、
+防炎・防水・断熱まで ✨
+
+お部屋に合わせて選べるんです 💕
+
+気になったらチェックしてみてね。
+
+#ロールスクリーン #ロールカーテン #つっぱり式 #賃貸OK #穴あけ不要 #窓周り #簡単設置 #オーダーサイズ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/keegoblind/kgrt-hd-mwjl-hj-j/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="dripcoffee:10000513">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/13304903/ev/4571621611952.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">コーヒー 福袋 2027 コーヒー豆 ドリップ DCFドリームチーム 豪華すぎる6種セット 違いを楽しむ 6種 飲み比べ アソートセット 3kg (500g×6種) コーヒー コーヒー粉 送料無料 ドリップコーヒーファクトリー</p>
+        <p class="meta"><span class="price">6,999円</span> ・ ★4.7 (20件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ DRIP COFFEE FACTORY</p>
+      </div>
+    </div>
+    <div class="pitch">6種類のコーヒーを飲み比べできる福袋です✨
+
+レビュー20件で平均4.7点と選ばれているのは、人気No.1のリッチブレンドをはじめ、ゴールドやイタリアンなど、プレミアムシリーズ全種が1セットに詰まっているから。合計3kg、送料無料でこの価格ならお得感も◎
+
+違う味わいを毎日楽しみたい方にぴったりです☕💕
+
+#コーヒー豆 #ドリップコーヒー #飲み比べ #コーヒー福袋 #自家焙煎 #3kg #送料無料 #コーヒー好きさんと繋がりたい #アソートセット #贈り物</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=dripcoffee:10000513" target="_blank" rel="noopener" data-pitch="6種類のコーヒーを飲み比べできる福袋です✨
+
+レビュー20件で平均4.7点と選ばれているのは、人気No.1のリッチブレンドをはじめ、ゴールドやイタリアンなど、プレミアムシリーズ全種が1セットに詰まっているから。合計3kg、送料無料でこの価格ならお得感も◎
+
+違う味わいを毎日楽しみたい方にぴったりです☕💕
+
+#コーヒー豆 #ドリップコーヒー #飲み比べ #コーヒー福袋 #自家焙煎 #3kg #送料無料 #コーヒー好きさんと繋がりたい #アソートセット #贈り物">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="6種類のコーヒーを飲み比べできる福袋です✨
+
+レビュー20件で平均4.7点と選ばれているのは、人気No.1のリッチブレンドをはじめ、ゴールドやイタリアンなど、プレミアムシリーズ全種が1セットに詰まっているから。合計3kg、送料無料でこの価格ならお得感も◎
+
+違う味わいを毎日楽しみたい方にぴったりです☕💕
+
+#コーヒー豆 #ドリップコーヒー #飲み比べ #コーヒー福袋 #自家焙煎 #3kg #送料無料 #コーヒー好きさんと繋がりたい #アソートセット #贈り物">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/dripcoffee/2024huku-5888/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="legendonlineshop:10000034">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/legendonlineshop/cabinet/biiino/item/main-image/20240822113644_1.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【正規品】スーパーストーンバリア 包丁 180mm ナイフ アウトドア 日本製 料理　肉 ギフト　 刺身 切れる 切れ味 トマト アボカド PFOA不使用 上沼・高田のクギズケ！ 月曜から夜更かし レジェンド松下 LDK あさイチ 疲れない包丁 しゃべくり 007 目黒連 めめ 浜辺美波</p>
+        <p class="meta"><span class="price">9,900円</span> ・ ★4.38 (69件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ レジェンドオンラインショップ</p>
+      </div>
+    </div>
+    <div class="pitch">テレビで何度も紹介される、岐阜の職人が作った包丁です✨
+
+・食材がつきにくい
+ストーンバリア加工で
+ストレスフリー 🎯
+
+・トマトやアボカドも
+スルスル切れる
+切れ味の良さ 💫
+
+・日本製だから
+品質も信頼できる
+ギフトにも◎
+
+毎日の料理がもっと楽しくなりそう。ぜひチェックしてみてね💕
+
+#包丁 #キッチン用品 #日本製 #切れ味 #ギフト #プレゼント #岐阜 #料理 #時短家事 #新築祝い</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=legendonlineshop:10000034" target="_blank" rel="noopener" data-pitch="テレビで何度も紹介される、岐阜の職人が作った包丁です✨
+
+・食材がつきにくい
+ストーンバリア加工で
+ストレスフリー 🎯
+
+・トマトやアボカドも
+スルスル切れる
+切れ味の良さ 💫
+
+・日本製だから
+品質も信頼できる
+ギフトにも◎
+
+毎日の料理がもっと楽しくなりそう。ぜひチェックしてみてね💕
+
+#包丁 #キッチン用品 #日本製 #切れ味 #ギフト #プレゼント #岐阜 #料理 #時短家事 #新築祝い">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="テレビで何度も紹介される、岐阜の職人が作った包丁です✨
+
+・食材がつきにくい
+ストーンバリア加工で
+ストレスフリー 🎯
+
+・トマトやアボカドも
+スルスル切れる
+切れ味の良さ 💫
+
+・日本製だから
+品質も信頼できる
+ギフトにも◎
+
+毎日の料理がもっと楽しくなりそう。ぜひチェックしてみてね💕
+
+#包丁 #キッチン用品 #日本製 #切れ味 #ギフト #プレゼント #岐阜 #料理 #時短家事 #新築祝い">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/legendonlineshop/10000181/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="starfilter:10000064">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015738.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【楽天総合1位】 スターフィルター 換気扇フィルター レンジフードフィルター レンジフィルターカバー 18枚(6枚×3袋)[SF02中サイズ] シロッコファン 不燃性ガラス 繊維タイプ 新居 新築 節約 便利グッズ 新生活 引っ越し 大掃除</p>
+        <p class="meta"><span class="price">9,180円</span> ・ ★4.66 (715件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ スターフィルター公式 楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">換気扇の内部の汚れ、気になりませんか？
+
+このフィルターなら、ファンが汚れるのを防いでくれるんです✨
+ガラス繊維タイプで通気性も良く、高い除去率を実現。
+ワンタッチで着脱できるから、交換も簡単なんですよ😊
+
+気になったらチェックしてみてね。
+
+#換気扇フィルター #レンジフードフィルター #シロッコファン #キッチン用品 #時短家事 #新生活 #引越し #大掃除</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=starfilter:10000064" target="_blank" rel="noopener" data-pitch="換気扇の内部の汚れ、気になりませんか？
+
+このフィルターなら、ファンが汚れるのを防いでくれるんです✨
+ガラス繊維タイプで通気性も良く、高い除去率を実現。
+ワンタッチで着脱できるから、交換も簡単なんですよ😊
+
+気になったらチェックしてみてね。
+
+#換気扇フィルター #レンジフードフィルター #シロッコファン #キッチン用品 #時短家事 #新生活 #引越し #大掃除">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="換気扇の内部の汚れ、気になりませんか？
+
+このフィルターなら、ファンが汚れるのを防いでくれるんです✨
+ガラス繊維タイプで通気性も良く、高い除去率を実現。
+ワンタッチで着脱できるから、交換も簡単なんですよ😊
+
+気になったらチェックしてみてね。
+
+#換気扇フィルター #レンジフードフィルター #シロッコファン #キッチン用品 #時短家事 #新生活 #引越し #大掃除">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/starfilter/sf02-18/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="rakutensokuhaimart:10025917">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/521/4901301451521.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">アタックZERO パーフェクトスティック 部屋干し 55本 【アタックZERO】 洗濯洗剤</p>
+        <p class="meta"><span class="price">1,366円</span> ・ ★4.58 (50件)</p>
+        <p class="meta">日用品・キッチン雑貨 ・ 楽天24エクスプレス</p>
+      </div>
+    </div>
+    <div class="pitch">つまんで取り出して、そのまま入れるだけ🧺✨
+
+部屋干し臭・汗臭・エリソデ・皮脂・食べこぼしの5大悩みにまるごと対応 💪
+
+気になったらチェックしてみてね。
+
+#洗濯洗剤 #部屋干し #アタックZERO #洗濯用品 #時短家事</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=rakutensokuhaimart:10025917" target="_blank" rel="noopener" data-pitch="つまんで取り出して、そのまま入れるだけ🧺✨
+
+部屋干し臭・汗臭・エリソデ・皮脂・食べこぼしの5大悩みにまるごと対応 💪
+
+気になったらチェックしてみてね。
+
+#洗濯洗剤 #部屋干し #アタックZERO #洗濯用品 #時短家事">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="つまんで取り出して、そのまま入れるだけ🧺✨
+
+部屋干し臭・汗臭・エリソデ・皮脂・食べこぼしの5大悩みにまるごと対応 💪
+
+気になったらチェックしてみてね。
+
+#洗濯洗剤 #部屋干し #アタックZERO #洗濯用品 #時短家事">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/rakutensokuhaimart/4901301451521/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2027-01-01";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
