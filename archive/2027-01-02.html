@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ROOM投稿候補 2027-01-02</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --border: #e2e1dc;
+    --text: #22211e;
+    --muted: #6b6862;
+    --accent: #bf0000;
+    --accent-text: #ffffff;
+    --ok: #2f7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614;
+      --surface: #211f1c;
+      --border: #35322d;
+      --text: #ece9e3;
+      --muted: #a09b92;
+      --accent: #ff5a5a;
+      --accent-text: #171614;
+      --ok: #6fcf97;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614;
+    --surface: #211f1c;
+    --border: #35322d;
+    --text: #ece9e3;
+    --muted: #a09b92;
+    --accent: #ff5a5a;
+    --accent-text: #171614;
+    --ok: #6fcf97;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI",
+      "Noto Sans JP", sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header { padding: 28px 0 16px; }
+  h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); font-size: .85rem; margin: 0; }
+  .progress { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 0 0 16px;
+  }
+  .card.done { opacity: .5; }
+  .head { display: flex; gap: 12px; align-items: flex-start; }
+  .thumb {
+    width: 84px; height: 84px; flex: 0 0 84px;
+    object-fit: contain; background: #fff; border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .name { font-size: .95rem; font-weight: 600; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: .8rem; margin: 0; }
+  .price { color: var(--accent); font-weight: 700; }
+  .mark {
+    display: inline-block; margin: 0 0 4px;
+    font-size: .75rem; font-weight: 700; line-height: 1;
+    padding: 5px 9px; border-radius: 999px;
+    border: 1px solid var(--accent); color: var(--accent);
+  }
+  .pitch {
+    white-space: pre-wrap;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px 0 12px;
+    font-size: .92rem;
+  }
+  .pitch.missing { color: var(--muted); font-style: italic; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .88rem; cursor: pointer;
+    border-radius: 999px; padding: 9px 16px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); text-decoration: none;
+    display: inline-block;
+  }
+  .primary {
+    background: var(--accent); color: var(--accent-text); border-color: transparent;
+    flex: 1 1 100%; text-align: center; font-weight: 600;
+  }
+  .copied { background: var(--ok); color: var(--accent-text); border-color: transparent; }
+  .done-row { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+  .done-row label { cursor: pointer; user-select: none; }
+  footer { color: var(--muted); font-size: .8rem; padding-top: 12px; }
+  footer a { color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>今日の楽天ROOM投稿候補</h1>
+    <p class="sub">2027-01-02 ・ 10件</p>
+    <p class="progress" id="progress"></p>
+  </header>
+  <article class="card" data-key="kobe-beauty-labo:10002775">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/collatein_img/clt001/01_261221.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">▼ プロテイン 女性 コラテイン collatein コラーゲンプロテイン 女性用 おすすめ コラーゲンペプチド マルチプロテイン ダイエット 置き換え 飲みやすい 美味しい ヨガ ピラティス 鉄 ビタミンC タンパク質10.5g ランキング おすすめ</p>
+        <p class="meta"><span class="price">3,218円</span> ・ ★4.57 (1321件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ アンド ハビット</p>
+      </div>
+    </div>
+    <div class="pitch">コラーゲンで、普通のプロテインとは違うボディメイクができるんです✨
+
+・タンパク質10.5gがコラーゲンペプチドで補える
+・レモネード、ピーチティーなど6つの飲みやすい味 🍑
+・鉄とビタミンCも一緒に摂取できる 💪
+
+1300件超のレビューで支持されてる実績も心強い。気になったらチェックしてみてね 💕
+
+#プロテイン #女性向け #コラーゲン #置き換えダイエット #ボディメイク #栄養機能食品 #タンパク質 #マルチプロテイン #ヨガ #ピラティス</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kobe-beauty-labo:10002775" target="_blank" rel="noopener" data-pitch="コラーゲンで、普通のプロテインとは違うボディメイクができるんです✨
+
+・タンパク質10.5gがコラーゲンペプチドで補える
+・レモネード、ピーチティーなど6つの飲みやすい味 🍑
+・鉄とビタミンCも一緒に摂取できる 💪
+
+1300件超のレビューで支持されてる実績も心強い。気になったらチェックしてみてね 💕
+
+#プロテイン #女性向け #コラーゲン #置き換えダイエット #ボディメイク #栄養機能食品 #タンパク質 #マルチプロテイン #ヨガ #ピラティス">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="コラーゲンで、普通のプロテインとは違うボディメイクができるんです✨
+
+・タンパク質10.5gがコラーゲンペプチドで補える
+・レモネード、ピーチティーなど6つの飲みやすい味 🍑
+・鉄とビタミンCも一緒に摂取できる 💪
+
+1300件超のレビューで支持されてる実績も心強い。気になったらチェックしてみてね 💕
+
+#プロテイン #女性向け #コラーゲン #置き換えダイエット #ボディメイク #栄養機能食品 #タンパク質 #マルチプロテイン #ヨガ #ピラティス">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kobe-beauty-labo/clt001/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="bbq-wonderland:10000721">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/bbq-wonderland/cabinet/10696205/11073743/imgrc0124060415.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【新春クーポン10％OFF！】 牛タン 訳あり 厚切り 1kg 選べる 300g 〜 2kg バーベキュー 肉 食材 スライス タン 焼肉 冷凍 牛 塩味 BBQ 牛たん お肉 ギフト 肉厚 小分け 切れ目入り 1パック500g お取り寄せ 極厚 プレゼント</p>
+        <p class="meta"><span class="price">3,290円</span> ・ ★4.45 (3430件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 肉卸直営ワンダーランド</p>
+      </div>
+    </div>
+    <div class="pitch">新春クーポン10％OFFで、厚切り牛タン1kgが手に入ります。
+
+厚さ10mmの贅沢カットで、焼肉店の牛タンよりもはるかに肉厚🥩表面の切れ目のおかげで、火の通りも均一で食べやすいんです。タン中・タン元など柔らかい部位を厳選しているから、噛むほどに肉汁が溢れ出す✨
+
+冷凍真空パックだから、食べたい時にサッと解凍するだけ。300g～2kgで選べるので、人数に合わせて楽しめます。
+
+チェックしてみてね。
+
+#牛タン #焼肉 #お肉 #厚切り #BBQ #バーベキュー #お取り寄せグルメ #冷凍食品 #訳あり #焼き肉</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=bbq-wonderland:10000721" target="_blank" rel="noopener" data-pitch="新春クーポン10％OFFで、厚切り牛タン1kgが手に入ります。
+
+厚さ10mmの贅沢カットで、焼肉店の牛タンよりもはるかに肉厚🥩表面の切れ目のおかげで、火の通りも均一で食べやすいんです。タン中・タン元など柔らかい部位を厳選しているから、噛むほどに肉汁が溢れ出す✨
+
+冷凍真空パックだから、食べたい時にサッと解凍するだけ。300g～2kgで選べるので、人数に合わせて楽しめます。
+
+チェックしてみてね。
+
+#牛タン #焼肉 #お肉 #厚切り #BBQ #バーベキュー #お取り寄せグルメ #冷凍食品 #訳あり #焼き肉">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="新春クーポン10％OFFで、厚切り牛タン1kgが手に入ります。
+
+厚さ10mmの贅沢カットで、焼肉店の牛タンよりもはるかに肉厚🥩表面の切れ目のおかげで、火の通りも均一で食べやすいんです。タン中・タン元など柔らかい部位を厳選しているから、噛むほどに肉汁が溢れ出す✨
+
+冷凍真空パックだから、食べたい時にサッと解凍するだけ。300g～2kgで選べるので、人数に合わせて楽しめます。
+
+チェックしてみてね。
+
+#牛タン #焼肉 #お肉 #厚切り #BBQ #バーベキュー #お取り寄せグルメ #冷凍食品 #訳あり #焼き肉">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/bbq-wonderland/atsutan-2p/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="fukumaru:10000916">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/fukumaru/cabinet/10769237/13749085/imgrc0193539077.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【年末予約受付中】 3個で実質1個無料！ ギフト お刺身OK 生ずわいがに ハーフポーション 700g 蟹 カニ かにしゃぶ むき身 海鮮 鍋 お歳暮 年末年始</p>
+        <p class="meta"><span class="price">4,980円</span> ・ ★4.31 (1091件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ かに海鮮 鮮度の鬼 神戸CRAB</p>
+      </div>
+    </div>
+    <div class="pitch">かにしゃぶや鍋に使いたいけど、殻を剥くのが大変そう…と躊躇してませんか？🦀
+
+このずわいがには既にむき身だから、解凍してそのままお鍋に入れるだけ。お刺身としても食べられる上質さなのに、手間いらずなんです✨
+
+3個買うと1個分が実質無料になるプロモーション中。レビュー1091件・平均4.31点の評判の良さも心強い。年末年始の集まりやお歳暮にもぴったりですよ。
+
+冷凍で約3ヶ月もつので、好きなタイミングで使える気軽さも◎
+
+気になったらチェックしてみてね。
+
+#ずわいがに #かにしゃぶ #鍋 #お歳暮 #年末年始 #海鮮鍋 #むき身 #ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=fukumaru:10000916" target="_blank" rel="noopener" data-pitch="かにしゃぶや鍋に使いたいけど、殻を剥くのが大変そう…と躊躇してませんか？🦀
+
+このずわいがには既にむき身だから、解凍してそのままお鍋に入れるだけ。お刺身としても食べられる上質さなのに、手間いらずなんです✨
+
+3個買うと1個分が実質無料になるプロモーション中。レビュー1091件・平均4.31点の評判の良さも心強い。年末年始の集まりやお歳暮にもぴったりですよ。
+
+冷凍で約3ヶ月もつので、好きなタイミングで使える気軽さも◎
+
+気になったらチェックしてみてね。
+
+#ずわいがに #かにしゃぶ #鍋 #お歳暮 #年末年始 #海鮮鍋 #むき身 #ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="かにしゃぶや鍋に使いたいけど、殻を剥くのが大変そう…と躊躇してませんか？🦀
+
+このずわいがには既にむき身だから、解凍してそのままお鍋に入れるだけ。お刺身としても食べられる上質さなのに、手間いらずなんです✨
+
+3個買うと1個分が実質無料になるプロモーション中。レビュー1091件・平均4.31点の評判の良さも心強い。年末年始の集まりやお歳暮にもぴったりですよ。
+
+冷凍で約3ヶ月もつので、好きなタイミングで使える気軽さも◎
+
+気になったらチェックしてみてね。
+
+#ずわいがに #かにしゃぶ #鍋 #お歳暮 #年末年始 #海鮮鍋 #むき身 #ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/fukumaru/100191500/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="tastytablefood:10000162">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/tastytablefood/cabinet/item_info/pastasauce/special-thumbnail/imgrc0115394191.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">12/31まで【63％OFFで10,896円割引＋新商品プレゼント中！】 レストラン パスタソース 12種類から選べる パスタ ソース セット (16個 麺なし) 福袋 レ/PastaSauce 手作り 送料無料 冷凍 グルメ 食品 お取り寄せ ギフト プレゼント スパゲッティ お年賀</p>
+        <p class="meta"><span class="price">6,384円</span> ・ ★4.53 (257件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ TastyTable FOOD</p>
+      </div>
+    </div>
+    <div class="pitch">パスタソースって、選ぶのに悩みませんか？
+
+12種類から好きな組み合わせで選べるから、飽きずに食べ比べられるんです💕
+冷凍で日持ちするから、食べたい時に手軽に。
+
+レストランの味を自宅で。
+気になったらチェックしてみてね✨
+
+#パスタソース #冷凍食品 #グルメ #時短 #食べ比べ #お取り寄せ #福袋 #ギフト</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=tastytablefood:10000162" target="_blank" rel="noopener" data-pitch="パスタソースって、選ぶのに悩みませんか？
+
+12種類から好きな組み合わせで選べるから、飽きずに食べ比べられるんです💕
+冷凍で日持ちするから、食べたい時に手軽に。
+
+レストランの味を自宅で。
+気になったらチェックしてみてね✨
+
+#パスタソース #冷凍食品 #グルメ #時短 #食べ比べ #お取り寄せ #福袋 #ギフト">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="パスタソースって、選ぶのに悩みませんか？
+
+12種類から好きな組み合わせで選べるから、飽きずに食べ比べられるんです💕
+冷凍で日持ちするから、食べたい時に手軽に。
+
+レストランの味を自宅で。
+気になったらチェックしてみてね✨
+
+#パスタソース #冷凍食品 #グルメ #時短 #食べ比べ #お取り寄せ #福袋 #ギフト">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/tastytablefood/choice-set-16_a/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="f262048-uji:10001120">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/f262048-uji/cabinet/12004018/imgrc0112147944.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【ふるさと納税】《中村藤吉本店》＜セットを選べる＞濃厚で豊かな味わいのアイスクリーム詰合せ(計8〜12個) 宇治茶 宇治抹茶 抹茶 ほうじ茶 アイス アイスクリーム スイーツ デザート 食べ比べ セット 人気 ランキング お菓子 冷凍 高級 老舗【uj-AZ001】【中村藤吉本店】</p>
+        <p class="meta"><span class="price">17,000円</span> ・ ★4.76 (25件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 京都府宇治市</p>
+      </div>
+    </div>
+    <div class="pitch">宇治の老舗の、濃厚なアイスクリーム🍵
+
+抹茶の深い香り。
+ほうじ茶の香ばしさ。
+
+どちらか選ぶか、
+両方味わうか。
+
+個数も8個か12個か、
+セットの内容を自分好みに組み立てられるんです✨
+
+冷凍で届くから、
+手間なく楽しめる。
+
+贈り物にもちょうどいいサイズ感ですよ。
+
+気になったらチェックしてみてね。
+
+#ふるさと納税 #宇治茶 #抹茶 #ほうじ茶 #アイスクリーム #詰合せ #スイーツ #食べ比べ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=f262048-uji:10001120" target="_blank" rel="noopener" data-pitch="宇治の老舗の、濃厚なアイスクリーム🍵
+
+抹茶の深い香り。
+ほうじ茶の香ばしさ。
+
+どちらか選ぶか、
+両方味わうか。
+
+個数も8個か12個か、
+セットの内容を自分好みに組み立てられるんです✨
+
+冷凍で届くから、
+手間なく楽しめる。
+
+贈り物にもちょうどいいサイズ感ですよ。
+
+気になったらチェックしてみてね。
+
+#ふるさと納税 #宇治茶 #抹茶 #ほうじ茶 #アイスクリーム #詰合せ #スイーツ #食べ比べ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="宇治の老舗の、濃厚なアイスクリーム🍵
+
+抹茶の深い香り。
+ほうじ茶の香ばしさ。
+
+どちらか選ぶか、
+両方味わうか。
+
+個数も8個か12個か、
+セットの内容を自分好みに組み立てられるんです✨
+
+冷凍で届くから、
+手間なく楽しめる。
+
+贈り物にもちょうどいいサイズ感ですよ。
+
+気になったらチェックしてみてね。
+
+#ふるさと納税 #宇治茶 #抹茶 #ほうじ茶 #アイスクリーム #詰合せ #スイーツ #食べ比べ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/f262048-uji/az24/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="shitamachibaum:10000271">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/shitamachibaum/cabinet/14091300/27kensyo_thm.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">Z 【抽選で豪華景品が抽選で当たる】 福袋 2027 食品 食べ物 新春 懸賞福袋 懸賞 在庫処分 送料無料 バームクーヘン スイーツ 訳あり お取り寄せ お菓子 詰め合わせ 内祝い 202612b 防災 非常食 備蓄 ローリングストック</p>
+        <p class="meta"><span class="price">2,980円</span> ・ ★4.5 (547件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 下町バームクーヘン　楽天市場店</p>
+      </div>
+    </div>
+    <div class="pitch">訳ありだからお手頃なのに、懸賞で豪華景品が当たる福袋なんです✨
+チョコがけのジャンボバームクーヘンか下町バームクーヘンが届きます🍰
+防災食・ローリングストックにも使えます💕
+
+#福袋 #バームクーヘン #訳あり #スイーツ詰め合わせ #防災食</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=shitamachibaum:10000271" target="_blank" rel="noopener" data-pitch="訳ありだからお手頃なのに、懸賞で豪華景品が当たる福袋なんです✨
+チョコがけのジャンボバームクーヘンか下町バームクーヘンが届きます🍰
+防災食・ローリングストックにも使えます💕
+
+#福袋 #バームクーヘン #訳あり #スイーツ詰め合わせ #防災食">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="訳ありだからお手頃なのに、懸賞で豪華景品が当たる福袋なんです✨
+チョコがけのジャンボバームクーヘンか下町バームクーヘンが届きます🍰
+防災食・ローリングストックにも使えます💕
+
+#福袋 #バームクーヘン #訳あり #スイーツ詰め合わせ #防災食">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/shitamachibaum/fukubukuro-3/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="matsuya:10000666">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/matsuya/cabinet/md/gacha-set/14337717/dream_gacha_3r_thm.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【赤字覚悟！5,999円！25食 13,690円以上保証！】 松屋 公式 新春 運命のグルメガチャ 福袋 2027 新春福袋 最大30,380円相当が当たる！ 牛めし 牛めしの具 牛肉 セット まつや 牛丼 食品 グルメ 冷凍 冷凍食品 送料無料 惣菜 非常食冷凍</p>
+        <p class="meta"><span class="price">5,999円</span> ・ ★4.08 (1185件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ 松屋フーズ</p>
+      </div>
+    </div>
+    <div class="pitch">ご飯の用意、毎日同じものになってませんか？
+
+・14種類の丼やカレーが楽しめる
+・レンジでチンするだけで完成 🍚
+・何が当たるかわからないドキドキ感 ✨
+
+1100件超のレビュー、平均4点の実績があります。いろいろ試したいときにぴったりですよ 😊
+
+#松屋 #福袋 #冷凍食品 #時短ごはん #牛丼 #カレー #グルメ #お弁当 #冷凍惣菜 #食品</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=matsuya:10000666" target="_blank" rel="noopener" data-pitch="ご飯の用意、毎日同じものになってませんか？
+
+・14種類の丼やカレーが楽しめる
+・レンジでチンするだけで完成 🍚
+・何が当たるかわからないドキドキ感 ✨
+
+1100件超のレビュー、平均4点の実績があります。いろいろ試したいときにぴったりですよ 😊
+
+#松屋 #福袋 #冷凍食品 #時短ごはん #牛丼 #カレー #グルメ #お弁当 #冷凍惣菜 #食品">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="ご飯の用意、毎日同じものになってませんか？
+
+・14種類の丼やカレーが楽しめる
+・レンジでチンするだけで完成 🍚
+・何が当たるかわからないドキドキ感 ✨
+
+1100件超のレビュー、平均4点の実績があります。いろいろ試したいときにぴったりですよ 😊
+
+#松屋 #福袋 #冷凍食品 #時短ごはん #牛丼 #カレー #グルメ #お弁当 #冷凍惣菜 #食品">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/matsuya/gacha-set/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="kushihama-iseebi:10000045">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/kushihama-iseebi/cabinet/11317068/12641583/imgrc0112877516.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">超特大！カニ ポーション かに ポーション 生ズワイガニ ずわい蟹 ズワイガニ ポーション 1kg 500g 特大 脚肉100% 肩肉なし 刺身用 棒肉 むき身 超極太10本 極太12〜15本 太脚20本 訳あり かにしゃぶ カニしゃぶ カニ鍋 蟹 お歳暮 ギフト お正月</p>
+        <p class="meta"><span class="price">5,390円</span> ・ ★4.6 (95件)</p>
+        <p class="meta">食品・飲料・ふるさと納税 ・ いせえび問屋</p>
+      </div>
+    </div>
+    <div class="pitch">殻むき不要だから、かにしゃぶも刺身も手軽に食べられるんです。
+
+生ズワイガニなのに脚肉100%だから、身をそのまま口に運べます。解凍は流水で2〜3分、半解凍の状態が食感のコツ。かにしゃぶ、焼きガニ、天ぷらなど、調理法も自由自在😊
+
+のし対応も充実してるので、お歳暮やお正月の贈答にも◎
+
+チェックしてみてね🦀
+
+#ズワイガニ #カニポーション #かにしゃぶ #刺身 #生食 #殻むき不要 #お歳暮 #お正月 #高級食材 #訳あり</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=kushihama-iseebi:10000045" target="_blank" rel="noopener" data-pitch="殻むき不要だから、かにしゃぶも刺身も手軽に食べられるんです。
+
+生ズワイガニなのに脚肉100%だから、身をそのまま口に運べます。解凍は流水で2〜3分、半解凍の状態が食感のコツ。かにしゃぶ、焼きガニ、天ぷらなど、調理法も自由自在😊
+
+のし対応も充実してるので、お歳暮やお正月の贈答にも◎
+
+チェックしてみてね🦀
+
+#ズワイガニ #カニポーション #かにしゃぶ #刺身 #生食 #殻むき不要 #お歳暮 #お正月 #高級食材 #訳あり">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="殻むき不要だから、かにしゃぶも刺身も手軽に食べられるんです。
+
+生ズワイガニなのに脚肉100%だから、身をそのまま口に運べます。解凍は流水で2〜3分、半解凍の状態が食感のコツ。かにしゃぶ、焼きガニ、天ぷらなど、調理法も自由自在😊
+
+のし対応も充実してるので、お歳暮やお正月の贈答にも◎
+
+チェックしてみてね🦀
+
+#ズワイガニ #カニポーション #かにしゃぶ #刺身 #生食 #殻むき不要 #お歳暮 #お正月 #高級食材 #訳あり">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/kushihama-iseebi/namazuwai1/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="keegoblind:10000163">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/keegoblind/cabinet/cz-mls-ry/cc01/imgrc0106578655.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">＼SNS＆ROOMで話題！／【新春特典★先着30%OFFクーポン+P5倍】 KeeGo ツイン ハニカムシェード つっぱり コードレス 遮光1級 突っ張り ハニカムスクリーン プリーツスクリーン 賃貸OK 1mmサイズオーダー 取付簡単 遮熱 撥水 和室 省エネ 西日対策 保温 防寒 冷気遮断 2年保証</p>
+        <p class="meta"><span class="price">8,500円</span> ・ ★4.6 (579件)</p>
+        <p class="meta">インテリア・寝具・収納 ・ KeeGo</p>
+      </div>
+    </div>
+    <div class="pitch">窓を塞ぐと部屋が暗くなるし、かといって西日は避けたい…そう思いませんか？ 😔
+
+このハニカムシェードなら、1級遮光なのに光を調整できるんです。✨ コードレスだから操作も簡単で、賃貸でも突っ張り設置できちゃう。🪟
+
+冬は冷気をブロック、夏は遮熱で冷房効率もUP。💨 先着30%OFFクーポン+ポイント5倍で、試す価値ありますよ。
+
+579件のレビュー・平均4.6点、2年保証付きです。
+
+チェックしてみてね。
+
+#ハニカムシェード #ブラインド #西日対策 #窓際インテリア #遮光 #コードレス #賃貸 #省エネ</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=keegoblind:10000163" target="_blank" rel="noopener" data-pitch="窓を塞ぐと部屋が暗くなるし、かといって西日は避けたい…そう思いませんか？ 😔
+
+このハニカムシェードなら、1級遮光なのに光を調整できるんです。✨ コードレスだから操作も簡単で、賃貸でも突っ張り設置できちゃう。🪟
+
+冬は冷気をブロック、夏は遮熱で冷房効率もUP。💨 先着30%OFFクーポン+ポイント5倍で、試す価値ありますよ。
+
+579件のレビュー・平均4.6点、2年保証付きです。
+
+チェックしてみてね。
+
+#ハニカムシェード #ブラインド #西日対策 #窓際インテリア #遮光 #コードレス #賃貸 #省エネ">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="窓を塞ぐと部屋が暗くなるし、かといって西日は避けたい…そう思いませんか？ 😔
+
+このハニカムシェードなら、1級遮光なのに光を調整できるんです。✨ コードレスだから操作も簡単で、賃貸でも突っ張り設置できちゃう。🪟
+
+冬は冷気をブロック、夏は遮熱で冷房効率もUP。💨 先着30%OFFクーポン+ポイント5倍で、試す価値ありますよ。
+
+579件のレビュー・平均4.6点、2年保証付きです。
+
+チェックしてみてね。
+
+#ハニカムシェード #ブラインド #西日対策 #窓際インテリア #遮光 #コードレス #賃貸 #省エネ">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/keegoblind/kgrt-zy-mwry-jn-n/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <article class="card" data-key="aftershokz-official:10000041">
+    <div class="head">
+      <img class="thumb" src="https://thumbnail.image.rakuten.co.jp/@0_mall/aftershokz-official/cabinet/10000223/imgrc0114519274.jpg?_ex=128x128" alt="" loading="lazy">
+      <div>
+        <p class="name">【公式】Shokz OpenComm 2UC 2025 Upgradeミュートボタンの追加 Type-A充電 Type-C充電 骨伝導ヘッドセット Loop120 Bluetooth ノイズキャンセリングイヤホン マイク付きイヤホン 通話 防塵防水 24ヶ月保証 送料無料 ショックス</p>
+        <p class="meta"><span class="price">27,880円</span> ・ ★4.59 (76件)</p>
+        <p class="meta">ガジェット・PC周辺 ・ Shokz Official Store</p>
+      </div>
+    </div>
+    <div class="pitch">オンライン会議で相手に声が聞き取りづらいと言われたことありませんか？
+
+ノイズキャンセリングとマイク付きだから、周りの音を拾わずクリアな音声を届けられるんです✨
+
+骨伝導だから耳をふさがず、会議中も周囲の音が聞こえる 👂💡
+防塵防水で長く使えますよ。
+
+Type-A・Type-C両対応で充電も便利です😊
+
+#骨伝導ヘッドセット #テレワーク #ノイズキャンセリング #オンライン会議 #在宅勤務 #Bluetooth #防塵防水 #マイク付き</div>
+    <div class="actions">
+      <a class="btn primary post" href="https://room.rakuten.co.jp/mix?itemcode=aftershokz-official:10000041" target="_blank" rel="noopener" data-pitch="オンライン会議で相手に声が聞き取りづらいと言われたことありませんか？
+
+ノイズキャンセリングとマイク付きだから、周りの音を拾わずクリアな音声を届けられるんです✨
+
+骨伝導だから耳をふさがず、会議中も周囲の音が聞こえる 👂💡
+防塵防水で長く使えますよ。
+
+Type-A・Type-C両対応で充電も便利です😊
+
+#骨伝導ヘッドセット #テレワーク #ノイズキャンセリング #オンライン会議 #在宅勤務 #Bluetooth #防塵防水 #マイク付き">文章をコピーしてROOMで開く</a>
+      <button class="copy" data-pitch="オンライン会議で相手に声が聞き取りづらいと言われたことありませんか？
+
+ノイズキャンセリングとマイク付きだから、周りの音を拾わずクリアな音声を届けられるんです✨
+
+骨伝導だから耳をふさがず、会議中も周囲の音が聞こえる 👂💡
+防塵防水で長く使えますよ。
+
+Type-A・Type-C両対応で充電も便利です😊
+
+#骨伝導ヘッドセット #テレワーク #ノイズキャンセリング #オンライン会議 #在宅勤務 #Bluetooth #防塵防水 #マイク付き">文章だけコピー</button>
+      <a class="btn" href="https://item.rakuten.co.jp/aftershokz-official/skz-sp-000077/?rafcid=wsc_i_ra_a88aa8c5-81c2-4fe7-90c5-6641bf4f6500" target="_blank" rel="noopener">楽天市場</a>
+    </div>
+    <div class="done-row">
+      <label><input type="checkbox"> ROOMに投稿した</label>
+    </div>
+  </article>
+  <footer>
+    <p>「文章をコピーしてROOMで開く」を押すと、紹介文がクリップボードに入り、
+       ROOMの投稿画面がその商品で開きます。コメント欄に貼り付け、内容を確認して投稿してください。</p>
+  </footer>
+</div>
+<script>
+  var STORAGE_KEY = "room-done-2027-01-02";
+
+  function readDone() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function writeDone(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { /* プライベートウィンドウ等では保存できない。表示は続行する。 */ }
+  }
+  function updateProgress() {
+    var total = document.querySelectorAll(".card").length;
+    var done = document.querySelectorAll(".card.done").length;
+    var el = document.getElementById("progress");
+    if (el) { el.textContent = total ? "投稿済み " + done + " / " + total : ""; }
+  }
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); onDone(); } catch (e) { /* コピー不可 */ }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var state = readDone();
+
+    document.querySelectorAll(".card").forEach(function (card) {
+      var key = card.getAttribute("data-key");
+      var box = card.querySelector("input[type=checkbox]");
+      if (state[key]) {
+        card.classList.add("done");
+        if (box) { box.checked = true; }
+      }
+      if (box) {
+        box.addEventListener("change", function () {
+          var s = readDone();
+          if (box.checked) { s[key] = 1; card.classList.add("done"); }
+          else { delete s[key]; card.classList.remove("done"); }
+          writeDone(s);
+          updateProgress();
+        });
+      }
+    });
+
+    function copyPitch(el, onDone) {
+      var text = el.getAttribute("data-pitch") || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        // await しない。ここで待つと a要素のネイティブ遷移がブロックされうる。
+        navigator.clipboard.writeText(text).then(onDone, function () {
+          fallbackCopy(text, onDone);
+        });
+      } else {
+        fallbackCopy(text, onDone);
+      }
+    }
+
+    function flash(el, message) {
+      var original = el.textContent;
+      el.textContent = message;
+      el.classList.add("copied");
+      setTimeout(function () {
+        el.textContent = original;
+        el.classList.remove("copied");
+      }, 1600);
+    }
+
+    document.querySelectorAll("button.copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        copyPitch(btn, function () { flash(btn, "コピーしました"); });
+      });
+    });
+
+    // ROOMの投稿画面を開くリンク。preventDefault しないので遷移はそのまま走り、
+    // 開いた先で貼り付けるだけで済むようクリップボードに文章を入れておく。
+    document.querySelectorAll("a.post").forEach(function (link) {
+      link.addEventListener("click", function () {
+        copyPitch(link, function () {});
+      });
+    });
+
+    updateProgress();
+  });
+</script>
+</body>
+</html>
